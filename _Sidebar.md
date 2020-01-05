@@ -1,4 +1,8 @@
-**Home**
+## **Contents**
+* **Home**
+## **Setup**
+* **Installation**
+## **Feature**
 * **Spawn**
   * Control
 * **Spawn-Limit**
