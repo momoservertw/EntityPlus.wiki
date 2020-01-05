@@ -1,8 +1,16 @@
 
+
 ***
-> ooo
+> 
  
 1561561231231 
+> Simple example.
+```
+    PHANTOM:
+      # Defalut: true
+      Enable: true
+      Chance: 0.3
+```
 
 ```
 Spawn:
