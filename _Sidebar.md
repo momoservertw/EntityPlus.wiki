@@ -15,7 +15,7 @@
 * **[Skip Damage Duration](https://github.com/momoservertw/EntityPlus/wiki/Skip-Damage-Duration)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 * **[MythicMobs Drop](https://github.com/momoservertw/EntityPlus/wiki/MythicMobs-Drop)**
-## **Format**
+## **Other**
 * **[Custom Commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-Commands)**
 * **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
 * **[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)**
