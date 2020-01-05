@@ -5,8 +5,6 @@
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[Spawn Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit)**
-  * Range
-  * AFK
 * **Purge**
   * AFK
   * MythicMobs AFK
