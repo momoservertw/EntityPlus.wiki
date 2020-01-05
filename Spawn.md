@@ -1,11 +1,22 @@
-
-
+Control entity spawn chance and conditions.
 ***
-> 
-
-> Simple example.
+**Index:**  
+- [Simple example](#Simple-example)
+- [Advanced example](#Advanced-example)
+***
+## Basic example
 ```
 WOLF:
+  Chance: 0.3
+```
+* **EntityType** - The entity is "WOLF".  
+`https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html`
+* **Chance** - The chance of the entity will spawn if the following condition is true.
+***
+## Simple example
+```
+WOLF:
+  Enable: true
   Chance: 0.3
   Reason: NATURAL
   Biome: DESERT
@@ -16,21 +27,17 @@ WOLF:
     - world_nether
     - world_the_end
 ```
-* **WOLF** - The entity type.  
-`https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html`
-* **Chance** - The chance of the entity will spawn if the following condition is true.
-* **Reason** - The spawn reason is "NATURAL".  
+* **Enable** - Default is true.
+* **Reason** - The spawn reason.  
 `https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html`  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `If you have MythicMobs, the "CUSTOM" reason does not work.`
-* **Biome** - The spawn biome is "DESERT".
-* **Water** - The spawn location is not in water. In other words, it is spawn in the air.
-* **Day** - The time is night.
-* **Wolds** - The spawn world is "world", "world_nether", or "world_the_end".
-  
+* **Biome** - The spawn biome.
+* **Water** - The spawn location is in the water or air.
+* **Day** - The time is day or night.
+* **Wolds** - The spawn worlds.
 ***
-
-> Advanced example.
+## Advanced example
 ```
     WOLF:
       Enable: false
@@ -68,6 +75,16 @@ WOLF:
                 X: 3
                 Y: 5
                 Z: 3
+            DIRT:
+              Offset: -1
+            GLASS:
+              Range:
+                Y: 1
+              Ignore:
+                Machines:
+                Offset: 0
+                List:
+                  - Item-Machines
 ```
-* **Enable** - Default is true.
-* **Worlds** - Location format of the world. You can find the detail information in "Location" page.
+* **Worlds** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
+* **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".
