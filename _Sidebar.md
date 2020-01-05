@@ -1,7 +1,7 @@
 ## **Contents**
 * **Home**
 ## **Setup**
-* **Installation**
+* **[Installation](https://github.com/momoservertw/EntityPlus/wiki/Installation)**
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[Spawn Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit)**
