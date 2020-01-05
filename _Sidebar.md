@@ -2,7 +2,7 @@
 * **[Home](https://github.com/momoservertw/EntityPlus/wiki)**
 ## **Setup**
 * **[Installation](https://github.com/momoservertw/EntityPlus/wiki/Installation)**
-* **[Dependence](https://github.com/momoservertw/EntityPlus/wiki/Dependence)**
+* **[Dependence​](https://github.com/momoservertw/EntityPlus/wiki/Dependence)**
 * **[Configuration](https://github.com/momoservertw/EntityPlus/wiki/Configuration)**
 * **[Commands](https://github.com/momoservertw/EntityPlus/wiki/Commands)**
 * **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
