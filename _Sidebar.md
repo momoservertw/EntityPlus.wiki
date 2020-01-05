@@ -4,7 +4,6 @@
 * **Installation**
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-  * Control
 * **Spawn-Limit**
   * Range
   * AFK
