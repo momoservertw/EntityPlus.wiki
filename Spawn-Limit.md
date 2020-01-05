@@ -1,15 +1,17 @@
+If you have Residence, you can add custom flag "spawnlimitbypass" to bypass this feature.
+***
+**Index:**  
+- [Range](#Range)
+- [AFK](#AFK)
+***
+## Range
+If there are too many creatures over the spawn location, it will prevent spawning creatures.
+This setting can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
 ```
-# If you have Residence, you can add custom flag "spawnlimitbypass" to bypass this feature.
-Spawn-Limit:
-  # If there are too many creatures over the spawn location, it will prevent spawning creatures.
-  # This setting can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
   Range:
     Enable: false
-    # The maximum amount near the player. You can set "-1" to disable this feature.
     Max-Amount: 5
-    # The chance of each creature will be spawned. Set "0" to disable all creatures spawn.
     Chance: 0
-    # Check the range of spawned creatures.
     Range:
       X: 8
       Y: 5
@@ -29,6 +31,27 @@ Spawn-Limit:
   # Need plugin: CMI
   # If player is AFK, it will reduce entities' spawn chance.
   # Bypass permission: entityplus.bypass.spawnlimit.afk
+```
+* **Max-Amount** - The maximum creature amount near the spawn location.
+* **Chance** - The chance of the entity will spawn if the creature amount over the Max_Amount. Set "0" to cancel spawn every entity.
+* **Range** - The checking range of the spawn location.
+```
+Range:
+  X: 8
+  Y: 5
+  Z: 8
+``` 
+* **List-Enable** - Check the creature list. If you disable this setting, it will limit all creatures' amount.
+* **List** - The creature type in the list will be limited.  
+`https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html`
+`"[CustomType](https://github.com/momoservertw/EntityPlus/wiki/CustomType)".`
+* **Ignore-List** - The creature in the list will not be count in Max-Amount.
+
+* **Max-Amount** - 
+    
+***
+## AFK
+```
   AFK:
     Enable: false
     Max-Amount: -1
