@@ -4,15 +4,18 @@
 * **Installation**
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-* **Spawn-Limit**
+* **[Spawn Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit)**
   * Range
   * AFK
 * **Purge**
   * AFK
-  * MythicMobs-AFK
+  * MythicMobs AFK
 * **Damage**
-  * Skip-Duration
+  * Skip Duration
   * Control
 * **Spawner**
   * Control
-* **MythicMobs-Drop**
+* **MythicMobs Drop**
+## **Format**
+* **Location**
+* **Cuustom Groups**
