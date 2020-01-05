@@ -1,3 +1,4 @@
+```
 Spawn:
   Enable: false
   Control:
@@ -88,3 +89,4 @@ Spawn:
           Worlds:
             world_the_end:
               R: 1000
+```
