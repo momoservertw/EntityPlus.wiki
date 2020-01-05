@@ -6,13 +6,9 @@
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[Spawn Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit)**
 * **Purge**
-  * AFK
-  * MythicMobs AFK
 * **Damage**
-  * Skip Duration
-  * Control
+* **Skip Damage Duration**
 * **Spawner**
-  * Control
 * **MythicMobs Drop**
 ## **Format**
 * **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
