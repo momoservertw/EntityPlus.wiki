@@ -1,6 +1,8 @@
 ##  Minecraft plugin
 ***Control creatures spawn and spawner. And add more features for MythicMobs and CMI.***
 
+![](https://i.imgur.com/0aHKvBT.png)
+
 **Spigot:** [https://www.spigotmc.org/resources/entityplus.70592/](https://www.spigotmc.org/resources/entityplus.70592/)  
 
 **Author:** [Momocraft](https://github.com/momoservertw)
