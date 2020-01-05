@@ -1,5 +1,8 @@
 ***
-# **Location**
+**Index:**  
+- [Coordinate Format](#Coordinate-Format)
+- [Range Format](#Range-Format)
+***
 ```
 Worlds:
   world:
@@ -13,7 +16,7 @@ Worlds:
     R: 1000
   world_custom: []
 ```
-## **Coordinate**
+## **Coordinate Format**
 > By default, it will check all coordinates in config.
 > If one of them are match, it will cancel the spawn event immediately.
 > It means there has not any entity which location match X or Y or Z.
