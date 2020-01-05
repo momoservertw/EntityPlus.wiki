@@ -12,3 +12,4 @@
   * Control
 * **Spawner**
   * Control
+* **MythicMobs-Drop**
