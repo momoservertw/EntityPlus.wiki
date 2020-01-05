@@ -1,3 +1,4 @@
+
 ***
 **Index:**  
 - [Coordinate Format](#Coordinate-Format)
@@ -20,25 +21,25 @@ Worlds:
 > By default, it will check all coordinates in config.
 > If one of them are match, it will cancel the spawn event immediately.
 > It means there has not any entity which location match X or Y or Z.
-*** X**
-*** Y**
-*** Z**
-*** R**
+* **X**
+* ****
+* **Z**
+* **R**
 
 > Adding "!" in front of any coordinate will check the opposite coordinate range.
 > For example, if X is ">= 80", it will check "< 80".
 > And you need to bracket up the coordinate if you use it.
-*** "!X"**
-*** "!Y"**
-*** "!Z"**
-*** "!R"**
-*** "!XYZ"...**
+* **!X"**
+* **"!Y"**
+* **"!Z"**
+* **"!R"**
+* **"!XYZ"...**
 
 > "XZ: > 100". It means that X "> 100" or Z "> 100".
-*** XYZ**
-*** XZ**
-*** XY**
-*** YZ**
+* **XYZ**
+* **XZ**
+* **XY**
+* **YZ**
 
 ***
 ## **Range format**
