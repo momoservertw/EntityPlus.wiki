@@ -3,8 +3,8 @@
 ## **Setup**
 * **[Installation](https://github.com/momoservertw/EntityPlus/wiki/Installation)**
 * **[Configuration](https://github.com/momoservertw/EntityPlus/wiki/Configuration)**
-* **[Command](https://github.com/momoservertw/EntityPlus/wiki/Command)**
-* **[Permission](https://github.com/momoservertw/EntityPlus/wiki/Permission)**
+* **[Commands](https://github.com/momoservertw/EntityPlus/wiki/Commands)**
+* **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
 
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
