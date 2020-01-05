@@ -17,5 +17,5 @@
   * Control
 * **MythicMobs Drop**
 ## **Format**
-* **Location**
-* **Cuustom Groups**
+* **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
+* **[Cuustom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
