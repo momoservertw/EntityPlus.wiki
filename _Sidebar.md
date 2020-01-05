@@ -1,5 +1,5 @@
 ## **Contents**
-* **Home**
+* **[Home](https://github.com/momoservertw/EntityPlus/wiki)**
 ## **Setup**
 * **[Installation](https://github.com/momoservertw/EntityPlus/wiki/Installation)**
 * **[Command](https://github.com/momoservertw/EntityPlus/wiki/Command)**
