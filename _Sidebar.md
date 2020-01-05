@@ -3,7 +3,7 @@
 ## **Setup**
 * **Installation**
 ## **Feature**
-* **Spawn**
+* **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
   * Control
 * **Spawn-Limit**
   * Range
