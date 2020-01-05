@@ -16,6 +16,7 @@
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 * **[MythicMobs Drop](https://github.com/momoservertw/EntityPlus/wiki/MythicMobs-Drop)**
 ## **Format**
+* **[Custom Commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-Commands)**
 * **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
 * **[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)**
 * **[Cuustom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
