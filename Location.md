@@ -1,4 +1,7 @@
-
+The location format of entity or blocks. You can use this option in following features.
+* [Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)
+* [Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)
+* [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)
 ***
 **Index:**  
 - [Coordinate Format](#Coordinate-Format)
