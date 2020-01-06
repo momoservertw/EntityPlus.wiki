@@ -20,3 +20,4 @@
 * **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
 * **[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)**
 * **[Cuustom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
+* **[PlaceHolders](https://github.com/momoservertw/EntityPlus/wiki/PlaceHolders)**
