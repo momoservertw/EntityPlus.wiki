@@ -2,7 +2,7 @@ Permission node | Description
 --- | ---
 entityplus.* | Allow use all plugin feature and bypass any limits.
 entityplus.command.* | Allows use all [commands](https://github.com/momoservertw/EntityPlus/wiki/Commands).  
-entityplus.command.reload | Allows use of /entityplus command reload.  
+entityplus.command.reload | [/entityplus reload](https://github.com/momoservertw/EntityPlus/wiki/Commands#entityplus-reload)
 entityplus.bypass.* | Bypass all limits.  
 entityplus.bypass.purge.afk | Bypass the purge event when player is AFK.  
 entityplus.bypass.spawnlimit.afk | Bypass the spawn amount limit when player is AFK.  
