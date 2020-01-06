@@ -1,4 +1,7 @@
-Checking the blocks near the location.
+Checking the blocks near the location. You can use this option in following features.
+* [Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)
+* [Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)
+* [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)
 ***
 **Index:**  
 - [Range](#Range)
