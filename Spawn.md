@@ -82,9 +82,9 @@ WOLF:
                 Y: 1
               Ignore:
                 Machines:
-                Offset: 0
-                List:
-                  - Item-Machines
+                  Offset: 0
+                  List:
+                    - Item-Machines
 ```
 * **Worlds** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
 * **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".
