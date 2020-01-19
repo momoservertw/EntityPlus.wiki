@@ -34,15 +34,6 @@ Blocks:
   MAGMA_BLOCK:
     Offset: -1
     Ignore:
-      Offset: 0
-      List:
-        - Item-Machines
-```
-```
-Blocks:
-  MAGMA_BLOCK:
-    Offset: -1
-    Ignore:
       Range:
         X: 3
         Y: 5
@@ -52,6 +43,16 @@ Blocks:
         - SNOW
         - SNOW_BLOCK
 ```
+```
+Blocks:
+  MAGMA_BLOCK:
+    Offset: -1
+    Ignore:
+      Offset: 0
+      List:
+        - Item-Machines
+```
+* **List** - The list of blocks. You can use "[Custom Group](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)" here.
 
 ## Advance example
 ```
