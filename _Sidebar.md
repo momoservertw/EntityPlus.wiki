@@ -12,7 +12,7 @@
 * **[Spawn Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit)**
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
 * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
-* **[Skip Damage Duration](https://github.com/momoservertw/EntityPlus/wiki/Skip-Damage-Duration)**
+* **[Damage-Skip-Duration](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 * **[MythicMobs Drop](https://github.com/momoservertw/EntityPlus/wiki/MythicMobs-Drop)**
 ## **Other**
