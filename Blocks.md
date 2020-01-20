@@ -72,7 +72,7 @@ Blocks:
   MAGMA_BLOCK:
     Offset: -1
     Ignore:
-    Offset: 0
+      Offset: 0
       List:
         - Item-Machines
 ```
