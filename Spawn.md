@@ -11,8 +11,7 @@ Control entity spawn chance and conditions.
 WOLF:
   Chance: 0.3
 ```
-* **EntityType** - The entity type is "WOLF".  
-`https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html`
+* **WOLF** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 * **Chance** - The chance of the entity will spawn.
 ***
 ## Simple example
@@ -30,22 +29,20 @@ WOLF:
     - world_the_end
 ```
 * **Enable** - Default is true.
-* **Reason** - The spawn reason.  
-`https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html`  
+* **Reason** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `If you have MythicMobs, the "CUSTOM" reason does not work.`
-* **Biome** - The spawn biome.
+* **Biome** - The type of entity [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * **Water** - The spawn location is in the water or air.
 * **Day** - The time is day or night.
-* **Location** - The spawn worlds.
+* **Location** - The world of entity spawn.
 ***
 ## Advanced example
+You can add unlimited groups to check difference conditions.
 ```
     WOLF:
       Enable: false
-      # You can add unlimited groups to check difference conditions.
       Groups:
-        # The group name. You can set any name you want.
         1:
           Chance: 0
           Reason: NATURAL
@@ -68,7 +65,7 @@ WOLF:
         3:
           Chance: 0
           Reason: SPAWNER_EGG
-          Worlds:
+          Location:
             world_the_end:
               R: 1000
           Blocks:
@@ -87,6 +84,7 @@ WOLF:
                 List:
                   - Item-Machines
 ```
+* **1:** - The group name. You can set any name you want.
 * **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
 * **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
 
@@ -95,4 +93,4 @@ WOLF:
 WaterMobs:
   Chance: 0.3
 ```
-* **EntityType** - The entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+* **EntityType** - You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
