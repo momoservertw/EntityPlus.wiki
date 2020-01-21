@@ -5,7 +5,7 @@ Use any Economy features.
 Add more features.
 
 **3. [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)** - (softdepend)  
-Purge nearby creatures when a player enters AFK. And Reduce monsters' spawn if player is AFK.  
+Purge nearby creatures when a player enters AFK. And reduce monsters' spawn if player is AFK.  
 
 **4. [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)** - (softdepend)  
 Add other plugin's placeholder to [Custom commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-commands).  
