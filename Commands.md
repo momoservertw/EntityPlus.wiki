@@ -9,3 +9,4 @@ Displays main command menu.
 Reloads all EntityPlus configuration files and caches any new data.  
 ### `/entityplus version`
 Check the plugin version and updates.
+***
