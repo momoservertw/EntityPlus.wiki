@@ -87,7 +87,7 @@ You can add unlimited groups to check difference conditions.
 * **1:** - The group name. You can set any name you want.
 * **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
 * **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
-
+***
 ## Custom Groups example
 ```
 WaterMobs:
