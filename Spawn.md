@@ -94,3 +94,4 @@ WaterMobs:
   Chance: 0.3
 ```
 * **EntityType** - You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+***
