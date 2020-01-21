@@ -6,7 +6,6 @@
 ### `/entityplus`
 Displays main command menu.
 ### `/entityplus reload`
-permission: entityplus.command.reload
-Reloads configuration.
+Reloads all EntityPlus configuration files and caches any new data.  
 ### `/entityplus version`
 Check the plugin version and updates.
