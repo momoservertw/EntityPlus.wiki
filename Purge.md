@@ -31,9 +31,9 @@ AFK:
     Pickup-Equipped: true
   Reasons: []
   Worlds: []
-  List-Enable: true
   List:
     - NormalMobs
+  Ignore-List: []
 ```
 * **Chance** - The chance of each creature will be purged. Set "1" to purge all creatures.
 * **Ignore** - The creatures with these conditions will not be purged.
@@ -49,9 +49,10 @@ Pickup-Equipped | Has equipment or holding an item that from the ground.
 
 * **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 * **Worlds** - The world of entity stay.
-* **List-Enable** - Check the creature list. If you disable this setting, it will affect all creatures.
-* **List** - The [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) in the list will be purged. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-
+* **List** - The [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) list. If you set this option to "[]", it will affect to every creatures. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+``
+* **Ignore-List** - The creature in the list will not be count in Max-Amount. It only works if the option "List" is empty.
+***
 ## MythicMobs-AFK
 Need plugin: CMI, MythicMobs  
 The option "Reasons" does not work here.
@@ -69,5 +70,6 @@ MythicMobs-AFK:
   Worlds: []
   List-Enable: true
   List: []
+  Ignore-List: []
 ```
 ***
