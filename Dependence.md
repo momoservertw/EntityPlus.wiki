@@ -15,3 +15,4 @@ Use BungeeCord commands and send player to another server in [Custom commands](h
 
 ＊This plugin can work with [MobFarmManager](https://www.spigotmc.org/resources/mob-farm-manager-supports-1-7-10-up-to-1-15-hopper-support.15127/) and adding more features to control creatures.  
 ＊Support [Spigot](https://www.spigotmc.org/) and [Paper](https://papermc.io/).  
+***
