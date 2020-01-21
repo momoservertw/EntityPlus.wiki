@@ -1,17 +1,19 @@
 Control entity spawn chance and conditions.
 ***
 **Index:**  
+- [Basic example](#Basic-example)
 - [Simple example](#Simple-example)
 - [Advanced example](#Advanced-example)
+- [Custom Groups example](#Custom-Groups-example)
 ***
 ## Basic example
 ```
 WOLF:
   Chance: 0.3
 ```
-* **EntityType** - The entity is "WOLF".  
+* **EntityType** - The entity type is "WOLF".  
 `https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html`
-* **Chance** - The chance of the entity will spawn if the following condition is true.
+* **Chance** - The chance of the entity will spawn.
 ***
 ## Simple example
 ```
@@ -22,7 +24,7 @@ WOLF:
   Biome: DESERT
   Water: false
   Day: false
-  Worlds:
+  Location:
     - world
     - world_nether
     - world_the_end
@@ -35,7 +37,7 @@ WOLF:
 * **Biome** - The spawn biome.
 * **Water** - The spawn location is in the water or air.
 * **Day** - The time is day or night.
-* **Wolds** - The spawn worlds.
+* **Location** - The spawn worlds.
 ***
 ## Advanced example
 ```
@@ -81,10 +83,16 @@ WOLF:
               Range:
                 Y: 1
               Ignore:
-                Machines:
-                  Offset: 0
-                  List:
-                    - Item-Machines
+                Offset: 0
+                List:
+                  - Item-Machines
 ```
-* **Worlds** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
-* **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".
+* **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
+* **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
+
+## Custom Groups example
+```
+WaterMobs:
+  Chance: 0.3
+```
+* **EntityType** - The entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
