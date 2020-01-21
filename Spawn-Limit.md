@@ -1,13 +1,12 @@
 This feature only affect to creatures.  
-If you have Residence, you can add custom flag "spawnlimit" to bypass this feature.
+> If you have Residence, you can add custom flag "**spawnlimitbypass**" to let the area bypass this feature.
 ***
 **Index:**  
 - [Range](#Range)
 - [AFK](#AFK)
 ***
 ## Range
-If there are too many creatures over the spawn location, it will prevent spawning creatures.
-This setting can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
+If there are too many creatures over the spawn location, it will prevent spawning creatures. This setting can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".  
 ```
 Range:
   Enable: false
@@ -46,7 +45,8 @@ Range:
 * **Ignore-List** - The creature in the list will not be count in Max-Amount.   
 ***
 ## AFK
-This feature need [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). If player is AFK, it will reduce entities' spawn chance. Bypass permission: entityplus.bypass.spawnlimit.afk  
+This feature need [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). If player is AFK, it will reduce entities' spawn chance.  
+> Bypass permission: **entityplus.bypass.spawnlimit.afk**
 ```
 AFK:
   Enable: false
