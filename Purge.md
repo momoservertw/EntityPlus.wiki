@@ -70,3 +70,4 @@ MythicMobs-AFK:
   List-Enable: true
   List: []
 ```
+***
