@@ -1,5 +1,5 @@
 This feature only affect to creatures.  
-If you have Residence, you can add custom flag "spawnlimitbypass" to bypass this feature.
+If you have Residence, you can add custom flag "spawnlimit" to bypass this feature.
 ***
 **Index:**  
 - [Range](#Range)
