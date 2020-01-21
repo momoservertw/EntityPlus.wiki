@@ -1,4 +1,4 @@
-This feature only effect to creatures.  
+This feature only affect to creatures.  
 If you have Residence, you can add custom flag "spawnlimitbypass" to bypass this feature.
 ***
 **Index:**  
