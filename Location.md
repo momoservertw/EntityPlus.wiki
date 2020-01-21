@@ -4,11 +4,21 @@ The location format of entities or blocks. You can use this option in following 
 * [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)
 ***
 **Index:**  
+- [World list example](#World-list-example)
+- [Advance example](#World-list-example)
 - [Coordinate Format](#Coordinate-Format)
 - [Range Format](#Range-Format)
 ***
+## World list example
 ```
-Worlds:
+Location:
+  - world
+  - world_nether
+  - world_the_end
+```
+## Advance example
+```
+Location:
   world:
     X: 1000
     Y: ">= 80"
@@ -20,12 +30,12 @@ Worlds:
     R: 1000
   world_custom: []
 ```
+***
 ## **Coordinate Format**
 > By default, it will check all coordinates in config.
 > If one of them are match, it will cancel the spawn event immediately.
 > It means there has not any entity which location match X or Y or Z.
 * **X**
-* ****
 * **Z**
 * **R**
 
@@ -44,7 +54,6 @@ Worlds:
 * **XY**
 * **YZ**
 
-***
 ## **Range format**
 **X: "1000"**
 > Location "-1000" to "1000".  
