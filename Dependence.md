@@ -8,7 +8,7 @@ Add more features.
 Purge nearby creatures when a player enters AFK. And reduce monsters' spawn if player is AFK.  
 
 **4. [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/)** - (softdepend)  
-To identify rules for an area.  
+To identify special rules for an area.
 
 **5. [PlaceHolderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)** - (softdepend)  
 Add other plugin's placeholder to [Custom commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-commands).  
