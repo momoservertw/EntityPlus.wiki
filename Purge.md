@@ -13,6 +13,7 @@ AFK-Auto-Clean:
   Interval: 30
 ```
 * **Interval** - How many minutes will be checked for nearby creatures.
+***
 ## AFK
 Need plugin: CMI  
 If the player enters AFK, those creatures near him will be check and purge.  
@@ -29,8 +30,7 @@ AFK:
     Equipped: false
     Pickup-Equipped: true
   Reasons: []
-  Location: []
-  Blocks: []
+  Worlds: []
   List-Enable: true
   List:
     - NormalMobs
@@ -47,14 +47,14 @@ Baby-Animals | Is a baby animal.
 Equipped | Has equipment or holding an item.
 Pickup-Equipped | Has equipment or holding an item that from the ground.
 
-* **Reason** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
+* **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
+* **Worlds** - The world of entity stay.
 * **List-Enable** - Check the creature list. If you disable this setting, it will affect all creatures.
 * **List** - The [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) in the list will be purged. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-* **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
-* **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
 
 ## MythicMobs-AFK
 Need plugin: CMI, MythicMobs  
+The option "Reasons" does not work here.
 ```
 MythicMobs-AFK:
   Enable: false
@@ -66,6 +66,7 @@ MythicMobs-AFK:
     Baby-Animals: false
     Equipped: false
     Pickup-Equipped: true
+  Worlds: []
   List-Enable: true
   List: []
 ```
