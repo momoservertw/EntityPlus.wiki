@@ -1,5 +1,5 @@
 Control entity spawn chance and conditions.
-> If you have Residence, you can add custom flag "**spawnbypass**" to let the area bypass this feature.
+> If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass this feature.  
 ***
 **Index:**  
 - [Basic example](#Basic-example)
