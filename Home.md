@@ -34,3 +34,4 @@ Improve other players' gaming experience and increase server TPS.
 
 **9. Money & exp multiplier by permission for MythicMobs.**  
 You can set higher reward for VIP player. If player has multiple multipliers, he will get more rewards than just the highest multiplier. (Calculation method: addition or multiplication)
+***
