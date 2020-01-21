@@ -3,3 +3,5 @@
 3. Setting your [configuration](https://github.com/momoservertw/EntityPlus/wiki/Configuration) and enable the feature you want.
 4. Reload the plugin - [/entityplus reload](https://github.com/momoservertw/EntityPlus/wiki/Commands).
 5. That's all, thanks. If you have any question, problem or feature request, you can tell me in the [Issues](https://github.com/momoservertw/EntityPlus/issues) page.
+
+***
