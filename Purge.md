@@ -1,5 +1,5 @@
 This feature only affect to creatures.  
-If you have Residence, you can add custom flag "spawnlimitbypass" to bypass this feature.
+> If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass this feature.  
 ***
 **Index:**  
 - [AFK Auto Clean](#AFK-Auto-Clean)
@@ -17,7 +17,7 @@ AFK-Auto-Clean:
 ## AFK
 Need plugin: CMI  
 If the player enters AFK, those creatures near him will be check and purge.  
-Bypass permission: entityplus.bypass.purge.afk  
+> Player bypass permission: **entityplus.bypass.purge.afk**  
 ```
 AFK:
   Enable: false
