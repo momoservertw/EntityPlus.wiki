@@ -18,14 +18,12 @@ Range:
     Z: 8
   Ignore-Reasons: []
   Ignore-Worlds: []
-  List-Enable: true
   List:
     - Monsters
     - VILLAGER
     - IRON_GOLEM
     - BAT
   Ignore-List: []
-  MythicMobs-List-Enable: true
   MythicMobs-List: []
   MythicMobs-Ignore-List: []
 ```
@@ -54,14 +52,14 @@ AFK:
   Chance: 0
   Ignore-Reasons: []
   Ignore-Worlds: []
-  List-Enable: true
   List:
     - Monsters
     - VILLAGER
     - IRON_GOLEM
     - BAT
-  MythicMobs-List-Enable: true
+  Ignore-List: []
   MythicMobs-List: []
+  MythicMobs-Ignore-List: []
 ```
 * **Max-Amount** - The maximum creature amount near the spawn location. Set "-1" to disable this feature.
 *** 
