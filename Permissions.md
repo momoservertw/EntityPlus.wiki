@@ -22,4 +22,4 @@ Custom Flags | Description
 --- | ---
 spawntypebypass| Bypass changing the chance of entities [spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn) spawn.
 spawnlimitbypass | Bypass the spawn amount limit when spawning a entity.  
-fastdamagebypass | Bypass the ["Damage-Skip-Duration"](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration) feature if a creature is on fire.  
+fastdamagebypass | Bypass the ["Damage-Skip-Duration"](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration) feature if a creature is on fire or poison.  
