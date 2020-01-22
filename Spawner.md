@@ -49,4 +49,6 @@ Spawner:
 * **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
 * **Allow-List** - The type will not be changed.
 * **Change-List** - The type and chance of spawner will be changed.
-* **Commands** - It will execute commands when a spawner changed. More information on page "[Custom Commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-Commands)".  
+* **Commands** - It will execute commands when a spawner changed.  
+More information on page "[Custom Commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-Commands)".
+***
