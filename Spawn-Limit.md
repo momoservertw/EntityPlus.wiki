@@ -38,7 +38,6 @@ Range:
 * **Worlds** - The world of entity stay. It will affect to every worlds, if you set this option to "[]".
 * **Ignore-Worlds** - The world of entity stay will not be purged.
 * **List** - The [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) in the list will be limited. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-``
 * **Ignore-List** - The creature in the list will not be count in Max-Amount.   
 ***
 ## AFK
