@@ -50,7 +50,7 @@ You can add unlimited groups to check difference conditions.
           Biome: DESERT
           Water: true
           Day: false
-          Worlds:
+          Location:
             world:
               X: 1000
               Y: ">= 80"
@@ -58,7 +58,7 @@ You can add unlimited groups to check difference conditions.
         2:
           Chance: 0
           Reason: SPAWNER
-          Worlds:
+          Location:
             world:
               "!X": 1000
               "!Z": 1000
