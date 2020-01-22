@@ -31,12 +31,6 @@ Range:
 * **Max-Amount** - The maximum creature amount near the spawn location.
 * **Chance** - The chance of the entity will spawn if the creature amount over the Max_Amount. Set "0" to cancel spawn every excess entities.
 * **Range** - The checking range of the spawn location.
-```
-Range:
-  X: 8
-  Y: 5
-  Z: 8
-``` 
 * **Ignore-Reasons** - The ignore type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 * **List-Enable** - Check the creature list. If you disable this setting, it will affect all creatures.
 * **List** - The [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) in the list will be limited. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
