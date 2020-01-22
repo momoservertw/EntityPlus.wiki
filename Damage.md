@@ -5,19 +5,27 @@ Control entity spawn chance and conditions.
 - [Advanced example](#Advanced-example)
 - [Other examples](#Other-examples)
   - [Fast-Kill](#1-Fast-Kill) 
+  - [Fast-Kill-HatFloor](#2-Fast-Kill-HatFloor)
+  - [Fast-Kill-WitherRose](#3-Fast-Kill-WitherRose)
+  - [End-Portal-Duplicate](#4-End-Portal-Duplicate)
+  - [Ex-Cerberus](#5-Ex-Cerberus)
 ***
 ## Basic example
 ```
 Damage:
   Enable: false
+  Default-Target: creatures
   Control:
     Fast-Kill-Wither:
-      Kill: true
+      Action:
+        Kill: true
       Reasons:
         - WITHER
 ```
+* **Default-Target** - The default target in the list. Options: all, creatures
 * **Fast-Kill-Wither** - The custom control group name.
-* **Kill** - If the conditions are match, the creature will be killed.
+* **Action**
+  * **Kill** - If the conditions are match, the creature will be killed.
 * **Reason** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 ***
 ## Advanced example
@@ -25,31 +33,43 @@ Damage:
 Damage:
   Enable: false
   Control:
-    Fast-Kill-HatFloor:
+    No-Damage:
       Enable: true
       No-Player-Range: 10
-      Kill: true
+      Damage: "> 0"
+      Action:
+        Damage: 0
       Reasons:
-        - WITHER
+        - ENTITY_ATTACK
       Location:
         - world
         - world_nether
         - world_the_end
       Blocks:
-        MAGMA_BLOCK:
+        GRASS_BLOCK:
           Offset: -1
-          Reasons:
-            - HOT_FLOOR
           Ignore:
             Machines:
               Offset: 0
               List:
-                - Item-Machines
+                - GRASS
+      List:
+        - ZOMBIE
+      Ignore-List: []
+      MythicMobs-List: []
+      MythicMobs-Ignore-List: []
 ```
 * **Enable** -  Default is true.
 * **No-Player-Range** - If the creature is close to the player, it will not kill creature or skip the duration of damage.
+* **Action**
+  * **Damage** - The damage will change to "0".
+  * **Damage-Percent** - The damage will change to "0.0".
 * **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
 * **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
+* **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). It will affect to every creatures, if you set this option to "[]". You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+* **Ignore-List** - The creature in the list will not be damaged or killed.  
+* **MythicMobs-List** - The type of [MythicMobs](https://mythicmobs.net/index.php).  
+* **Ignore-List** - The [MythicMobs](https://mythicmobs.net/index.php) in the list will not be damaged or killed.  
 ***
 ## Other examples
 ### 1. Fast-Kill
