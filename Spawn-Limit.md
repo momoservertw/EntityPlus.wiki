@@ -16,7 +16,8 @@ Range:
     X: 8
     Y: 5
     Z: 8
-  Ignore-Reasons: []
+  Ignore-Reasons:
+    - SPAWNER_EGG
   Ignore-Worlds: []
   List:
     - Monsters
@@ -50,7 +51,8 @@ AFK:
   Enable: false
   Max-Amount: -1
   Chance: 0
-  Ignore-Reasons: []
+  Ignore-Reasons:
+    - SPAWNER_EGG
   Ignore-Worlds: []
   List:
     - Monsters
