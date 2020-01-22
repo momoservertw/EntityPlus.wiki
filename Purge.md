@@ -6,7 +6,7 @@ This feature only affect to creatures.
 - [AFK](#AFK)
 ***
 ## AFK Auto Clean
-It will automatic check and purge all creatures in the AFK list which near AFK players every 30 minutes.
+It will automatic check all creatures in the AFK list which near AFK players every 30 minutes.  
 ```
 AFK-Auto-Clean:
   Enable: false
