@@ -31,3 +31,4 @@ Damage-Skip-Duration:
 * **MythicMobs-Ignore-List** - The MythicMobs in the ignore list will not be count in Max-Amount. It only works if the option "List" is empty.
 * **Worlds** - The world of entity stay. It will affect to every worlds, if you set this option to "[]".
 * **Ignore-Worlds** - The world of entity stay will not be purged.
+***
