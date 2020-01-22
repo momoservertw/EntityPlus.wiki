@@ -50,7 +50,6 @@ Pickup-Equipped | Has equipment or holding an item that from the ground.
 * **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 * **Worlds** - The world of entity stay.
 * **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). It will affect to every creatures, if you set this option to "[]". You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-``
 * **Ignore-List** - The creature in the list will not be purged.  
 * **MythicMobs-List** - The type of [MythicMobs](https://mythicmobs.net/index.php).  
 * **Ignore-List** - The [MythicMobs](https://mythicmobs.net/index.php) in the list will not be purged.  
