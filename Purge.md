@@ -49,9 +49,9 @@ Pickup-Equipped | Has equipment or holding an item that from the ground.
 
 * **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 * **Worlds** - The world of entity stay.
-* **List** - The [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) list. If you set this option to "[]", it will affect to every creatures. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+* **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). It will affect to every creatures, if you set this option to "[]". You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ``
-* **Ignore-List** - The creature in the list will not be count in Max-Amount. It only works if the option "List" is empty.
+* **Ignore-List** - The creature in the list will not be count in Max-Amount and will not be limited.
 ***
 ## MythicMobs-AFK
 Need plugin: CMI, MythicMobs  
@@ -68,7 +68,6 @@ MythicMobs-AFK:
     Equipped: false
     Pickup-Equipped: true
   Worlds: []
-  List-Enable: true
   List: []
   Ignore-List: []
 ```
