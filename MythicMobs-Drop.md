@@ -25,13 +25,14 @@ MythicMobs-Drop:
       money: 2
       exp: 2
 ```
-> The first group "1" will give player money\*1.5 and exp\*1.5.  
-> You just need to give the player permission "entityplus.drop.multiplier.1".  
+The first group "1" will give player money\*1.5 and exp\*1.5.   
+You just need to give the player permission "entityplus.drop.multiplier.1".  
 
 
-* **Multiple multipliers example:**  
+## Multiple multipliers example
 Has permission "entityplus.drop.multiplier.1":  
 `give player 150% money. (50% extra money)`  
 Has permission "entityplus.drop.multiplier.1" and "entityplus.drop.multiplier.2":  
 `Combined-Method: "+" : give player 250% money. [100% + (150% - 100%) + (200% - 100%)] (150% extra money)`  
-`Combined-Method: "*" : give player 300% money. (150% x 200%) (200% extra money)`  
+`Combined-Method: "*" : give player 300% money. (150% x 200%) (200% extra money)`
+***
