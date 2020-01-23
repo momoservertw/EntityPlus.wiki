@@ -1,3 +1,4 @@
+Limit the number of creatures when it spawns.
 This feature only affect to creatures.  
 > If you have Residence, you can add custom flag "**spawnlimitbypass**" to let the area bypass this feature.
 ***
