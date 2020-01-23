@@ -96,3 +96,71 @@ WaterMobs:
 ```
 * **EntityType** - You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ***
+## Other examples
+### 1. WaterMobs
+```
+WaterMobs:
+  Chance: 0.2
+  Reason: NATURAL
+```
+### 2. BAT
+```
+BAT:
+  Chance: 0.2
+  Reason: NATURAL
+```
+### 3. PHANTOM
+```
+PHANTOM:
+  Chance: 0.3
+  Reason: NATURAL
+```
+### 4. GUARDIAN
+```
+GUARDIAN:
+  Chance: 0.01
+  Reason: NATURAL
+```
+### 5. IRON_GOLEM
+```
+IRON_GOLEM:
+  Enable: false
+  Chance: 0.3
+  Reason: VILLAGE_DEFENSE
+```
+### 6. PIG_ZOMBIE
+```
+PIG_ZOMBIE:
+  Enable: false
+  Chance: 0.5
+  Reason: NETHER_PORTAL
+```
+### 7. WITHER_SKELETON
+It will only has 10% chance if a wither_skeleton spawn in wither_rose  
+More information: 
+* [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
+* [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+```
+WITHER_SKELETON:
+  Enable: false
+  Chance: 0.1
+  Reason: NATURAL
+  Blocks:
+    - WitherRose
+```
+### 8. No husk nearby water
+More information: 
+* [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
+```
+# It will prevent husk spawns nearby water.
+HUSK:
+  Enable: false
+  Chance: 0
+  Reason: NATURAL
+  Blocks:
+    WATER:
+      Range:
+        X: 10
+        Y: 5
+        Z: 10
+```
