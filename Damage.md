@@ -26,7 +26,9 @@ Damage:
 * **Fast-Kill-Wither** - The custom control group name.
 * **Action**
   * **Kill** - If the conditions are match, the creature will be killed.
-* **Reason** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
+  * **Damage** - Change the damage to "1".
+  * **Damage-Rate** - Change the damage to "0.1".
+* **Reason** - The type of damage [reason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#BLOCK_EXPLOSION).  
 ***
 ## Advanced example
 ```
@@ -61,9 +63,6 @@ Damage:
 ```
 * **Enable** -  Default is true.
 * **No-Player-Range** - If the creature is close to the player, it will not kill creature or skip the duration of damage.
-* **Action**
-  * **Damage** - The damage will change to "0".
-  * **Damage-Percent** - The damage will change to "0.0".
 * **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
 * **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
 * **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). It will affect to every creatures, if you set this option to "[]". You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
@@ -149,34 +148,4 @@ Wolf will not get hurt by fire and lava.
       Location:
         - underworld
 ```
-```
-    Ex-Options:
-      Enable: false
-      Modified-Damage: 0
-      Modified-Damage-Percent: 0.1
-      Reasons: []
-      Ignore-Reasons: []
-      MythicMobs-List: []
-      MythicMobs-Ignore-List: []
-      Blocks:
-        LAVA:
-          Range:
-            X: 3
-            Y: 5
-            Z: 3
-        MAGMA_BLOCK:
-          Offset: 0
-        Ignore:
-          In_blocks:
-            Offset: 0
-            List:
-              - WATER
-              - STONE_PRESSURE_PLATE
-              - OAK_PRESSURE_PLATE
-              - BIRCH_PRESSURE_PLATE
-              - SPRUCE_PRESSURE_PLATE
-              - ACACIA_PRESSURE_PLATE
-              - JUNGLE_PRESSURE_PLATE
-              - DARK_OAK_PRESSURE_PLATE
-              - STRING
-```
+***
