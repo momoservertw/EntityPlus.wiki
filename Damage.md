@@ -132,7 +132,7 @@ It will prevent creature from dying if the creature is nearby the block end_port
       List:
         - ChestedHorse
 ```
-## 5. Ex-Cerberus
+### 5. Ex-Cerberus
 Wolf will not get hurt by fire and lava.
 ```
     Ex-Cerberus:
