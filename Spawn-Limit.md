@@ -65,5 +65,5 @@ AFK:
   MythicMobs-List: []
   MythicMobs-Ignore-List: []
 ```
-* **Max-Amount** - The maximum creature amount near the spawn location. Set "-1" to disable this feature.
+* **Max-Amount** - It will only reduce the spawn rate if the creature amount exceed the maximum amount. Set "-1" to disable this feature.
 *** 
