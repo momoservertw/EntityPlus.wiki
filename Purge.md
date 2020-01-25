@@ -1,4 +1,6 @@
+Purge the creatures nearby when a player is afk.
 This feature only affect to creatures.  
+Need plugin: CMI  
 > If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass this feature.  
 ***
 **Index:**  
@@ -15,7 +17,6 @@ AFK-Auto-Clean:
 * **Interval** - How many minutes will be checked for nearby creatures.
 ***
 ## AFK
-Need plugin: CMI  
 If the player enters AFK, those creatures near him will be check and purge.  
 > Player bypass permission: **entityplus.bypass.purge.afk**  
 ```
