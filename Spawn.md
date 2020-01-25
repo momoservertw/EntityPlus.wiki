@@ -137,9 +137,7 @@ PIG_ZOMBIE:
 ```
 ### 7. WITHER_SKELETON
 It will only has 10% chance if a wither_skeleton spawn in wither_rose  
-More information: 
-* [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
-* [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks), [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ```
 WITHER_SKELETON:
   Enable: false
@@ -149,10 +147,9 @@ WITHER_SKELETON:
     - WitherRose
 ```
 ### 8. No husk nearby water
-More information: 
-* [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
+It will prevent husk spawns nearby water.  
+More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ```
-# It will prevent husk spawns nearby water.
 HUSK:
   Enable: false
   Chance: 0
