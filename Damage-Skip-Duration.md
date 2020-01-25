@@ -24,8 +24,7 @@ Damage-Skip-Duration:
 ```
 * **No-Player-Range** - If the creature is close to the player, it will not kill creature or skip the duration of damage.
 * **Ignore-Sunburn** - The creature like zombie and skeleton will not be burning if it stay bellow the sun.
-* **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). If you set this option to "[]", it will affect to every creatures. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-``
+* **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). If you set this option to "[]", it will affect to every creatures. You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups).
 * **Ignore-List** - The creature in the ignore list will not be count in Max-Amount. It only works if the option "List" is empty.
 * **MythicMobs-List** - The list of MythicMobs.
 * **MythicMobs-Ignore-List** - The MythicMobs in the ignore list will not be count in Max-Amount. It only works if the option "List" is empty.
