@@ -41,49 +41,49 @@ WOLF:
 ## Advanced example
 You can add unlimited groups to check difference conditions.
 ```
-    WOLF:
-      Enable: false
-      Groups:
-        1:
-          Chance: 0
-          Reason: NATURAL
-          Biome: DESERT
-          Water: true
-          Day: false
-          Location:
-            world:
-              X: 1000
-              Y: ">= 80"
-              Z: "-1000 ~ 1000"
-        2:
-          Chance: 0
-          Reason: SPAWNER
-          Location:
-            world:
-              "!X": 1000
-              "!Z": 1000
-            world_nether: []
-        3:
-          Chance: 0
-          Reason: SPAWNER_EGG
-          Location:
-            world_the_end:
-              R: 1000
-          Blocks:
-            STONE:
-              Range:
-                X: 3
-                Y: 5
-                Z: 3
-            DIRT:
-              Offset: -1
-            GLASS:
-              Range:
-                Y: 1
-              Ignore:
-                Offset: 0
-                List:
-                  - Item-Machines
+WOLF:
+  Enable: false
+  Groups:
+    1:
+      Chance: 0
+      Reason: NATURAL
+      Biome: DESERT
+      Water: true
+      Day: false
+      Location:
+        world:
+          X: 1000
+          Y: ">= 80"
+          Z: "-1000 ~ 1000"
+    2:
+      Chance: 0
+      Reason: SPAWNER
+      Location:
+        world:
+          "!X": 1000
+          "!Z": 1000
+        world_nether: []
+    3:
+      Chance: 0
+      Reason: SPAWNER_EGG
+      Location:
+        world_the_end:
+          R: 1000
+      Blocks:
+        STONE:
+          Range:
+            X: 3
+            Y: 5
+            Z: 3
+        DIRT:
+          Offset: -1
+        GLASS:
+          Range:
+            Y: 1
+          Ignore:
+            Offset: 0
+            List:
+              - Item-Machines
 ```
 * **1:** - The group name. You can set any name you want.
 * **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
