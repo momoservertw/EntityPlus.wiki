@@ -16,7 +16,7 @@ Custom-Groups: true
 * **Config-Version** - The configuration version.
 * **Debugging** - To print the debug messages in console when an entity spawns.
 * **Check-Updates** - Check the plugin version and updates when server started. 
-* **Custom-Group** - Enable the custom groups in groups.yml.
+* **Custom-Groups** - Enable the custom groups in groups.yml.
 
 ```
 General:
