@@ -25,3 +25,4 @@ General:
 ```
 * **mob-spawn-range** - The spawn range of monster. Please set the same value from your Spigot.yml. Features: [Spawn-Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit), [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)
 * **Nearby-Players-Range** - The checking player range near a location.  Features: [Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)
+***
