@@ -20,8 +20,8 @@ WOLF:
 WOLF:
   Enable: true
   Chance: 0.3
-  Reason: NATURAL
-  Biome: DESERT
+  Reasons: NATURAL
+  Biomes: DESERT
   Water: false
   Day: false
   Location:
@@ -30,10 +30,10 @@ WOLF:
     - world_the_end
 ```
 * **Enable** - Default is true.
-* **Reason** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
+* **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `If you have MythicMobs, the "CUSTOM" reason does not work.`
-* **Biome** - The type of entity [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
+* **Biomes** - The type of entity [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * **Water** - The spawn location is in the water or air.
 * **Day** - The time is day or night.
 * **Location** - The world of entity spawn.
@@ -46,8 +46,12 @@ WOLF:
   Groups:
     1:
       Chance: 0
-      Reason: NATURAL
-      Biome: DESERT
+      Reasons: 
+        - NATURAL
+        - SPAWNER
+      Biomes: 
+        - DESERT
+        - FOREST
       Water: true
       Day: false
       Location:
@@ -57,7 +61,7 @@ WOLF:
           Z: "-1000 ~ 1000"
     2:
       Chance: 0
-      Reason: SPAWNER
+      Reasons: SPAWNER
       Location:
         world:
           "!X": 1000
@@ -65,7 +69,7 @@ WOLF:
         world_nether: []
     3:
       Chance: 0
-      Reason: SPAWNER_EGG
+      Reasons: SPAWNER_EGG
       Location:
         world_the_end:
           R: 1000
@@ -101,39 +105,39 @@ WaterMobs:
 ```
 WaterMobs:
   Chance: 0.2
-  Reason: NATURAL
+  Reasons: NATURAL
 ```
 ### 2. BAT
 ```
 BAT:
   Chance: 0.2
-  Reason: NATURAL
+  Reasons: NATURAL
 ```
 ### 3. PHANTOM
 ```
 PHANTOM:
   Chance: 0.3
-  Reason: NATURAL
+  Reasons: NATURAL
 ```
 ### 4. GUARDIAN
 ```
 GUARDIAN:
   Chance: 0.01
-  Reason: NATURAL
+  Reasons: NATURAL
 ```
 ### 5. IRON_GOLEM
 ```
 IRON_GOLEM:
   Enable: false
   Chance: 0.3
-  Reason: VILLAGE_DEFENSE
+  Reasons: VILLAGE_DEFENSE
 ```
 ### 6. PIG_ZOMBIE
 ```
 PIG_ZOMBIE:
   Enable: false
   Chance: 0.5
-  Reason: NETHER_PORTAL
+  Reasons: NETHER_PORTAL
 ```
 ### 7. WITHER_SKELETON
 It will only has 10% chance if a wither_skeleton spawn in wither_rose  
@@ -142,7 +146,7 @@ More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Block
 WITHER_SKELETON:
   Enable: false
   Chance: 0.1
-  Reason: NATURAL
+  Reasons: NATURAL
   Blocks:
     - WitherRose
 ```
@@ -153,7 +157,7 @@ More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Block
 HUSK:
   Enable: false
   Chance: 0
-  Reason: NATURAL
+  Reasons: NATURAL
   Blocks:
     WATER:
       Range:
