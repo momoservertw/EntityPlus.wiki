@@ -32,3 +32,4 @@ Commands:
   - 'console: Say hi! This is a test message.'
   - 'broadcast: hi! This is another test message.'
 ```
+***
