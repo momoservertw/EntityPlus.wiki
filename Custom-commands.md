@@ -4,11 +4,10 @@ To execute custom commands. You can use this option in following features.
 * [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)
 ***
 **Index:**  
-- [log](#log)
-- [/entityplus help](#entityplus-help)
-- [/entityplus reload](#entityplus-reload)
+- [Types](#Types)
+- [Examples](#Examples)
 ***
-
+### Types
 > Commands can be executed by following types.
 > Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
 * **log** - sends the message to server's console.  
@@ -24,7 +23,7 @@ To execute custom commands. You can use this option in following features.
 * **nearby-bungee** - executes BungeeCord command. (need BungeeCord)  
 * **nearby-switch** sends player to another server. (need BungeeCord)  
 
-### Example
+### Examples
 ```
 Commands:
   - "log: &e%spawner% spawner &cat %world%(%loc_x%, %loc_y%, %loc_z%) has been &eremoved&f, nearby players: &e%nearbyplayers%"
