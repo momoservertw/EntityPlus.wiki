@@ -4,6 +4,7 @@
 - [/entityplus reload](#entityplus-reload)
 - [/entityplus version](#entityplus-version)
 ***
+＊<>: necessary, []: optional  
 ### `/entityplus`
 Displays main command menu.
 ### `/entityplus help`
