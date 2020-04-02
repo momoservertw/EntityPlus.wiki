@@ -1,4 +1,4 @@
-To specify some locations. Support radius and comparison operators
+To specify some locations. Support radius and comparison operators.
 ***
 **Index:**  
 - [World list example](#World-list-example)
@@ -63,6 +63,9 @@ Location:
 
 **R: 1000**  
 > Radius: 1000  Center: "0, 0"
+
+**"!R": 1000**  
+> Radius: outside of 1000  Center: "0, 0"
 
 **R: "1000 100 100"**
 > Radius: 1000  Center: "100, 100"
