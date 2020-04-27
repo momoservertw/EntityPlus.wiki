@@ -20,9 +20,11 @@ No-Damage:
 ```
 * **No-Damage** - The group name.
 * **Action**
-  * **Kill** - Kill the creature.
-  * **Damage** - Change the damage to "1".
-  * **Damage-Rate** - Change the damage to "0.1".
+  * **Health** - Sets the health of creature to "1".
+  * **Kill** - Kills the creature and drop items.
+  * **Remove** - Removes the creature.
+  * **Damage** - Changes the damage to "1".
+  * **Damage-Rate** - Changes the damage to "0.1".
 ***
 ## Simple example
 Kill a zombie if it hurt by wither.
