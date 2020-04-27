@@ -1,7 +1,8 @@
 Control entity spawn chance and conditions.
 ***
 **Index:**  
-- [Basic example](#Simple-example)
+- [Basic example](#Basic-example)
+- [Simple example](#Simple-example)
 - [Advanced example](#Advanced-example)
 - [Other examples](#Other-examples)
   - [Fast-Kill](#1-Fast-Kill) 
@@ -11,61 +12,71 @@ Control entity spawn chance and conditions.
   - [Ex-Cerberus](#5-Ex-Cerberus)
 ***
 ## Basic example
+Set all damage to 0 to all creatures.
 ```
-Damage:
-  Enable: false
-  Default-Target: creatures
-  Control:
-    Fast-Kill-Wither:
-      Action:
-        Kill: true
-      Reasons:
-        - WITHER
+No-Damage:
+  Action:
+    Damage: 0
 ```
-* **Default-Target** - The default target in the list. Options: all, creatures
-* **Fast-Kill-Wither** - The custom control group name.
+* **Fast-Kill-Wither** - The group name.
 * **Action**
   * **Kill** - If the conditions are match, the creature will be killed.
   * **Damage** - Change the damage to "1".
   * **Damage-Rate** - Change the damage to "0.1".
-* **Reason** - The type of damage [reason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#BLOCK_EXPLOSION).  
+***
+## Simple example
+Kill a zombie if it hurt by wither effect.
+```
+Fast-Kill-Wither:
+  Reasons:
+    - WITHER
+  Action:
+    Kill: true
+  List:
+    - ZOMBIE
+```
+* **Fast-Kill-Wither** - The group name.
+* **Reason** - The type of damage [reason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#BLOCK_EXPLOSION).
+* **Action**
+  * **Kill** - If the conditions are match, the creature will be killed.
+  * **Damage** - Change the damage to "1".
+  * **Damage-Rate** - Change the damage to "0.1".
+* **List** - The list of [creature types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 ***
 ## Advanced example
+Set zombie damage to 0 if it attacked by another entity on the grass block.  
+And it will not affect nearby players in 10 blocks.
 ```
-Damage:
-  Enable: false
-  Control:
-    No-Damage:
-      Enable: true
-      No-Player-Range: 10
-      Damage: "> 0"
-      Action:
-        Damage: 0
-      Reasons:
-        - ENTITY_ATTACK
-      Location:
-        - world
-        - world_nether
-        - world_the_end
-      Blocks:
-        GRASS_BLOCK:
-          Offset: -1
-          Ignore:
-            Machines:
-              Offset: 0
-              List:
-                - GRASS
-      List:
-        - ZOMBIE
-      Ignore-List: []
-      MythicMobs-List: []
-      MythicMobs-Ignore-List: []
+No-Damage:
+  Enable: true
+  No-Player-Range: 10
+  Reasons:
+    - ENTITY_ATTACK
+  Action:
+    Damage: 0
+  Location:
+    - world
+    - world_nether
+    - world_the_end
+  Blocks:
+    GRASS_BLOCK:
+      Offset: -1
+      Ignore:
+        Machines:
+          Offset: 0
+          List:
+            - GRASS
+  List:
+    - ZOMBIE
+  Ignore-List: []
+  MythicMobs-List: []
+  MythicMobs-Ignore-List: []
 ```
 * **Enable** -  Default is true.
 * **No-Player-Range** - If the creature is close to the player, it will not kill creature or skip the duration of damage.
-* **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
-* **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
-* **List** - The list of [creature type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). It will affect to every creatures, if you set this option to "[]". You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+* **Location** - Location of the world. More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
+* **Blocks** - Stand on a grass block. More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
+* **List** - The list of [creature types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). It will affect to every creatures, if you set this option to "[]". You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)  
 * **Ignore-List** - The creature in the list will not be damaged or killed.  
 * **MythicMobs-List** - The type of [MythicMobs](https://mythicmobs.net/index.php).  
 * **Ignore-List** - The [MythicMobs](https://mythicmobs.net/index.php) in the list will not be damaged or killed.  
@@ -116,36 +127,36 @@ It will not execute kill action if there is player nearby.
 ### 4. End-Portal-Duplicate
 It will prevent creature from dying if the creature is nearby the block end_portal.
 ```
-    End-Portal-Duplicate:
-      Enable: true
-      Health: "<= 5"
-      Damage: ">= 5"
-      Kill: true
-      No-Player-Range: 10
-      Modified-Damage: 0
-      Blocks:
-        END_PORTAL:
-          Range:
-            X: 3
-            Y: 5
-            Z: 3
-      List:
-        - ChestedHorse
+End-Portal-Duplicate:
+  Enable: true
+  Action:
+    Damage: 0
+  Blocks:
+    END_PORTAL:
+      Range:
+        X: 3
+        Y: 5
+        Z: 3
+  Location:
+    - world
+    - world_nether
+  List:
+    - ChestedHorse
 ```
-### 5. Ex-Cerberus
+### 5. Cerberus
 Wolf will not get hurt by fire and lava.
 ```
-    Ex-Cerberus:
-      Enable: false
-      Modified-Damage: 0
-      Reasons:
-        - HOT_FLOOR
-        - FIRE
-        - FIRE_TICK
-        - LAVA
-      List:
-        - WOLF
-      Location:
-        - underworld
+Cerberus:
+  Enable: false
+  Modified-Damage: 0
+  Reasons:
+    - HOT_FLOOR
+    - FIRE
+    - FIRE_TICK
+    - LAVA
+  List:
+    - WOLF
+  Location:
+    - underworld
 ```
 ***
