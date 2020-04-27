@@ -11,7 +11,7 @@ MythicMobs-Drop:
   Multipliers:
     1:                  # The priority of this group. It must be a number.
       money: 1.5        # Give 150% money to player.
-      exp: 2            # Give 150% exp to player.
+      exp: 1.5            # Give 150% exp to player.
     2:
       money: 2
       exp: 2
