@@ -6,6 +6,8 @@ Control entities spawn chance and conditions.
 - [Simple example](#Simple-example)
 - [Advanced example](#Advanced-example)
 - [Custom Groups example](#Custom-Groups-example)
+- [Spawn Limit example](#Spawn-Limit-example)
+- [Other examples](#Other-examples)
 ***
 ## Basic example
 ```
@@ -32,11 +34,12 @@ WOLF:
 * **Enable** - Default is true.
 * **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
+* **Ignore-Reasons** - The type of entity [spawn season]  
 `If you have MythicMobs, the "CUSTOM" reason does not work.`
 * **Biomes** - The type of entity [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * **Water** - The spawn location is in the water or air.
 * **Day** - The time is day or night.
-* **Location** - The world of entity spawn.
+* **Location** - The worlds of entity spawn.
 ***
 ## Advanced example
 You can add unlimited groups to check difference conditions.
@@ -90,15 +93,51 @@ WOLF:
               - Item-Machines
 ```
 * **1:** - The group name. You can set any name you want.
-* **Location** - Location of the world. More information on page "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
-* **Blocks** - Blocks near the location. More information on page "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
+* **Location** - Location of the world. More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
+* **Blocks** - Blocks near the location. More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ***
 ## Custom Groups example
 ```
 WaterMobs:
+  Priority: 0
   Chance: 0.3
 ```
-* **EntityType** - You can set the entity type from groups.yml. More information is in [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+* **EntityType** - You can set the entity type from groups.yml. More information: [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+* **Priority** - The priority for checking the control list. The highest one will be select.
+***
+## Spawn Limit example
+```
+NormalMobs:
+  Enable: true
+  Priority: 0
+  Ignore-Reasons:
+    - SPAWNER_EGG
+  Location:
+    - world
+    - world_nether
+    - world_the_end
+  # If there are too many creatures over the spawn location, it will prevent spawning creatures.
+  # Wiki - Spawn-Limit: https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit
+  Limit:
+    Purge: true
+    # The chance of spawn creatures if the creature amount over the Max_Amount. Set "0" to cancel spawn every excess creatures.
+    Chance: 0
+    # The maximum amount near the spawn location.
+    Amount: 5
+    Range:
+      X: 8
+      Y: 5
+      Z: 8
+  # If player is AFK, it will reduce creatures' spawn chance.
+  # Need plugin: CMI
+  # Bypass permission: entityplus.bypass.spawnlimit.afk
+  AFK-Limit:
+    Chance: 0
+    Range:
+      X: 8
+      Y: 5
+      Z: 8
+```
 ***
 ## Other examples
 ### 1. WaterMobs
@@ -107,39 +146,21 @@ WaterMobs:
   Chance: 0.2
   Reasons: NATURAL
 ```
-### 2. BAT
-```
-BAT:
-  Chance: 0.2
-  Reasons: NATURAL
-```
-### 3. PHANTOM
-```
-PHANTOM:
-  Chance: 0.3
-  Reasons: NATURAL
-```
-### 4. GUARDIAN
-```
-GUARDIAN:
-  Chance: 0.01
-  Reasons: NATURAL
-```
-### 5. IRON_GOLEM
+### 2. IRON_GOLEM
 ```
 IRON_GOLEM:
   Enable: false
   Chance: 0.3
   Reasons: VILLAGE_DEFENSE
 ```
-### 6. PIG_ZOMBIE
+### 3. PIG_ZOMBIE
 ```
 PIG_ZOMBIE:
   Enable: false
   Chance: 0.5
   Reasons: NETHER_PORTAL
 ```
-### 7. WITHER_SKELETON
+### 4. WITHER_SKELETON
 It will only has 10% chance if a wither_skeleton spawn in wither_rose  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks), [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ```
@@ -150,7 +171,7 @@ WITHER_SKELETON:
   Blocks:
     - WitherRose
 ```
-### 8. No husk nearby water
+### 5. No husk nearby water
 It will prevent husk spawns nearby water.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ```
