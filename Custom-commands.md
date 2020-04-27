@@ -1,34 +1,30 @@
-To execute custom commands. You can use this option in following features.
-* [Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn) - Execute commands when changing a spawner.  
-* [Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)
-* [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)
-***
-**Index:**  
-- [Types](#Types)
-- [Examples](#Examples)
-***
-### Types
-> Commands can be executed by following types.
-> Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
-* **log** - sends the message to server's console.  
+Commands can be executed by following types.  
+Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
+* **log** - sends the message to console.  
 * **broadcast** - sends the message to all players.  
 * **console** - executes the command by server.  
-
-> These command types can be executed by every player near the location.
-* **nearby-console** - executes the command by server.  
-* **nearby-op** - executes the player command as operator. It will bypass that command permission.  
-* **nearby-player** - executes the player command.  
-* **nearby-chat** - sends chat message from player.  
-* **nearby-message** - sends message to player.  
-* **nearby-bungee** - executes BungeeCord command. (need BungeeCord)  
-* **nearby-switch** sends player to another server. (need BungeeCord)  
-
-### Examples
+* **bungee** - executes BungeeCord command. (need BungeeCord)  
+***
+When the command has a target.
+* **op** - executes the player command as operator. It will bypass that command permission.  
+* **player** - executes the player command.  
+* **chat** - sends chat message from player.  
+* **message** - sends message to player.  
+* **switch** sends player to another server. (need BungeeCord)  
+***
+When the command has multiple targets.
+* **all-op** - executes the player command as operator for every target. It will bypass that command permission.  
+* **all-player** - executes the player command for every target.  
+* **all-chat** - sends chat message from player for every target.  
+* **all-message** - sends message to player for every target.  
+* **all-switch** sends player to another server for every target. (need BungeeCord)  
+***
+### Example
 ```
 Commands:
-  - "log: &e%spawner% spawner &cat %world%(%loc_x%, %loc_y%, %loc_z%) has been &eremoved&f, nearby players: &e%nearbyplayers%"
-  - "nearby-message: &e%spawner% spawner &fat %world%(%loc_x%, %loc_y%, %loc_z%) has been &eremoved&f."
-  - 'console: Say hi! This is a test message.'
-  - 'broadcast: hi! This is another test message.'
+  - "log: &aCustom command: log"
+  - "player: msg %player% &aCustom command: player"
+  - 'console: say &aCustom command: console'
+  - 'broadcast: &aCustom command: broadcast'
 ```
 ***
