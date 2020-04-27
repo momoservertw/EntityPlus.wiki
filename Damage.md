@@ -12,22 +12,22 @@ Control entity spawn chance and conditions.
   - [Cerberus](#5-Cerberus)
 ***
 ## Basic example
-Set all damage to 0 to all creatures.
+Set all damage to 0 for creatures.
 ```
 No-Damage:
   Action:
     Damage: 0
 ```
-* **Fast-Kill-Wither** - The group name.
+* **No-Damage** - The group name.
 * **Action**
-  * **Kill** - If the conditions are match, the creature will be killed.
+  * **Kill** - Kill the creature.
   * **Damage** - Change the damage to "1".
   * **Damage-Rate** - Change the damage to "0.1".
 ***
 ## Simple example
-Kill a zombie if it hurt by wither effect.
+Kill a zombie if it hurt by wither.
 ```
-Fast-Kill-Wither:
+Kill-By-Wither:
   Reasons:
     - WITHER
   Action:
@@ -35,19 +35,14 @@ Fast-Kill-Wither:
   List:
     - ZOMBIE
 ```
-* **Fast-Kill-Wither** - The group name.
 * **Reason** - The type of damage [reason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#BLOCK_EXPLOSION).
-* **Action**
-  * **Kill** - If the conditions are match, the creature will be killed.
-  * **Damage** - Change the damage to "1".
-  * **Damage-Rate** - Change the damage to "0.1".
 * **List** - The list of [creature types](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 ***
 ## Advanced example
 Set zombie damage to 0 if it attacked by another entity on the grass block.  
 And it will not affect nearby players in 10 blocks.
 ```
-No-Damage:
+No-Entity-Damage:
   Enable: true
   No-Player-Range: 10
   Reasons:
@@ -84,7 +79,6 @@ No-Damage:
 ## Other examples
 ### 1. Fast-Kill
 Kill dying creatures directly and save CPU performance.
-It will not execute kill action if there is player nearby.
 ```
 Fast-Kill:
   Enable: true
@@ -131,7 +125,7 @@ Fast-Kill-WitherRose:
 ```
 ***
 ### 4. End-Portal-Duplicate
-It will prevent creature from dying if the creature is nearby the block end_portal.
+Prevent creatures from dying if they are nearby the block end_portal.
 ```
 End-Portal-Duplicate:
   Enable: true
