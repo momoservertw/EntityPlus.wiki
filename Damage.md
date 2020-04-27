@@ -86,43 +86,46 @@ No-Damage:
 Kill dying creatures directly and save CPU performance.
 It will not execute kill action if there is player nearby.
 ```
-    Fast-Kill:
-      Enable: true
-      No-Player-Range: 10
-      Kill: true
-      Reasons:
-        - CRAMMING
-        - DRYOUT
+Fast-Kill:
+  Enable: true
+  No-Player-Range: 10
+  Action:
+    Kill: true
+  Reasons:
+    - CRAMMING
+    - DRYOUT
 ```
 ### 2. Fast-Kill-HatFloor
 ```
-    Fast-Kill-HatFloor:
-      Enable: true
-      No-Player-Range: 10
-      Kill: true
+Fast-Kill-HatFloor:
+  Enable: true
+  No-Player-Range: 10
+  Action:
+    Kill: true
+  Reasons:
+    - HOT_FLOOR
+  Blocks:
+    MAGMA_BLOCK:
+      Offset: -1
       Reasons:
         - HOT_FLOOR
-      Blocks:
-        MAGMA_BLOCK:
-          Offset: -1
-          Reasons:
-            - HOT_FLOOR
-          Ignore:
-            Machines:
-              Offset: 0
-              List:
-                - Item-Machines
+      Ignore:
+        Machines:
+          Offset: 0
+          List:
+            - Item-Machines
 ```
 ### 3. Fast-Kill-WitherRose
 ```
-    Fast-Kill-WitherRose:
-      Enable: true
-      No-Player-Range: 5
-      Kill: true
-      Reasons:
-        - WITHER
-      Blocks:
-        - WitherRose
+Fast-Kill-WitherRose:
+  Enable: true
+  No-Player-Range: 10
+  Action:
+    Kill: true
+  Reasons:
+    - WITHER
+  Blocks:
+    - WitherRose
 ```
 ### 4. End-Portal-Duplicate
 It will prevent creature from dying if the creature is nearby the block end_portal.
@@ -148,7 +151,8 @@ Wolf will not get hurt by fire and lava.
 ```
 Cerberus:
   Enable: false
-  Modified-Damage: 0
+  Action:
+    Damage: 0
   Reasons:
     - HOT_FLOOR
     - FIRE
