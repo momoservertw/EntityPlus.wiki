@@ -95,6 +95,7 @@ Fast-Kill:
     - CRAMMING
     - DRYOUT
 ```
+***
 ### 2. Fast-Kill-HatFloor
 ```
 Fast-Kill-HatFloor:
@@ -115,6 +116,7 @@ Fast-Kill-HatFloor:
           List:
             - Item-Machines
 ```
+***
 ### 3. Fast-Kill-WitherRose
 ```
 Fast-Kill-WitherRose:
@@ -127,6 +129,7 @@ Fast-Kill-WitherRose:
   Blocks:
     - WitherRose
 ```
+***
 ### 4. End-Portal-Duplicate
 It will prevent creature from dying if the creature is nearby the block end_portal.
 ```
@@ -146,6 +149,7 @@ End-Portal-Duplicate:
   List:
     - ChestedHorse
 ```
+***
 ### 5. Cerberus
 Wolf will not get hurt by fire and lava.
 ```
