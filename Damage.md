@@ -9,7 +9,7 @@ Control entity spawn chance and conditions.
   - [Fast-Kill-HatFloor](#2-Fast-Kill-HatFloor)
   - [Fast-Kill-WitherRose](#3-Fast-Kill-WitherRose)
   - [End-Portal-Duplicate](#4-End-Portal-Duplicate)
-  - [Ex-Cerberus](#5-Ex-Cerberus)
+  - [Cerberus](#5-Cerberus)
 ***
 ## Basic example
 Set all damage to 0 to all creatures.
