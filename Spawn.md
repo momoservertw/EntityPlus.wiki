@@ -116,28 +116,41 @@ NormalMobs:
     - world
     - world_nether
     - world_the_end
-  # If there are too many creatures over the spawn location, it will prevent spawning creatures.
-  # Wiki - Spawn-Limit: https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit
   Limit:
+    Enable: false
     Purge: true
-    # The chance of spawn creatures if the creature amount over the Max_Amount. Set "0" to cancel spawn every excess creatures.
     Chance: 0
-    # The maximum amount near the spawn location.
     Amount: 5
     Range:
       X: 8
       Y: 5
       Z: 8
-  # If player is AFK, it will reduce creatures' spawn chance.
-  # Need plugin: CMI
-  # Bypass permission: entityplus.bypass.spawnlimit.afk
+    Ignore-List: []
+    MythicMobs-Ignore-List: []
   AFK-Limit:
+    Enable: false
+    Purge: true
     Chance: 0
     Range:
       X: 8
       Y: 5
       Z: 8
+    Ignore-List: []
+    MythicMobs-Ignore-List: []
 ```
+### Limit
+If there are too many creatures over the spawn location, it will prevent spawning creatures.  
+It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".  
+* **Purge** - Purge the creatures if there are too many creatures when loading the map. More information: https://github.com/momoservertw/EntityPlus/wiki/Purge
+* **Chance** - The chance of spawn creatures if the creature amount over the Max_Amount. Set "0" to cancel spawn every excess creatures.
+* **Max-Amount** - The maximum amount near the spawn location.
+* **Range** - The checking range of the spawn location.  
+* **Ignore-List** - The ignore list of creatures. It will not count in the limit amount.  
+* **MythicMobs-Ignore-List** - The ignore list of MythicMobs. It will not count in the limit amount. 
+### AFK-Limit
+Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/).  
+The creature spawn limit when a player is AFK.  
+> Bypass permission: **entityplus.bypass.spawnlimit.afk**
 ***
 ## Other examples
 ### 1. WaterMobs
