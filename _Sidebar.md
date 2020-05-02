@@ -9,7 +9,6 @@
 
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-* **[Spawn Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limit)**
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
 * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Damage Skip Duration](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)**
