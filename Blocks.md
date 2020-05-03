@@ -7,7 +7,7 @@ Checking the blocks near the location. You can use this option in following feat
 - [Advance-Example](#Advance-Example)
 ***
 ## Range
-> Check if there are matching materials nearby.
+Check if there are matching materials nearby.  
 ```
 Blocks:
   Lava:
@@ -29,8 +29,8 @@ Blocks:
 * **Range** - The checking range.
 ***
 ## Offset
-> Check if the relative Y-block material is match.
-> For example, "0" in the block and "-1" on the block and "2" below the block.
+Check if the relative Y-block material is match.  
+For example, "0" in the block and "-1" on the block and "2" below the block.  
 ```
 Blocks:
   Lava:
@@ -41,7 +41,7 @@ Blocks:
 * **Offset** - The
 ***
 ## Ignore
-> Check if the location has certain blocks.
+Check if the location has certain blocks.  
 ```
 Blocks:
   Lava:
@@ -79,6 +79,11 @@ Blocks:
           Z: 3
       Water: []
   Water: []
+```
+```
+Blocks:
+  - Lava
+  - Water
 ```
 * **Water** - The [custom groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) settings in groups.yml.
 ***
