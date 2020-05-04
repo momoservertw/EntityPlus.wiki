@@ -2,43 +2,33 @@ Checking the blocks near the location. You can use this option in following feat
 ***
 **Index:**  
 - [Range](#Range)
-- [Offset](#Offset)
 - [Ignore](#Ignore)
+- [Simple-Example](#Simple-Example)
 - [Advance-Example](#Advance-Example)
 ***
 ## Range
-Check if there are matching materials nearby.  
+Check if there are certain materials nearby.  
+It will only succeed when there are "LAVA" or "WATER" nearby the location.
 ```
 Blocks:
   Lava:
     Types:
       - LAVA
-    Range:
-      X: 3
-      Y: 5
-      Z: 3
-  Water:
-    Types:
       - WATER
     Range:
       X: 3
       Y: 5
       Z: 3
 ```
-* **Types** - The list of checking blocks. You can use "[Custom Group](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)" here.
-* **Range** - The checking range.
-***
-## Offset
-Check if the relative Y-block material is match.  
-For example, "0" in the block and "-1" on the block and "2" below the block.  
-```
-Blocks:
-  Lava:
-    Types:
-      - LAVA
-    Offset: -1
-```
-* **Offset** - The
+* **Types** - The list of blocks. You can use "[Custom Group](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)" here.
+* **Range** - The checking range form the center.  
+
+| Coordinate | Description |
+| --- | --- |
+| X: 0 | At the same coordinate. It is the default value if you don't add the coordinate settings. |  
+| X: 3 | "3" blocks around the center. |  
+| R: 3 | The radius of the center is within "3" blocks. It will  override the "X" and "Z" settings. |
+| V: 1 | At the vertical of the center. (1: On the block, 0: In the block, -1: Below the block) It will override the "Y" settings. |  
 ***
 ## Ignore
 Check if the location has certain blocks.  
