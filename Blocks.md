@@ -1,4 +1,4 @@
-Checking the blocks near the location. You can use this option in following features.
+Checking the blocks near the location.
 ***
 **Index:**  
 - [Search](#Search)
