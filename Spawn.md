@@ -28,8 +28,10 @@ Wolf:
     - WOLF
   Priority: 3
   Chance: 0.3
-  Reasons: NATURAL
-  Biomes: DESERT
+  Reasons:
+    - NATURAL
+  Biomes: 
+    - DESERT
   Water: false
   Day: false
   Location:
@@ -38,15 +40,16 @@ Wolf:
     - world_the_end
 ```
 * **Enable** - Default is true.
-* **Priority** - The priority for checking the same entity. The highest one will be select. Default value: "0" (Recommend: "0" creatures, "1" animals/monsters..., "2" custom groups, "3" single entity)
-* **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
+* **Priority** - The priority for checking the same entity. The highest one will be select. Default value: "0"  
+`Recommend: "0" creatures, "1" animals/monsters..., "2" custom groups, "3" single entity`
+* **Reasons** - The type of entity [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
-* **Ignore-Reasons** - The type of entity [spawn season]  
+* **Ignore-Reasons** - The type of entity spawn reasons.
 `If you have MythicMobs, the "CUSTOM" reason does not work.`
 * **Biomes** - The type of entity [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
-* **Water** - The spawn location is in the water or air.
-* **Day** - The time is day or night.
-* **Location** - The worlds of entity spawn.
+* **Water** - The spawn location is in the water or on the air.
+* **Day** - The world time is day or night.
+* **Location** - The enable worlds.
 ***
 ## Advanced Example
 You can add unlimited groups to check difference conditions.
