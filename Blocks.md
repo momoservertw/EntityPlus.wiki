@@ -3,26 +3,26 @@ Checking the blocks near the location. You can use this option in following feat
 **Index:**  
 - [Search](#Search)
 - [Ignore](#Ignore)
-- [Simple-Example](#Simple-Example)
-- [Advance-Example](#Advance-Example)
+- [Custom Groups Example](#Custom-Groups-Example)
+- [Advance Example](#Advance-Example)
 ***
-## Range
+## Search
 Check if there are certain materials nearby.  
 It will only succeed when there are "LAVA" or "WATER" nearby the location.
 ```
 Blocks:
-  Lava:
+  Liquid:
     Types:
       - LAVA
       - WATER
     Search:
       S: 5
-      V: 3
+      Y: 3
 ```
 * **Types** - The list of blocks. You can use "[Custom Group](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)" here.
-* **Range** - The checking range form the center.  
+* **Search** - The Searching range form the center.  
 
-| Coordinate | Description |  
+| Search | Description |  
 | --- | --- |  
 | X: 3 | "3" blocks on both sides of the center. |  
 | X: 0 | At the same coordinate. It is the default value if you don't add the coordinate settings. |  
@@ -37,43 +37,52 @@ Blocks:
   Lava:
     Types:
       - LAVA
-    Offset: -1
+    Search:
+      S: 5
+      Y: 3
     Ignore:
       Ice:
         Types:
           - ICE
-          - SNOW
-          - SNOW_BLOCK
-        Range:
-          X: 3
-          Y: 5
-          Z: 3
+        Search:
+          S: 5
+          Y: 3
+      Snow:
+        Types:
+          - ICE
+        Search:
+          S: 3
+          Y: 1
 ```
 ***
-## Advance-Example
-```
-Blocks:
-  Lava:
-    Types:
-      - LAVA
-    Offset: -1
-    Ignore:
-      Ice:
-        Types:
-          - ICE
-          - SNOW
-          - SNOW_BLOCK
-        Range:
-          X: 3
-          Y: 5
-          Z: 3
-      Water: []
-  Water: []
-```
+## Custom Groups Example
+The settings from group.yml.
+More information: [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ```
 Blocks:
   - Lava
   - Water
+```
+***
+## Advance Example
+```
+Blocks:
+  Wither_Rose:
+    Types:
+      - WITHER_ROSE
+    Search:
+      V: 0
+  Magma_Block:
+    Types:
+      - MAGMA_BLOCK
+    Search:
+      V: -1
+    Ignore:
+      Ice:
+        Types:
+          - Machines
+        Search:
+          R: 2
 ```
 * **Water** - The [custom groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) settings in groups.yml.
 ***
