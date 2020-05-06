@@ -12,9 +12,8 @@ Control entities spawn chance and conditions.
 ## Basic Example
 ```
 Wolf:
-  Types: 
-    - WOLF
-  Chance: 0.3
+  Types: WOLF
+  Chance: 0
 ```
 * **Wolf** - The group name.
 * **WOLF** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
@@ -27,7 +26,7 @@ Wolf:
   Types: 
     - WOLF
   Priority: 3
-  Chance: 0.3
+  Chance: 0.2
   Reasons:
     - NATURAL
   Biomes: 
