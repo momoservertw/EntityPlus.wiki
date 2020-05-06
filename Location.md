@@ -2,7 +2,7 @@ To specify some locations. Support radius and comparison operators.
 ***
 **Index:**  
 - [World list Example](#World-list-Example)
-- [Advance Example](#World-list-Example)
+- [Area Example](#Area-Example)
 - [Coordinate Format](#Coordinate-Format)
 - [Range Format](#Range-Format)
 ***
@@ -13,25 +13,49 @@ Location:
   - world_nether
   - world_the_end
 ```
+| World Type | Description |  
+| --- | --- |  
+| WORLD_NAME | The world name. |  
+| global | All worlds. |
+| Custom-Groups | The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) |  
 ***
-## Advance Example
+## Area Example
 ```
 Location:
-  world:
-    X: 1000
-    Z: 1000
-    Y: ">= 80"
-  world_nether:
-    S: 1000
-    Y: ">= 80"
-  world_the_end:
-    "!R": 1000
-  world_custom: []
+　Normal:
+    Worlds:
+      - world
+    Area:
+      X: 1000
+      Z: 1000
+      Y: ">= 80"
+　Nether:
+    Worlds:
+      - world_nether:
+    Area:
+      S: 1000
+      Y: ">= 80"
+　End:
+    Worlds:
+      - world_the_end:
+    Area:
+      "!R": 1000
+  Other:
+    Worlds:
+      - world_custom
 ```
 * **world** - X: ±1000, Z: ±1000, Y: ≥80
 * **world_nether** - the radius (squared) of "1000" blocks and Y: ≥80 (As same as "world")  
 * **world_the_end** - Outside 【the radius (round) of "1000" blocks】.  
 * **world_custom** - In the world "world_custom".  
+***
+## Custom Group Example
+```
+Location:
+  - World
+  - Nether
+  - End
+```
 ***
 ## **Coordinate Format**
 ### X: 1000
