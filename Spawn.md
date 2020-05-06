@@ -86,7 +86,7 @@ Wolf:
       Ignore:
         - Item-Machines
 ```
-* **Priority** - The priority for checking the same entity. The highest one will be select. Default: "0".
+* **Priority** - The priority for checking the same entity. The highest one will be select. Default: "0". (Recommend: "0" vcreatures, "1" animals/monsters..., "2" )
 * **Location** - Location of the world. More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
 * **Blocks** - Blocks near the location. More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ***
@@ -106,7 +106,7 @@ NormalMobs:
   Enable: true
   Types: 
     - NormalMobs
-  Priority: 0
+  Priority: 1
   Ignore-Reasons:
     - SPAWNER_EGG
   Location:
@@ -175,7 +175,7 @@ Iron_Golem:
   Enable: false
   Types: 
     - IRON_GOLEM
-  Priority: 3
+  Priority: 2
   Chance: 0.3
   Reasons: VILLAGE_DEFENSE
 ```
@@ -187,7 +187,7 @@ Pig_Zombie:
   Enable: false
   Types: 
     - PIG_ZOMBIE
-  Priority: 3
+  Priority: 2
   Chance: 0.5
   Reasons: NETHER_PORTAL
 ```
@@ -199,7 +199,7 @@ Wither_Skeleton:
   Enable: false
   Types: 
     - WITHER_SKELETON
-  Priority: 3
+  Priority: 2
   Chance: 0.1
   Reasons: NATURAL
   Blocks:
@@ -213,7 +213,7 @@ Husk:
   Enable: false
   Types: 
     - HUSK
-  Priority: 3
+  Priority: 2
   Chance: 0
   Reasons: NATURAL
   Blocks:
