@@ -121,6 +121,21 @@ Wolf:
 ## Limit Example
 If there are too many creatures over the spawn location, it will prevent spawning creatures.  
 It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
+### Basic
+```
+Wolf:
+  Types: WOLF
+  Chance: 0
+  Limit:
+    Enable: false
+    Chance: 0
+    Amount: 5
+    Search:
+      X: 8
+      Z: 8
+      Y: 5
+```
+### Advanced
 ```
 Wolf:
   Types: WOLF
@@ -130,6 +145,10 @@ Wolf:
     Purge: true
     Chance: 0
     Amount: 5
+    AFK:
+      Enable: true
+      Chance: 0
+      Amount: 0
     Search:
       X: 8
       Z: 8
@@ -138,14 +157,8 @@ Wolf:
     Ignore-List: []
     MythicMobs-List: []
     MythicMobs-Ignore-List: []
-  AFK-Limit:
-    Enable: false
-    Purge: true
-    Chance: 0
-    Amount: 0
 ```
-### Limit
-* **Purge** - Purge the creatures if there are too many creatures. More information: https://github.com/momoservertw/EntityPlus/wiki/Purge
+* **Purge** - Purge the creatures if there are too many creatures. More information: [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)
 * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.
 * **Amount** - The maximum creature amount near the spawn location.
 * **List** - The list of creatures will be calculated. Remove this group to calculate all creatures.  
@@ -153,18 +166,15 @@ Wolf:
 * **MythicMobs-List** - The list of MythicMobs will be calculated. Remove this group to calculate all MythicMobs.  
 * **MythicMobs-Ignore-List** - The ignore list of MythicMobs. It will not count in the limit amount. 
 * **Search** - The Searching range form the center.  
-
-### AFK-Limit
-Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/).  
-Set the low creature spawn chance if all nearby players are AFK.  
-> Bypass permission: **entityplus.bypass.spawnlimit.afk**
-* **Purge** - Purge the creatures if there are too many creatures.
-* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.  
-* **Amount** - The maximum creature amount near the spawn location. If you set this option to "0", it will purge every creatures in this entity group when execute the purge feature.  
+* **AFK**
+  * **Enable** -  Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). Set the low creature spawn chance if all nearby players are AFK.   
+`Bypass permission: entityplus.bypass.spawnlimit.afk`  
+  * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.
+  * **Amount** - The maximum creature amount near the spawn location. If you set this option to "0", it will purge every creatures in this entity group when execute the purge feature.  
 ***
 ## Other Examples
 ### 1. WaterMobs
-Reduce the spawn rate of water mobs like fishs.
+Reduce the spawn rate of water mobs like fishes.
 Does not affect players pour out the fish bucket.  
 ```
 WaterMobs:
