@@ -26,6 +26,7 @@ Wolf:
   Enable: false
   Types: 
     - WOLF
+  Priority: 3
   Chance: 0.3
   Reasons: NATURAL
   Biomes: DESERT
@@ -37,6 +38,7 @@ Wolf:
     - world_the_end
 ```
 * **Enable** - Default is true.
+* **Priority** - The priority for checking the same entity. The highest one will be select. Default value: "0" (Recommend: "0" creatures, "1" animals/monsters..., "2" custom groups, "3" single entity)
 * **Reasons** - The type of entity [spawn season](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html).  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 * **Ignore-Reasons** - The type of entity [spawn season]  
@@ -86,7 +88,6 @@ Wolf:
       Ignore:
         - Item-Machines
 ```
-* **Priority** - The priority for checking the same entity. The highest one will be select. Default: "0". (Recommend: "0" vcreatures, "1" animals/monsters..., "2" )
 * **Location** - Location of the world. More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
 * **Blocks** - Blocks near the location. More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ***
