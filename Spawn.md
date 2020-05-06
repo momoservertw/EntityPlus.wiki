@@ -11,16 +11,21 @@ Control entities spawn chance and conditions.
 ***
 ## Basic Example
 ```
-WOLF:
+Wolf:
+  Types: 
+    - WOLF
   Chance: 0.3
 ```
+* **Wolf** - The group name.
 * **WOLF** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 * **Chance** - The chance of the entity will spawn.
 ***
 ## Simple Example
 ```
-WOLF:
-  Enable: true
+Wolf:
+  Enable: false
+  Types: 
+    - WOLF
   Chance: 0.3
   Reasons: NATURAL
   Biomes: DESERT
@@ -44,71 +49,63 @@ WOLF:
 ## Advanced Example
 You can add unlimited groups to check difference conditions.
 ```
-WOLF:
+Wolf:
   Enable: false
-  Groups:
-    1:
-      Chance: 0
-      Reasons: 
-        - NATURAL
-        - SPAWNER
-      Biomes: 
-        - DESERT
-        - FOREST
-      Water: true
-      Day: false
-      Location:
-        world:
-          X: 1000
-          Y: ">= 80"
-          Z: "-1000 ~ 1000"
-    2:
-      Chance: 0
-      Reasons: SPAWNER
-      Location:
-        world:
-          "!X": 1000
-          "!Z": 1000
-        world_nether: []
-    3:
-      Chance: 0
-      Reasons: SPAWNER_EGG
-      Location:
-        world_the_end:
-          R: 1000
-      Blocks:
-        STONE:
-          Range:
-            X: 3
-            Y: 5
-            Z: 3
-        DIRT:
-          Offset: -1
-        GLASS:
-          Range:
-            Y: 1
-          Ignore:
-            Offset: 0
-            List:
-              - Item-Machines
+  Priority: 3
+  Types: 
+    - WOLF
+  Chance: 0
+  Reasons: 
+    - NATURAL
+    - SPAWNER
+  Biomes: 
+    - DESERT
+    - FOREST
+  Water: false
+  Day: false
+  Location:
+    world:
+      X: 1000
+      Y: ">= 80"
+      Z: "-1000 ~ 1000"
+  Blocks:
+    Wood:
+      Types:
+        - ACACIA_WOOD
+        - BIRCH_WOOD
+        - DARK_OAK_WOOD
+        - JUNGLE_WOOD
+        - OAK_WOOD
+        - SPRUCE_WOOD
+    Stone:
+      Types:
+        - STONE
+      Search:
+        S: 3
+        Y: 5
+      Ignore:
+        - Item-Machines
 ```
-* **1:** - The group name. You can set any name you want.
+* **Priority** - The priority for checking the same entity. The highest one will be select. Default: "0".
 * **Location** - Location of the world. More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
 * **Blocks** - Blocks near the location. More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ***
 ## Custom Groups Example
 ```
 WaterMobs:
+  Types: 
+    - WaterMobs
   Priority: 0
   Chance: 0.3
 ```
-* **EntityType** - You can set the entity type from groups.yml. More information: [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-* **Priority** - The priority for checking the control list. The highest one will be select.
+* **WaterMobs** - You can set the entity type from groups.yml. More information: [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ***
 ## Spawn Limit Example
 ```
 NormalMobs:
   Enable: true
+  Types: 
+    - NormalMobs
   Priority: 0
   Ignore-Reasons:
     - SPAWNER_EGG
@@ -160,22 +157,37 @@ The creature spawn limit when a player is AFK.
 ***
 ## Other Examples
 ### 1. WaterMobs
+Reduce the spawn rate of water mobs like fishs.
+Does not affect players pour out the fish bucket.  
 ```
 WaterMobs:
+  Types: 
+    - WaterMobs
+  Priority: 1
   Chance: 0.2
   Reasons: NATURAL
 ```
 ### 2. IRON_GOLEM
+Reduce the spawn rate of Iron_Golem when zombie invasion village.  
+Does not affect players creating iron puppets.  
 ```
-IRON_GOLEM:
+Iron_Golem:
   Enable: false
+  Types: 
+    - IRON_GOLEM
+  Priority: 3
   Chance: 0.3
   Reasons: VILLAGE_DEFENSE
 ```
 ### 3. PIG_ZOMBIE
+Reduce the spawn rate of Pig_Zombie when they through the nether portal.  
+Does not affect the spawn rate of natural pig zombies. 
 ```
-PIG_ZOMBIE:
+Pig_Zombie:
   Enable: false
+  Types: 
+    - PIG_ZOMBIE
+  Priority: 3
   Chance: 0.5
   Reasons: NETHER_PORTAL
 ```
@@ -183,8 +195,11 @@ PIG_ZOMBIE:
 It will only has 10% chance if a wither_skeleton spawn in wither_rose  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks), [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ```
-WITHER_SKELETON:
+Wither_Skeleton:
   Enable: false
+  Types: 
+    - WITHER_SKELETON
+  Priority: 3
   Chance: 0.1
   Reasons: NATURAL
   Blocks:
@@ -194,8 +209,11 @@ WITHER_SKELETON:
 It will prevent husk spawns nearby water.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ```
-HUSK:
+Husk:
   Enable: false
+  Types: 
+    - HUSK
+  Priority: 3
   Chance: 0
   Reasons: NATURAL
   Blocks:
