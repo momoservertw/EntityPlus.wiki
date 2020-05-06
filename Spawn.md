@@ -2,14 +2,14 @@ Control entities spawn chance and conditions.
 > If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass this feature.  
 ***
 **Index:**  
-- [Basic example](#Basic-example)
-- [Simple example](#Simple-example)
-- [Advanced example](#Advanced-example)
-- [Custom Groups example](#Custom-Groups-example)
-- [Spawn Limit example](#Spawn-Limit-example)
-- [Other examples](#Other-examples)
+- [Basic Example](#Basic-Example)
+- [Simple Example](#Simple-Example)
+- [Advanced Example](#Advanced-Example)
+- [Custom Groups Example](#Custom-Groups-Example)
+- [Spawn Limit Example](#Spawn-Limit-Example)
+- [Other Examples](#Other-Examples)
 ***
-## Basic example
+## Basic Example
 ```
 WOLF:
   Chance: 0.3
@@ -17,7 +17,7 @@ WOLF:
 * **WOLF** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 * **Chance** - The chance of the entity will spawn.
 ***
-## Simple example
+## Simple Example
 ```
 WOLF:
   Enable: true
@@ -41,7 +41,7 @@ WOLF:
 * **Day** - The time is day or night.
 * **Location** - The worlds of entity spawn.
 ***
-## Advanced example
+## Advanced Example
 You can add unlimited groups to check difference conditions.
 ```
 WOLF:
@@ -96,7 +96,7 @@ WOLF:
 * **Location** - Location of the world. More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
 * **Blocks** - Blocks near the location. More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ***
-## Custom Groups example
+## Custom Groups Example
 ```
 WaterMobs:
   Priority: 0
@@ -105,7 +105,7 @@ WaterMobs:
 * **EntityType** - You can set the entity type from groups.yml. More information: [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 * **Priority** - The priority for checking the control list. The highest one will be select.
 ***
-## Spawn Limit example
+## Spawn Limit Example
 ```
 NormalMobs:
   Enable: true
@@ -121,20 +121,18 @@ NormalMobs:
     Purge: true
     Chance: 0
     Amount: 5
-    Range:
-      X: 8
+    Search:
+      S: 8
       Y: 5
-      Z: 8
     Ignore-List: []
     MythicMobs-Ignore-List: []
   AFK-Limit:
     Enable: false
     Purge: true
     Chance: 0
-    Range:
-      X: 8
+    Search:
+      S: 8
       Y: 5
-      Z: 8
     Ignore-List: []
     MythicMobs-Ignore-List: []
 ```
@@ -144,15 +142,23 @@ It can avoid the bug of spawn MythicMobs without limit when you are using "Rando
 * **Purge** - Purge the creatures if there are too many creatures when loading the map. More information: https://github.com/momoservertw/EntityPlus/wiki/Purge
 * **Chance** - The chance of spawn creatures if the creature amount over the Max_Amount. Set "0" to cancel spawn every excess creatures.
 * **Max-Amount** - The maximum amount near the spawn location.
-* **Range** - The checking range of the spawn location.  
 * **Ignore-List** - The ignore list of creatures. It will not count in the limit amount.  
 * **MythicMobs-Ignore-List** - The ignore list of MythicMobs. It will not count in the limit amount. 
+* **Search** - The Searching range form the center.  
+
+| Search | Description |  
+| --- | --- |  
+| X: 3 | "3" blocks on both sides of the center. |  
+| X: 0 | At the same coordinate. It is the default value if you don't add the coordinate settings. |  
+| R: 3 | The radius (round) of the center is within "3" blocks. It will  override the "X" and "Z" settings. |  
+| S: 3 | The radius (squared) of the center is within "3" blocks. It will  override the "X" and "Z" settings. | 
+| V: 1 | At the vertical of the center. (ex. 1: On the block, 0: In the block, -1: Below the block) It will override the "Y" settings. |  
 ### AFK-Limit
 Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/).  
 The creature spawn limit when a player is AFK.  
 > Bypass permission: **entityplus.bypass.spawnlimit.afk**
 ***
-## Other examples
+## Other Examples
 ### 1. WaterMobs
 ```
 WaterMobs:
@@ -194,8 +200,7 @@ HUSK:
   Reasons: NATURAL
   Blocks:
     WATER:
-      Range:
-        X: 10
+      Search:
+        S: 10
         Y: 5
-        Z: 10
 ```
