@@ -31,13 +31,13 @@ Location:
       Y: ">= 80"
 　Nether:
     Worlds:
-      - world_nether:
+      - world_nether
     Area:
       S: 1000
       Y: ">= 80"
 　End:
     Worlds:
-      - world_the_end:
+      - world_the_end
     Area:
       "!R": 1000
   Other:
