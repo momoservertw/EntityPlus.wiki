@@ -215,5 +215,11 @@ Wither_Skeleton:
   Priority: 3
   Chance: 0.1
   Reasons: NATURAL
-  Blocks: inWitherRose
+  Blocks:
+    onWitherRose:
+      Types:
+        - WITHER_ROSE
+      Search:
+        S: 0
+        Y: 1
 ```
