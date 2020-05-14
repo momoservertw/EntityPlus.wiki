@@ -34,17 +34,18 @@ Spawn:
 Spawn:
   Control:
     Wolf:
-      Types: WOLF
+      Types:
+        - WOLF
       Chance: 0
 ```
 * **Wolf** - The name of this group.  
-* **Types** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).  
+* **Types** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). 
 
 | Entity Type | Description |  
 | --- | --- |  
 | ENTITY_TYPE| The entity type of a creature. |  
 | Custom Groups | The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) |  
-* **Chance** - The chance of the creature will spawn.
+* **Chance** - The chance of the creature will spawn. Default is "1".
 ***
 ## Simple Example
 ```
@@ -125,7 +126,6 @@ It can avoid the bug of spawn MythicMobs without limit when you are using "Rando
 ```
 Wolf:
   Types: WOLF
-  Chance: 0
   Limit:
     Enable: false
     Chance: 0
@@ -135,11 +135,14 @@ Wolf:
       Z: 8
       Y: 5
 ```
+* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures. Default is "0".  
+* **Amount** - The maximum creature amount near the spawn location.  
+* **Search** - The Searching range form the center.  
 ### Advanced
 ```
 Wolf:
   Types: WOLF
-  Chance: 0
+  Chance: 0.5
   Limit:
     Enable: false
     Purge: true
@@ -158,18 +161,15 @@ Wolf:
     MythicMobs-List: []
     MythicMobs-Ignore-List: []
 ```
-* **Purge** - Purge the creatures if there are too many creatures. More information: [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)
-* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.
-* **Amount** - The maximum creature amount near the spawn location.
+* **Purge** - Purge the creatures if there are too many creatures. More information: [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)  
 * **List** - The list of creatures will be calculated. Remove this group to calculate all creatures.  
 * **Ignore-List** - The ignore list of creatures. It will not count in the limit amount.  
 * **MythicMobs-List** - The list of MythicMobs will be calculated. Remove this group to calculate all MythicMobs.  
-* **MythicMobs-Ignore-List** - The ignore list of MythicMobs. It will not count in the limit amount. 
-* **Search** - The Searching range form the center.  
+* **MythicMobs-Ignore-List** - The ignore list of MythicMobs. It will not count in the limit amount.  
 * **AFK**
-  * **Enable** -  Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). Set the low creature spawn chance if all nearby players are AFK.   
+  * **Enable** -  Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). Set the low creature spawn chance if all nearby players are AFK.  
 `Bypass permission: entityplus.bypass.spawnlimit.afk`  
-  * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.
+  * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.  
   * **Amount** - The maximum creature amount near the spawn location. If you set this option to "0", it will purge every creatures in this entity group when execute the purge feature.  
 ***
 ## Other Examples
