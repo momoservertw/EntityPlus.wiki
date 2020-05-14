@@ -200,7 +200,7 @@ Does not affect the spawn rate of natural pig zombies.
 ```
 Pig_Zombie:
   Enable: false
-  Types:  PIG_ZOMBIE
+  Types: PIG_ZOMBIE
   Priority: 3
   Chance: 0.5
   Reasons: NETHER_PORTAL
@@ -216,10 +216,6 @@ Wither_Skeleton:
   Chance: 0.1
   Reasons: NATURAL
   Blocks:
-    onWitherRose:
-      Types:
-        - WITHER_ROSE
-      Search:
-        S: 0
-        Y: 1
+    - WitherRose
 ```
+* **WitherRose** - The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
