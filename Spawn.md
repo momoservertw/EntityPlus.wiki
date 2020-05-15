@@ -79,11 +79,12 @@ Wolf:
 * **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `The "CUSTOM" reason does not work on spawn MythicMobs.`  
-* **Ignore-Reasons** - The ignore spawn reasons of the creature.  
-* **Biomes** - The [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html) of creatures.
-* **Water** - The spawn location is in the water or on the air.
-* **Day** - The world time is day or night.
-* **Location** - The enable worlds.
+* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will override the option "Reasons".  
+* **Biomes** - The [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html) of creatures.  
+* **Ignore-Biomes** - The ignore spawn biomes of the creature. It will override the option "Biomes".  
+* **Water** - The spawn location is in the water or on the air.  
+* **Day** - The world time is day or night.  
+* **Location** - The enable worlds.  
 ***
 ## Location Example
 To specify some locations. Support radius and comparison operators.  
