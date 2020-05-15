@@ -17,13 +17,14 @@ Spawn:
   Enable: false
   Settings:
     Features:
-      Custom-Groups: true
+      MythicMobs: true
       Limit:
         Enable: true
         AFK: true
         Residnece-Flag: true
 ```
 * **Features**
+  * **MythicMobs** - Control MythicMobs spawn and conditions.
   * **Limit**
     * **Enable** - Limits the creature amount. More information: [Spawn limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn#spawn-limit-example)
     * **AFK** - Limits the creature amount when player is AFK. Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
@@ -72,12 +73,12 @@ Wolf:
 | Priority (recommend) | Description |  
 | --- | --- |  
 | 0 | 【Lowest】 All creatures. |  
-| 1 | 【Low】 animals/monsters... |  
-| 2 | 【High】 animal groups... |  
-| 3 | 【Highest】a creature. |  
+| 1 | 【Low】 Animals/monsters... |  
+| 2 | 【High】 Groups. |  
+| 3 | 【Highest】One creature. |  
 * **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
-`If you have MythicMobs, the "CUSTOM" reason does not work.`  
+`The "CUSTOM" reason does not work on spawn MythicMobs.`  
 * **Ignore-Reasons** - The ignore spawn reasons of the creature.  
 * **Biomes** - The [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html) of creatures.
 * **Water** - The spawn location is in the water or on the air.
