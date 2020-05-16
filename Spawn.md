@@ -24,7 +24,7 @@ Spawn:
         Residnece-Flag: true
 ```
 * **Features**
-  * **MythicMobs** - Control MythicMobs spawn and conditions.
+  * **MythicMobs** - Control MythicMobs spawn and conditions. The "CUSTOM" reason does not work if you have MythicMobs.
   * **Limit**
     * **Enable** - Limits the creature amount. More information: [Spawn limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn#spawn-limit-example)
     * **AFK** - Limits the creature amount when player is AFK. Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
