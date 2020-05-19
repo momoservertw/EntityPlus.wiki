@@ -8,6 +8,7 @@
 * **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
 
 ## **Feature**
+* **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Entit)**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
 * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
