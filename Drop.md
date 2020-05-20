@@ -2,12 +2,12 @@ Change the reward for killing creatures.
 Support: [KillerMoney](https://www.spigotmc.org/resources/killermoney.485/), [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)  
 ***
 **Index:**  
-- [Drop](#Drop)
+- [Configuration](#Configuration)
 - [Examples](#Examples)
   - [1. Multiple Permissions(+)](#1-multiple-permissions-)
   - [2. Multiple Permissions(*)](#2-multiple-permissions-)
 ***
-## Drop
+## Configuration
 ```
 Drop:
   Enable: false
