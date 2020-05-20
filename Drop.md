@@ -1,32 +1,54 @@
-Change the reward for killing MythicMobs.
+Change the reward for killing creatures.  
+Support: [KillerMoney](https://www.spigotmc.org/resources/killermoney.485/), [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)  
 ***
+**Index:**  
+- [Drop](#Drop)
+- [Examples](#Examples)
+  - [1. Multiple Permissions(+)](#1-multiple-permissions-)
+  - [2. Multiple Permissions(*)](#2-multiple-permissions-)
+***
+## Drop
 ```
-MythicMobs-Drop:
+Drop:
   Enable: false
   Settings:
+    Has-Killer: true
     Combined:
       Enable: true
       Mode: "+"
-  Multipliers:
-    1:                  # The priority of this group. It must be a number.
-      money: 1.5        # Give 150% money to player.
-      exp: 1.5            # Give 150% exp to player.
-    2:
-      money: 2
-      exp: 2
+  Groups:
+    lucky1:
+      Priority: 1
+      Money: 1.5
+      Exp: 1.5
+      Items: 1.5
+      MythicMobs-Item: 1.5
+    lucky2:
+      Priority: 2
+      Money: 2
+      Exp: 2
+      Items: 2
+      MythicMobs-Item: 1.5
 ``` 
 * **Settings**
+  * **Has-Killer** - Only change the rewards if the creature was killed by players.
   * **Combined**
-    * **Enable** - If players has multiple multipliers, the will get all multiplier rewards.
-    * **Method** - "+" (addition) or "*" (multiplication)
-* **Multipliers** - You can add more multipliers. And the highest multiplier is the maximum number of group name.  
-`Permission: entityplus.drop.multiplier.GROUP`
-***
-### Multiple multipliers
-Has permission "entityplus.drop.multiplier.1":  
-`Give "money: 150%".`  
+    * **Enable** - If players has multiple groups, they will get all extra rewards.
+    * **Method** - "+" ([addition](#1-multiple-permissions-)) or "*" ([multiplication](#2-multiple-permissions-))
   
+> Permission: entityplus.drop.multiplier.GROUP
+* **Groups**
+  * **Priority** - The highest priority of group will be selected.  
+  * **Money** - Gives 150% money to the killer. Need: [KillerMoney](https://www.spigotmc.org/resources/killermoney.485/) or [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/).  
+  * **Exp** - Drops 150% amount of exp. 
+  * **Items** - Drops 150% amount of items.
+  * **MythicMobs-Items** - Drops 150% amount of MythicMobs custom items.  
+***
+## Examples
+### 1. Multiple permissions (+)
 Has permission "entityplus.drop.multiplier.1" and "entityplus.drop.multiplier.2":  
-`Combined.Mode: "+" : give "money: 250%". 【100% + (150% - 100%) + (200% - 100%)】`  
-`Combined.Mode: "*" : give "money: 300%". 【150% x 200%】`
+`money = 250%  【100% + (150% - 100%) + (200% - 100%)】`  
+***
+### 2. Multiple permissions (*)
+`money = 300%  【150% x 200%】`
 ***
