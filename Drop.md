@@ -1,6 +1,5 @@
 Change the reward for killing MythicMobs.
 ***
-## MythicMobs-Drop
 ```
 MythicMobs-Drop:
   Enable: false
