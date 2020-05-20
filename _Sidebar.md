@@ -6,15 +6,16 @@
 * **[Configuration](https://github.com/momoservertw/EntityPlus/wiki/Configuration)**
 * **[Commands](https://github.com/momoservertw/EntityPlus/wiki/Commands)**
 * **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
+* **[How To Start](https://github.com/momoservertw/EntityPlus/wiki/How-To-Start)**
 
 ## **Feature**
-* **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Entit)**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-* **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
+* **[Drop](https://github.com/momoservertw/EntityPlus/wiki/MythicMobs-Drop)**
 * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
+* **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
 * **[Damage Skip Duration](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
-* **[MythicMobs Drop](https://github.com/momoservertw/EntityPlus/wiki/MythicMobs-Drop)**
+* **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
 ## **Other**
 * **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
 * **[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)**
