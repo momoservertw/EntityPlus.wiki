@@ -1,5 +1,4 @@
 Control entities spawn amount and conditions.  
-> If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass this feature.  
 ***
 **Index:**  
 - [Configuration](#Configuration)
@@ -31,6 +30,9 @@ Spawn:
     * **Purge** - Purge the creatures that exceeded the limit amount. You need add "Purge: true" in the "Limit" settings.
 ***
 ## Entities
+You need to add
+> If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass the control of spawn.  
+  
 ### Basic Example
 ```
 Entities:
