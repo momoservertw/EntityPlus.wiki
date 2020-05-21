@@ -9,6 +9,11 @@
 * **[How To Start](https://github.com/momoservertw/EntityPlus/wiki/How-To-Start)**
 * **[Custom Creatures](https://github.com/momoservertw/EntityPlus/wiki/Custom-Creatures)**
 
+## **Configuration**
+* **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
+* **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/entities.yml)**
+* **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/groups.yml)**
+
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
