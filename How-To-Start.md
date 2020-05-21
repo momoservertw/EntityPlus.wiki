@@ -4,6 +4,7 @@
 
 ***
 ### 1. Enable features
+You need to reload the plugin "/ep reload".
 
 | Feature | Description | Custom Creatures |
 | --- | --- | :---: |  
