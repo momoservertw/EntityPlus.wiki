@@ -1,39 +1,16 @@
-Control entities spawn amount and conditions.  
+Control creatures spawn amount and conditions.  
+Adding the option in [entities.yml](https://github.com/momoservertw/EntityPlus/wiki/entities.yml).
+> If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
-- [Configuration](#Configuration)
-- [Entities](#Entities)
-  - [Basic Example](#Basic-Example)
-  - [Simple Example](#Simple-Example)
-  - [Location Example](#Location-Example)
-  - [Blocks Example](#Blocks-Example)
-  - [Spawn Limit Example](#Spawn-Limit-Example)
-  - [Other Examples](#Other-Examples)
-***
-## Configuration
-```
-Spawn:
-  Enable: false
-  Settings:
-    Features:
-      MythicMobs: true
-      Limit:
-        Enable: true
-        AFK: true
-        Residnece-Flag: true
-```
-* **Features**
-  * **MythicMobs** - Control MythicMobs spawn and conditions. The "CUSTOM" reason does not work if you have MythicMobs.
-  * **Limit**
-    * **Enable** - Limits the creature amount. More information: [Spawn limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn#spawn-limit-example)
-    * **AFK** - Limits the creature amount when player is AFK. Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
-    * **Purge** - Purge the creatures that exceeded the limit amount. You need add "Purge: true" in the "Limit" settings.
-***
-## Entities
-You need to add
-> If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass the control of spawn.  
-  
-### Basic Example
+- [Basic Example](#Basic-Example)
+- [Simple Example](#Simple-Example)
+- [Location Example](#Location-Example)
+- [Blocks Example](#Blocks-Example)
+- [Spawn Limit Example](#Spawn-Limit-Example)
+- [Other Examples](#Other-Examples)
+***  
+## Basic Example
 ```
 Entities:
   Wolf:
@@ -50,7 +27,7 @@ Entities:
 | Custom Groups | The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) |  
 * **Chance** - The chance of the creature will spawn. Default is "1".
 ***
-### Simple Example
+## Simple Example
 ```
 Wolf:
   Enable: false
@@ -88,7 +65,7 @@ Wolf:
 * **Day** - The world time is day or night.  
 * **Location** - The enable worlds.  
 ***
-### Location Example
+## Location Example
 To specify some locations. Support radius and comparison operators.  
 More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
 ```
@@ -105,7 +82,7 @@ Wolf:
         Z: "-1000 ~ 1000"
 ```
 ***
-### Blocks Example
+## Blocks Example
 Checking the blocks near the location.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ```
@@ -123,10 +100,10 @@ Wolf:
         - Item-Machines
 ```
 ***
-### Limit Example
+## Limit Example
 If there are too many creatures over the spawn location, it will prevent spawning creatures.  
 It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
-#### Basic
+### Basic
 ```
 Wolf:
   Types: WOLF
@@ -142,7 +119,7 @@ Wolf:
 * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures. Default is "0".  
 * **Amount** - The maximum creature amount near the spawn location.  
 * **Search** - The Searching range form the center.  
-#### Advanced
+### Advanced
 ```
 Wolf:
   Types: WOLF
@@ -176,7 +153,7 @@ Wolf:
   * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.  
   * **Amount** - The maximum creature amount near the spawn location. If you set this option to "0", it will purge every creatures in this entity group when execute the purge feature.  
 ***
-### Other Examples
+## Other Examples
 ### 1. WaterMobs
 Reduce the spawn rate of water mobs like fishes.
 Does not affect players pour out the fish bucket.  
@@ -187,7 +164,7 @@ WaterMobs:
   Chance: 0.2
   Reasons: NATURAL
 ```
-#### 2. Iron_Golem
+### 2. Iron_Golem
 Reduce the spawn rate of Iron_Golem when zombie invasion village.  
 Does not affect players creating iron puppets.  
 ```
@@ -198,7 +175,7 @@ Iron_Golem:
   Chance: 0.3
   Reasons: VILLAGE_DEFENSE
 ```
-#### 3. Pig_Zombie
+### 3. Pig_Zombie
 Reduce the spawn rate of Pig_Zombie when they through the nether portal.  
 Does not affect the spawn rate of natural pig zombies. 
 ```
