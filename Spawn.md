@@ -3,31 +3,13 @@ Adding the option in [entities.yml](https://github.com/momoservertw/EntityPlus/w
 > If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
-- [Basic Example](#Basic-Example)
-- [Simple Example](#Simple-Example)
-- [Location Example](#Location-Example)
-- [Blocks Example](#Blocks-Example)
-- [Spawn Limit Example](#Spawn-Limit-Example)
-- [Other Examples](#Other-Examples)
-***  
-## Basic Example
-```
-Entities:
-  Wolf:
-    Types:
-      - WOLF
-    Chance: 0
-```
-* **Wolf** - The name of this group.  
-* **Types** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). 
-
-| Entity Type | Description |  
-| --- | --- |  
-| ENTITY_TYPE| The entity type of a creature. |  
-| Custom Groups | The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) |  
-* **Chance** - The chance of the creature will spawn. Default is "1".
+- [Setting properties](#Setting-properties)
+  - [Location](#Location)
+  - [Blocks](#Blocks)
+  - [Spawn Limit](#Spawn-Limit)
+- [Examples](#Examples)
 ***
-## Simple Example
+## Setting properties
 ```
 Wolf:
   Enable: false
@@ -46,8 +28,19 @@ Wolf:
     - world_nether
     - world_the_end
 ```
+**Necessary:**  
+* **Wolf** - The name of this entity group.  
+* **Types** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). 
+
+| Types | Description |  
+| --- | --- |  
+| ENTITY_TYPE| The entity type of a creature. |  
+| [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
+
+**Optional:**  
 * **Enable** - Default is "true".
-* **Priority** - The priority for checking the same creature. The highest one will be select. Default is "0"  
+* **Chance** - The chance of the creature will spawn. Default is "1".
+* **Priority** - The priority for checking the same creature. The highest entity group will be select. Default is "0"  
 
 | Priority (recommend) | Description |  
 | --- | --- |  
@@ -65,9 +58,9 @@ Wolf:
 * **Day** - The world time is day or night.  
 * **Location** - The enable worlds.  
 ***
-## Location Example
+### Location
 To specify some locations. Support radius and comparison operators.  
-More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
+More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)  
 ```
 Wolf:
   Types: WOLF
@@ -82,7 +75,7 @@ Wolf:
         Z: "-1000 ~ 1000"
 ```
 ***
-## Blocks Example
+### Blocks
 Checking the blocks near the location.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 ```
@@ -100,48 +93,34 @@ Wolf:
         - Item-Machines
 ```
 ***
-## Limit Example
+### Spawn Limit
 If there are too many creatures over the spawn location, it will prevent spawning creatures.  
 It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
-### Basic
 ```
 Wolf:
   Types: WOLF
-  Limit:
-    Enable: false
-    Chance: 0
-    Amount: 5
-    Search:
-      X: 8
-      Z: 8
-      Y: 5
-```
-* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures. Default is "0".  
-* **Amount** - The maximum creature amount near the spawn location.  
-* **Search** - The Searching range form the center.  
-### Advanced
-```
-Wolf:
-  Types: WOLF
-  Chance: 0.5
   Limit:
     Enable: false
     Purge: true
     Chance: 0
     Amount: 5
-    AFK:
-      Enable: true
-      Chance: 0
-      Amount: 0
     Search:
       X: 8
       Z: 8
       Y: 5
+    AFK:
+      Enable: true
+      Chance: 0
+      Amount: 0
     List: []
     Ignore-List: []
     MythicMobs-List: []
     MythicMobs-Ignore-List: []
 ```
+* **Enable** - Default is "true".
+* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures. Default is "0".  
+* **Amount** - The maximum creature amount nearby the spawn location.  
+* **Search** - The Searching range form the center.  
 * **Purge** - Purge the creatures if there are too many creatures. More information: [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)  
 * **List** - The list of creatures will be calculated. Remove this group to calculate all creatures.  
 * **Ignore-List** - The ignore list of creatures. It will not count in the limit amount.  
@@ -153,7 +132,7 @@ Wolf:
   * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.  
   * **Amount** - The maximum creature amount near the spawn location. If you set this option to "0", it will purge every creatures in this entity group when execute the purge feature.  
 ***
-## Other Examples
+## Examples
 ### 1. WaterMobs
 Reduce the spawn rate of water mobs like fishes.
 Does not affect players pour out the fish bucket.  
