@@ -138,8 +138,9 @@ Reduce the spawn rate of water mobs like fishes.
 Does not affect players pour out the fish bucket.  
 ```
 WaterMobs:
-  Types: WaterMobs
   Priority: 2
+  Types:
+    - WaterMobs
   Chance: 0.2
   Reasons: NATURAL
 ```
@@ -148,9 +149,9 @@ Reduce the spawn rate of Iron_Golem when zombie invasion village.
 Does not affect players creating iron puppets.  
 ```
 Iron_Golem:
-  Enable: false
-  Types: IRON_GOLEM
   Priority: 3
+  Types:
+    - IRON_GOLEM
   Chance: 0.3
   Reasons: VILLAGE_DEFENSE
 ```
@@ -159,9 +160,9 @@ Reduce the spawn rate of Pig_Zombie when they through the nether portal.
 Does not affect the spawn rate of natural pig zombies. 
 ```
 Pig_Zombie:
-  Enable: false
-  Types: PIG_ZOMBIE
   Priority: 3
+  Types:
+    - PIG_ZOMBIE
   Chance: 0.5
   Reasons: NETHER_PORTAL
 ```
@@ -170,8 +171,8 @@ It will only has 10% chance if a wither_skeleton spawn in wither_rose
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks), [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
 ```
 Wither_Skeleton:
-  Enable: false
-  Types:  WITHER_SKELETON
+  Types:
+    - WITHER_SKELETON
   Priority: 3
   Chance: 0.1
   Reasons: NATURAL
