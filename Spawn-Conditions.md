@@ -1,15 +1,22 @@
-Control creatures spawn amount and conditions.  
-Adding the option in [entities.yml](https://github.com/momoservertw/EntityPlus/wiki/entities.yml).
+Control entities spawn conditions. 
+
 > If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
-- [Setting properties](#Setting-properties)
+- [Setting](#Setting)
+- [Control]
   - [Location](#Location)
   - [Blocks](#Blocks)
-  - [Spawn Limit](#Spawn-Limit)
-- [Examples](#Examples)
+  - [Examples](#Examples)
 ***
-## Setting properties
+## Settings
+```
+Settings:
+  MythicMobs: true
+```
+* **MythicMobs:** - Control MythicMobs spawn and conditions. The "CUSTOM" reason does not work if you have MythicMobs. MythicMobs: https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/
+***
+## Control
 ```
 Wolf:
   Enable: false
