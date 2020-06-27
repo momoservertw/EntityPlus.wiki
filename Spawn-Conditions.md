@@ -1,10 +1,9 @@
 Control entities spawn conditions. 
-
-> If you have Residence, you can add custom flag "**spawntypebypass**" to make the area bypass the control of spawn.  
+> If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
-- [Setting](#Setting)
-- [Control]
+- [Settings](#Settings)
+- [Groups](#Groups)
   - [Location](#Location)
   - [Blocks](#Blocks)
   - [Examples](#Examples)
@@ -16,7 +15,7 @@ Settings:
 ```
 * **MythicMobs:** - Control MythicMobs spawn and conditions. The "CUSTOM" reason does not work if you have MythicMobs. MythicMobs: https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/
 ***
-## Control
+## Groups
 ```
 Wolf:
   Enable: false
@@ -42,6 +41,7 @@ Wolf:
 | Types | Description |  
 | --- | --- |  
 | ENTITY_TYPE| The entity type of a creature. |  
+| MythicMobs | The type of MothicMobs. |  
 | [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
 
 **Optional:**  
@@ -99,45 +99,6 @@ Wolf:
       Ignore:
         - Item-Machines
 ```
-***
-### Spawn Limit
-If there are too many creatures over the spawn location, it will prevent spawning creatures.  
-It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
-```
-Wolf:
-  Types: WOLF
-  Limit:
-    Enable: false
-    Purge: true
-    Chance: 0
-    Amount: 5
-    Search:
-      X: 8
-      Z: 8
-      Y: 5
-    AFK:
-      Enable: true
-      Chance: 0
-      Amount: 0
-    List: []
-    Ignore-List: []
-    MythicMobs-List: []
-    MythicMobs-Ignore-List: []
-```
-* **Enable** - Default is "true".
-* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures. Default is "0".  
-* **Amount** - The maximum creature amount nearby the spawn location.  
-* **Search** - The Searching range form the center.  
-* **Purge** - Purge the creatures if there are too many creatures. More information: [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)  
-* **List** - The list of creatures will be calculated. Remove this group to calculate all creatures.  
-* **Ignore-List** - The ignore list of creatures. It will not count in the limit amount.  
-* **MythicMobs-List** - The list of MythicMobs will be calculated. Remove this group to calculate all MythicMobs.  
-* **MythicMobs-Ignore-List** - The ignore list of MythicMobs. It will not count in the limit amount.  
-* **AFK**
-  * **Enable** -  Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). Set the low creature spawn chance if all nearby players are AFK.  
-`Bypass permission: entityplus.bypass.spawnlimit.afk`  
-  * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.  
-  * **Amount** - The maximum creature amount near the spawn location. If you set this option to "0", it will purge every creatures in this entity group when execute the purge feature.  
 ***
 ## Examples
 ### 1. WaterMobs
