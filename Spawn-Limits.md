@@ -4,7 +4,7 @@ It can avoid the bug of spawn MythicMobs without limit when you are using "Rando
 ***
 **Index:**  
 - [Settings](#Settings)
-- [Control](#Control)
+- [Groups](#Groups)
 ***
 ## Settings
 ```
@@ -15,7 +15,7 @@ Settings:
 * **AFK** - 
 * **Residnece-Flag:** - Add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
-## Control
+## Groups
 ```
 Wolf:
   Enable: false
