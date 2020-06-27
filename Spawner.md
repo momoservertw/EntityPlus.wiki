@@ -16,13 +16,13 @@ Groups:
     Location:
       - world
     Blocks: []
-    Allow-List:
+    Allow-Types:
       - ZOMBIE
       - SKELETON
       - SPIDER
       - CAVE_SPIDER
       - SILVERFISH
-    Change-List:
+    Change-Types:
       SKELETON: 1
       ZOMBIE: 1
       SPIDER: 1
@@ -34,9 +34,9 @@ Groups:
     Enable: true
     Location:
       - world_nether
-    Allow-List:
+    Allow-Types:
       - BLAZE
-    Change-List:
+    Change-Types:
       - BLAZE
     Commands:
       - "log: &e%spawner% spawner &cat %world%(%loc_x%, %loc_y%, %loc_z%) has been changed to &e%new_spawner% spawner&c, nearby players: &e%nearbyplayers%"
