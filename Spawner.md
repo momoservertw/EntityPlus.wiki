@@ -1,4 +1,8 @@
-Change illegal spawners and randomly choose a new type, then execute custom commands.
+Change the illegal spawner and randomly select a new type for it, and then execute the custom command.  
+***
+**Index:**  
+- [Settings](#Settings)
+- [Groups](#Groups)
 ***
 ## Settings
 ```
