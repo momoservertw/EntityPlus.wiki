@@ -6,14 +6,14 @@ Control entities spawn conditions.
 - [Groups](#Groups)
   - [Location](#Location)
   - [Blocks](#Blocks)
+  - [Limits](#Limits)
   - [Examples](#Examples)
 ***
 ## Settings
 ```
-Settings:
-  MythicMobs: true
+MythicMobs: true
 ```
-* **MythicMobs:** - Control MythicMobs spawn and conditions. The "CUSTOM" reason does not work if you have MythicMobs. MythicMobs: https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/
+* **MythicMobs:** - Control [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) spawn and conditions.  
 ***
 ## Groups
 ```
@@ -27,7 +27,7 @@ Wolf:
     - NATURAL
   Biomes: 
     - DESERT
-  Water: false
+  Liquid: false
   Day: false
   Location:
     - world
@@ -36,12 +36,12 @@ Wolf:
 ```
 **Necessary:**  
 * **Wolf** - The name of this entity group.  
-* **Types** - The target's [entity type](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html). 
+* **Types** - The target's entity types. 
 
 | Types | Description |  
 | --- | --- |  
-| ENTITY_TYPE| The entity type of a creature. |  
-| MythicMobs | The type of MothicMobs. |  
+| [ENTITY_TYPE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) | The entity type of a creature. |  
+| [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) | The type of MothicMobs. |  
 | [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
 
 **Optional:**  
@@ -58,10 +58,10 @@ Wolf:
 * **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `The "CUSTOM" reason does not work on spawn MythicMobs.`  
-* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will override the option "Reasons".  
+* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will be checked before the option "Reasons".  
 * **Biomes** - The [spawn biome](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html) of creatures.  
-* **Ignore-Biomes** - The ignore spawn biomes of the creature. It will override the option "Biomes".  
-* **Water** - The spawn location is in the water or on the air.  
+* **Ignore-Biomes** - The ignore spawn biomes of the creature. It will be checked before the option "Biomes".  
+* **Liquid** - The spawn location is in the water or lava.  
 * **Day** - The world time is day or night.  
 * **Location** - The enable worlds.  
 ***
@@ -98,6 +98,32 @@ Wolf:
         Y: 5
       Ignore:
         - Item-Machines
+```
+***
+### Limits
+Checking creatures amount nearby the spawn location.  
+More information: [Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limits)  
+
+**Spawn-Conditions**
+```
+Wolf:
+  Types: WOLF
+  Limit: Wolf
+```
+**Spawn-Limits**
+```
+Wolf:
+  Enable: true
+  Chance: 0
+  Amount: 5
+  Search:
+    X: 8
+    Z: 8
+    Y: 5
+  AFK:
+    Enable: true
+    Chance: 0
+    Amount: 0
 ```
 ***
 ## Examples
