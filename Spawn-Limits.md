@@ -1,4 +1,4 @@
-If there are too many creatures over the spawn location, it will prevent spawning creatures.  
+Prevent spawning creatures if there are too many creatures nearby the spawn location.  
 It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
 > If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
@@ -10,18 +10,17 @@ It can avoid the bug of spawn MythicMobs without limit when you are using "Rando
 ```
 Settings:
   AFK: true
-  Residnece-Flag: true
+  Bypass:
+    Residnece-Flag: true
 ```
-* **AFK** - 
-* **Residnece-Flag:** - Add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
+* **AFK** - Change the limit amount and spawn chance when the nearby players are all AFK.
+* **Bypass**
+  * **Residnece-Flag:** - Add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
 ## Groups
 ```
 Wolf:
-  Enable: false
-  Types:
-    - WOLF
-  Priority: 3
+  Enable: true
   Chance: 0
   Amount: 5
   Search:
@@ -33,22 +32,14 @@ Wolf:
     Chance: 0
     Amount: 0
 ```
-* **Enable** - Default is "true".
+**Necessary:**
+* **Amount** - The limit creature amount nearby the spawn location.  
+* **Search** - The Searching range form the spawn location.  
 
-* **Priority** - The priority for checking the same creature. The highest entity group will be select. Default is "0"  
-
-| Priority (recommend) | Description |  
-| --- | --- |  
-| 0 | 【Lowest】 All creatures. |  
-| 1 | 【Low】 Animals/monsters... |  
-| 2 | 【High】 Groups. |  
-| 3 | 【Highest】One creature. |  
-
+**Optional:**
+* **Enable** - Default is "true".  
 * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures. Default is "0".  
-* **Amount** - The limit creature amount near the spawn location.  
-* **Max-Amount** - The maximum creature amount near the spawn location.  
-* **Search** - The Searching range form the center.  
-* **AFK**
+* **AFK**  
   * **Enable** -  Need plugin: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/). Set the low creature spawn chance if all nearby players are AFK.  
 `Bypass permission: entityplus.bypass.spawnlimit.afk`  
   * **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel spawn every excess creatures.  
