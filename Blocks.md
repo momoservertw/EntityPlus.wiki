@@ -1,78 +1,68 @@
 Checking the blocks near the location.
 ***
 **Index:**  
-- [Search](#Search)
-- [Ignore](#Ignore)
-- [Advance Example](#Advance-Example)
+- [Groups](#Groups)  
+- [Examples](#Examples)  
 ***
-## Search
-Check if there are certain materials nearby.  
-It will only succeed when there are "LAVA" or "WATER" nearby the location.
+## Groups
 ```
 Blocks:
-  Liquid:
+  Hot:
     Types:
       - LAVA
-      - WATER
-    Search:
-      S: 5
-      Y: 3
-```
-* **Types** - The list of blocks. You can use "[Custom Group](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)" here.
-* **Search** - The Searching range form the center.  
-
-| Search | Description |  
-| --- | --- |  
-| X: 3 | "3" blocks on both sides of the center. |  
-| X: 0 | At the same coordinate. It is the default value if you don't add the coordinate settings. |  
-| R: 3 | The radius (round) of the center is within "3" blocks. It will  override the "X" and "Z" settings. |  
-| S: 3 | The radius (squared) of the center is within "3" blocks. It will  override the "X" and "Z" settings. | 
-| V: 1 | At the vertical of the center. (ex. 1: On the block, 0: In the block, -1: Below the block) It will override the "Y" settings. |  
-***
-## Ignore
-Check if the location has certain blocks.  
-```
-Blocks:
-  Lava:
-    Types:
-      - LAVA
+      - MAGMA_BLOCK
     Search:
       S: 5
       Y: 3
     Ignore:
-      Ice:
+      Cold:
         Types:
           - ICE
         Search:
           S: 5
           Y: 3
-      Snow:
-        Types:
-          - ICE
-        Search:
-          S: 3
-          Y: 1
+      Snow: []
+  Snow:
+    Types:
+      - SNOW
+      - SNOW_Block
+    Search:
+      S: 5
+      Y: 3
 ```
+* **Types** - The target's block types. 
+
+| Types | Description |  
+| --- | --- |  
+| [MATERIAL](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) | The material of the block. |  
+| [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
+* **Search** - The Searching range form the center.  
+
+| Search | Description | Default |  
+| --- | --- | :---: |  
+| S: 3 | The horizontal line of the center radius (squared) is within "3" blocks. | 0 | 
+| R: 3 | The horizontal line of the center radius (circle) is within "3" blocks. | 0 |  
+| V: 1 | The vertical line of the center radius is within "1" blocks. | 0 |  
+| Y: 1 | At the vertical of the center. (ex. -1: Below the block, 0: In the block, 1: On the block, 2: Above the block) | 0 |  
+
+* **Ignore** - The ignore blocks settings.
 ***
-## Advance Example
+## Examples
+### 1. Liquid
 ```
-Blocks:
-  Wither_Rose:
-    Types:
-      - WITHER_ROSE
-    Search:
-      V: 0
-  Magma_Block:
-    Types:
-      - MAGMA_BLOCK
-    Search:
-      V: -1
-    Ignore:
-      Ice:
-        Types:
-          - Machines
-        Search:
-          R: 2
+Liquid:
+  Types:
+    - LAVA
+    - WATER
+  Search:
+    S: 5
+    Y: 3
 ```
-* **Water** - The [custom groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) settings in groups.yml.
+### 2. WitherRose
+In the place of wither_roses.
+```
+WitherRose:
+  Types:
+    - WITHER_ROSE
+```
 ***
