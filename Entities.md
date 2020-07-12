@@ -76,17 +76,18 @@ Wolf:
   Types: WOLF
   Chance: 0
   Location: 
-    - Normal
+    - NormalWorlds
 ```
 **Location** (group.yml) 
 ```
-Normal:
-  Worlds:
-    - world:
-  Area:
-    X: 1000
-    Y: ">= 80"
-    Z: "-1000 ~ 1000"
+Location:
+  NormalWorlds:
+    Worlds:
+      - world:
+    Area:
+      X: 1000
+      Y: ">= 80"
+      Z: "-1000 ~ 1000"
 ```
 ***
 ### Blocks
@@ -99,19 +100,16 @@ Wolf:
   Types: WOLF
   Chance: 0
   Blocks:
-    - Stone
+    - NearbyStone
 ```
 **Blocks** (group.yml)
 ```
 Blocks:
-  Stone:
+  NearbyStone:
     Types:
       - STONE
     Search:
-      V: 3
-      Y: 5
-    Ignore:
-      - Item-Machines
+      S: 3
 ```
 ***
 ### Limits
