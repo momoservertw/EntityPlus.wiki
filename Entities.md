@@ -7,7 +7,8 @@ Control entities spawn conditions.
   - [Location](#Location)
   - [Blocks](#Blocks)
   - [Limits](#Limits)
-  - [Examples](#Examples)
+  - [Drop](#Drop)
+- [Examples](#Examples)
 ***
 ## Settings
 ```
@@ -68,49 +69,62 @@ Wolf:
 ### Location
 To specify some locations. Support radius and comparison operators.  
 More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)  
+
+**Entites** (entities.yml) 
 ```
 Wolf:
   Types: WOLF
   Chance: 0
-  Location:
-    Normal:
-      Worlds:
-        - world:
-      Area:
-        X: 1000
-        Y: ">= 80"
-        Z: "-1000 ~ 1000"
+  Location: 
+    - Normal
+```
+**Location** (group.yml) 
+```
+Normal:
+  Worlds:
+    - world:
+  Area:
+    X: 1000
+    Y: ">= 80"
+    Z: "-1000 ~ 1000"
 ```
 ***
 ### Blocks
 Checking the blocks near the location.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
+
+**Entites** (entities.yml) 
 ```
 Wolf:
   Types: WOLF
   Chance: 0
   Blocks:
-    Stone:
-      Types:
-        - STONE
-      Search:
-        V: 3
-        Y: 5
-      Ignore:
-        - Item-Machines
+    - Stone
+```
+**Blocks** (group.yml)
+```
+Blocks:
+  Stone:
+    Types:
+      - STONE
+    Search:
+      V: 3
+      Y: 5
+    Ignore:
+      - Item-Machines
 ```
 ***
 ### Limits
 Checking creatures amount nearby the spawn location.  
-More information: [Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limits)  
+More information: [Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Limits)  
 
-**Spawn-Conditions**
+**Entites** (entities.yml) 
 ```
 Wolf:
   Types: WOLF
   Limit: Wolf
 ```
-**Spawn-Limits**
+**Limits** (config.yml) 
 ```
 Wolf:
   Enable: true
@@ -124,6 +138,36 @@ Wolf:
     Enable: true
     Chance: 0
     Amount: 0
+```
+***
+### Drop
+Change the reward for killing creatures. 
+More information: [Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)  
+
+**Entites** (entities.yml)
+```
+Wolf:
+  Types: WOLF
+  Drop:
+    - lucky1
+    - lucky2
+```
+**Drop** (config.yml)
+```
+lucky1:
+  Enable: true
+  Priority: 1
+  Money: 1.5
+  Exp: 1.5
+  Items: 1.5
+  MythicMobs-Items: 1.5
+lucky2:
+  Enable: true
+  Priority: 2
+  Money: 2
+  Exp: 2
+  Items: 2
+  MythicMobs-Items: 1.5
 ```
 ***
 ## Examples
