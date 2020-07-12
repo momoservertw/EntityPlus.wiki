@@ -44,18 +44,10 @@ Location:
     Worlds:
       - world_custom
 ```
-* **world** - X: ±1000, Z: ±1000, Y: ≥80
+* **world** - X: ±1000, Z: ±1000, Y: ≥80  
 * **world_nether** - the radius (squared) of "1000" blocks and Y: ≥80 (As same as "world")  
 * **world_the_end** - Outside 【the radius (round) of "1000" blocks】.  
 * **world_custom** - In the world "world_custom".  
-***
-## Custom Group Example
-```
-Location:
-  - World
-  - Nether
-  - End
-```
 ***
 ## **Coordinate Format**
 ### X: 1000
