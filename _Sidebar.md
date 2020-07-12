@@ -14,11 +14,11 @@
 * **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/groups.yml)**
 
 ## **Feature**
-* **[Spawn Conditions](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Conditions)**
-* **[Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limits)**
+* **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entitiess)**
+  * **[Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limits)**
+  * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
+  * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
-* **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
-* **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Damage Skip Duration](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 ## **Other**
