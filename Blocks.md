@@ -65,4 +65,15 @@ WitherRose:
   Types:
     - WITHER_ROSE
 ```
+### 3. Monument
+Near a Monument.
+```
+Monument:
+  Types:
+    - PRISMARINE
+    - DARK_PRISMARINE
+    - PRISMARINE_BRICKS
+  Search:
+    S: 5
+    Y: 5
 ***
