@@ -3,7 +3,6 @@ Checking the blocks near the location.
 **Index:**  
 - [Search](#Search)
 - [Ignore](#Ignore)
-- [Custom Groups Example](#Custom-Groups-Example)
 - [Advance Example](#Advance-Example)
 ***
 ## Search
@@ -53,15 +52,6 @@ Blocks:
         Search:
           S: 3
           Y: 1
-```
-***
-## Custom Groups Example
-The settings from group.yml.
-More information: [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
-```
-Blocks:
-  - Lava
-  - Water
 ```
 ***
 ## Advance Example
