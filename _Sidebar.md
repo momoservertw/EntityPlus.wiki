@@ -15,7 +15,7 @@
 * **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/groups.yml)**
 
 ## **Feature**
-* **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entitiess)**
+* **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
   * **[Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Spawn-Limits)**
   * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
   * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
