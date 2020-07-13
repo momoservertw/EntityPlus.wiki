@@ -9,15 +9,13 @@ Support: [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-fr
 ## Settings
 ```
 Settings:
-  Has-Killer: true
   Bonus:
     Enable: true
-    Mode: "+"
+    Mode: "plus"
 ``` 
-* **Has-Killer** - Only change the rewards if the creature was killed by players.
 * **Bonus**
   * **Enable** - If players has multiple groups, they will get all extra rewards.
-  * **Method** - "+" ([addition](#1-bonus-mode-)) or "*" ([multiplication](#2-bonus-mode-))
+  * **Method** - [plus](#1-bonus-mode-plus) or [multiply](#2-bonus-mode-multiply)
 ***
 ## Groups
 > Permission: entityplus.drop.multiplier.GROUP
@@ -43,11 +41,11 @@ Groups:
 * **MythicMobs-Items** - Change the reward for killing MythicMobs.  
 ***
 ## Examples
-### 1. Bonus mode "+"
-Has permission "entityplus.drop.multiplier.1" and "entityplus.drop.multiplier.2":  
+### 1. Bonus mode "plus"
+Has permission "entityplus.drop.multiplier.lucky1" and "entityplus.drop.multiplier.lucky2":  
 `money = 250%  【100% + (150% - 100%) + (200% - 100%)】`  
 ***
-### 2. Bonus mode "*"
-Has permission "entityplus.drop.multiplier.1" and "entityplus.drop.multiplier.2":  
+### 2. Bonus mode "multiply"
+Has permission "entityplus.drop.multiplier.lucky1" and "entityplus.drop.multiplier.lucky2":  
 `money = 300%  【150% x 200%】`
 ***
