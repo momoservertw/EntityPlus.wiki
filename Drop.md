@@ -9,10 +9,20 @@ Support: [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-fr
 ## Settings
 ```
 Settings:
+  Features:
+    Money: true
+    Exp: true
+    Items: true
+    MythicMobs-Items: true
   Bonus:
     Enable: true
     Mode: "plus"
 ``` 
+* **Features**
+  * **Money** - Enable extra Money reward.
+  * **Exp** - Enable extra Exp reward. 
+  * **Items** - Enable extra Items reward.
+  * **MythicMobs-Items** - Enable extra MythicMobs-Items reward.
 * **Bonus**
   * **Enable** - If players has multiple groups, they will get all extra rewards.
   * **Method** - [plus](#1-bonus-mode-plus) or [multiply](#2-bonus-mode-multiply)
