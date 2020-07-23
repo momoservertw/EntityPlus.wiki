@@ -6,7 +6,7 @@ Control entities spawn conditions.
 - [Groups](#Groups)
   - [Location](#Location)
   - [Blocks](#Blocks)
-  - [Limits](#Limits)
+  - [Limit](#Limit)
   - [Drop](#Drop)
 - [Examples](#Examples)
 ***
@@ -112,9 +112,9 @@ Blocks:
       S: 3
 ```
 ***
-### Limits
+### Limit
 Checking creatures amount nearby the spawn location.  
-More information: [Spawn Limits](https://github.com/momoservertw/EntityPlus/wiki/Limits)  
+More information: [Limit](https://github.com/momoservertw/EntityPlus/wiki/Limit)  
 
 **Entites** (entities.yml) 
 ```
@@ -122,7 +122,7 @@ Wolf:
   Types: WOLF
   Limit: Wolf
 ```
-**Limits** (config.yml) 
+**Limit** (config.yml) 
 ```
 Wolf:
   Enable: true
