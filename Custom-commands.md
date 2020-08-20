@@ -13,6 +13,9 @@ When the command has a target.
 | player | Executes the player command. | player: msg %player% Player command |  
 | op | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick |  
 | message | Sends message to player. | message: Message |  
+| message | Sends a interactive message to player. | message: 【Hello!】;Click for suggestion;msg %player% Message-player |  
+| message-player | Sends a interactive message to player. | message: 【Hello!】;Click for execute;/msg %player% Message-player |  
+| message-op | Sends message to player. | message: 【Hello!】;Click for execute;/give %player% stick |  
 ***
 When the command has multiple targets.
 | Type | Depiction | Example |  
