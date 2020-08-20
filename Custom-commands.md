@@ -1,30 +1,32 @@
 Commands can be executed by following types.  
 Support [Placeholders](https://github.com/momoservertw/EntityPlus/wiki/Placeholders).
-* **log** - sends the message to console.  
-* **broadcast** - sends the message to all players.  
-* **console** - executes the command by server.  
-* **bungee** - executes BungeeCord command. (need BungeeCord)  
+| Type | Depiction | Example |
+| --- | --- | --- |
+| log | Sends the message to console. | log: Log |  
+| broadcast | Sends the message to all players. | broadcast: Broadcast message |  
+| console | Executes the command by server. | console: say Console command |
+| bungee | Executes BungeeCord command. |  |  
 ***
 When the command has a target.
-* **op** - executes the player command as operator. It will bypass that command permission.  
-* **player** - executes the player command.  
-* **chat** - sends chat message from player.  
-* **message** - sends message to player.  
-* **switch** sends player to another server. (need BungeeCord)  
+| Type | Depiction | Example |
+| --- | --- | --- |  
+| player | Executes the player command. | player: msg %player% Player command |  
+| op | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick |  
+| message | Sends message to player. | message: Message |  
 ***
 When the command has multiple targets.
-* **all-op** - executes the player command as operator for every target. It will bypass that command permission.  
-* **all-player** - executes the player command for every target.  
-* **all-chat** - sends chat message from player for every target.  
-* **all-message** - sends message to player for every target.  
-* **all-switch** sends player to another server for every target. (need BungeeCord)  
+| Type | Depiction | Example |  
+| --- | --- | --- |  
+| all-op | Executes the player command as operator for every target. It will bypass that command permission. | all-op: give %player% stick |  
+| all-player | Executes the player command for every target. | all-player: msg %player% All-player command |  
+| all-message | Sends message to player for every target. | all-message: All-message |  
 ***
 ### Example
 ```
 Commands:
-  - "log: &aCustom command: log"
-  - "player: msg %player% &aCustom command: player"
-  - 'console: say &aCustom command: console'
-  - 'broadcast: &aCustom command: broadcast'
+  - "log: Log"
+  - "player: msg %player% Player command"
+  - 'console: say Console command'
+  - 'broadcast: Broadcast message'
 ```
 ***
