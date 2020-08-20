@@ -1,4 +1,4 @@
-To specify some locations. Support radius and comparison operators.
+To specify specific areas or worlds.  
 ***
 **Index:**  
 - [World list Example](#World-list-Example)
