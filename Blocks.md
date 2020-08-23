@@ -1,4 +1,4 @@
-Checking the blocks near the location.
+Check if there are certain blocks nearby.  
 ***
 **Index:**  
 - [Groups](#Groups)  
@@ -6,29 +6,30 @@ Checking the blocks near the location.
 ***
 ## Groups
 ```
-Blocks:
-  Hot:
-    Types:
-      - LAVA
-      - MAGMA_BLOCK
-    Search:
-      S: 5
-      Y: 3
-    Ignore:
-      Cold:
-        Types:
-          - ICE
-        Search:
-          S: 5
-          Y: 3
-      Snow: []
-  Snow:
-    Types:
-      - SNOW
-      - SNOW_Block
-    Search:
-      S: 5
-      Y: 3
+General:
+  Blocks:
+    Hot:
+      Types:
+        - LAVA
+        - MAGMA_BLOCK
+      Search:
+        S: 5
+        Y: 3
+      Ignore:
+        Cold:
+          Types:
+            - ICE
+          Search:
+            S: 5
+            Y: 3
+        Snow: []
+    Snow:
+      Types:
+        - SNOW
+        - SNOW_Block
+      Search:
+        S: 5
+        Y: 3
 ```
 * **Types** - The target's block types. 
 
@@ -64,9 +65,11 @@ In the place of wither_roses.
 WitherRose:
   Types:
     - WITHER_ROSE
+  Search:
+    Y: 1
 ```
 ### 3. Monument
-Near a Monument.
+Nearby a Monument.
 ```
 Monument:
   Types:
