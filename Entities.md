@@ -2,9 +2,7 @@ Control entities spawn conditions.
 > If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
-- [Spawn](#spawn)
-  - [Settings](#Settings)
-  - [Groups](#Groups)
+- [Groups](#Groups)
   - [Location](#Location)
   - [Blocks](#Blocks)
   - [Limit](#Limit)
