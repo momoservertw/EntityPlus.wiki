@@ -1,5 +1,5 @@
-Control entities spawn conditions. 
-> If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
+Control entities spawn conditions, rewards and damage. 
+You need set the configuration in entities.yml.
 ***
 **Index:**  
 - [Groups](#Groups)
@@ -7,16 +7,11 @@ Control entities spawn conditions.
   - [Blocks](#Blocks)
   - [Limit](#Limit)
   - [Drop](#Drop)
+  - [Damage](#Damage)
 - [Examples](#Examples)
 ***
-# Spawn
-## Settings
-```
-MythicMobs: true
-```
-* **MythicMobs:** - Control [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) spawn and conditions.  
-***
 ## Groups
+Change a creature's spawn condition.  
 ```
 Wolf:
   Enable: false
@@ -67,7 +62,7 @@ Wolf:
 * **Location** - The enable worlds.  
 ***
 ### Location
-To specify some locations. Support radius and comparison operators.  
+Specify the spawn locations. Support radius and comparison operators.  
 More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)  
 
 **Entites** (entities.yml) 
@@ -91,7 +86,7 @@ Location:
 ```
 ***
 ### Blocks
-Checking the blocks near the location.  
+Checking the blocks near the spawn location.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 
 **Entites** (entities.yml) 
@@ -166,6 +161,55 @@ lucky2:
   Exp: 2
   Items: 2
   MythicMobs-Items: 1.5
+```
+***
+## Damage
+Control creatures damage.  
+More information: [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)  
+
+**Entites** (entities.yml)
+```
+Wolf:
+  Types: WOLF
+  Damage:
+    - Fast-Kill
+    - Fast-Kill-HatFloor
+    - Fast-Kill-WitherRose
+```
+**Damage** (config.yml)
+```
+Fast-Kill:
+  Enable: true
+  No-Player-Range: 10
+  Action:
+    Kill: true
+  Reasons:
+    - CRAMMING
+    - DRYOUT
+Fast-Kill-HatFloor:
+  Enable: true
+  No-Player-Range: 10
+  Action:
+    Kill: true
+  Reasons:
+    - HOT_FLOOR
+  Blocks:
+    MAGMA_BLOCK:
+      Offset: -1
+      Ignore:
+        Machines:
+          Offset: 0
+          List:
+            - Item-Machines
+Fast-Kill-WitherRose:
+  Enable: true
+  No-Player-Range: 10
+  Action:
+    Kill: true
+  Reasons:
+    - WITHER
+  Blocks:
+    - WitherRose
 ```
 ***
 ## Examples
