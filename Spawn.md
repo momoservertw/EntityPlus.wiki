@@ -1,5 +1,4 @@
-Prevent spawning creatures if there are too many creatures nearby the spawn location.  
-It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
+Control entities spawn conditions. 
 > If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
