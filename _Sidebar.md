@@ -16,7 +16,7 @@
 
 ## **Feature**
 * **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
-  * **[Limit](https://github.com/momoservertw/EntityPlus/wiki/Limit)**
+  * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
   * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
   * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
