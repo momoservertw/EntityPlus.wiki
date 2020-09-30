@@ -2,23 +2,24 @@ Control entities spawn conditions, rewards and damage.
 You need set the configuration in entities.yml.
 ***
 **Index:**  
-- [Groups](#Groups)
-  - [Location](#Location)
-  - [Blocks](#Blocks)
-  - [Limit](#Limit)
-  - [Drop](#Drop)
-  - [Damage](#Damage)
+- [Controlling entities](#Controlling-entities)
+  - [1. Determine creatures]([1-Determine-creatures])
+    - [Location](#Location)
+    - [Blocks](#Blocks)
+  - [2. Spawn](2-Spawn)
+    - [Limit](#Limit)
+  - [3. Drop](#3-Drop)
+  - [4. Damage](#4-Damage)
 - [Examples](#Examples)
 ***
-## Groups
-Change a creature's spawn condition.  
+# Control entities
+## 1. Determine creatures
 ```
 Wolf:
   Enable: false
   Types: 
     - WOLF
   Priority: 3
-  Chance: 0.2
   Reasons:
     - NATURAL
   Biomes: 
@@ -42,7 +43,6 @@ Wolf:
 
 **Optional:**  
 * **Enable** - Default is "true".
-* **Chance** - The chance of the creature will spawn. Default is "1".
 * **Priority** - The priority for checking the same creature. The highest entity group will be select. Default is "0"  
 
 | Priority (recommend) | Description |  
@@ -107,6 +107,14 @@ Blocks:
       S: 3
 ```
 ***
+## Spawn
+```
+Wolf:
+  Types: WOLF
+  Spawn:
+    Chance: 0.2
+```
+* **Chance** - The chance of the creature will spawn. Default is "1".
 ### Limit
 Checking creatures amount nearby the spawn location.  
 More information: [Limit](https://github.com/momoservertw/EntityPlus/wiki/Limit)  
