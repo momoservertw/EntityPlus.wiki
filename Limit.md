@@ -1,6 +1,5 @@
-Prevent spawning creatures if there are too many creatures nearby the spawn location.  
+Prevent spawning new creatures if there are too many creatures nearby the location.  
 It can avoid the bug of spawn MythicMobs without limit when you are using "RandomRespawn".
-> If you have Residence, you can add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
 **Index:**  
 - [Settings](#Settings)
@@ -10,12 +9,8 @@ It can avoid the bug of spawn MythicMobs without limit when you are using "Rando
 ```
 Settings:
   AFK: true
-  Bypass:
-    Residnece-Flag: true
 ```
-* **AFK** - Change the limit amount and spawn chance when the nearby players are all AFK.
-* **Bypass**
-  * **Residnece-Flag:** - Add custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
+* **AFK** - Change the limit amount and spawn chance when the nearby players are all AFK. 
 ***
 ## Groups
 ```
