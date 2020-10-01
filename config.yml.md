@@ -17,7 +17,7 @@ Debugging: false
 * **Check-Updates** - Check the plugin update when starting the server.
 * **Debugging** - Enable the debug mode and show more information.
 ***
-## General
+# General
 ```
 General:
   Settings:
@@ -58,3 +58,33 @@ General:
         S: 5
         Y: 5
 ```
+***
+# Entities
+Controlling entities spawn conditions, rewards, and damage.
+You need to add entities settings in entities.yml. 
+More information: [Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)  
+
+## Spawn
+Controlling entities spawn conditions.  
+More information: [Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)  
+
+## Drop
+Changing the reward for killing creatures. Support: MythicMobs
+More information: [Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)  
+
+## Damage
+Controlling entities damage.  
+More information: [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)  
+***
+# Damage Skip Duration
+Skipping the damage duration and then damage the creature immediately.
+More information: [Entities](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)  
+***
+# Purge
+Controlling entities amount and save CPU performance.  
+More information: [Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)  
+***
+# Spawner
+Changing the illegal spawner and randomly selecting a new type for it, and then execute the custom command.  
+More information: [Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)  
+***
