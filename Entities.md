@@ -70,7 +70,7 @@ Wolf:
 * **Location** - The enable worlds.  
 ***
 ### Location
-Specifying the spawn locations.
+Specifying the spawn locations.  
 More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)  
 
 **Entites** (entities.yml) 
@@ -118,9 +118,9 @@ Blocks:
       S: 3
 ```
 ***
-## 2. Spawn
-**Entites** (entities.yml) 
-> Changing the spawn chance to "0.2".
+## 2. Spawn  
+**Entites** (entities.yml)  
+> Changing the spawn chance to "0.2".  
 ```
 Wolf:
   Types: WOLF
@@ -157,8 +157,8 @@ Wolf:
     Amount: 0
 ```
 ***
-## 3. Drop
-Changing the reward for killing creatures. 
+## 3. Drop  
+Changing the reward for killing creatures.  
 More information: [Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)  
 
 **Entites** (entities.yml)
@@ -187,7 +187,7 @@ lucky2:
   MythicMobs-Items: 1.5
 ```
 ***
-## 4. Damage
+## 4. Damage  
 Controling creatures damage.  
 More information: [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)  
 
