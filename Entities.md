@@ -1,18 +1,18 @@
 Controlling entities spawn conditions, rewards, and damage.  
 ***
 **Index:**  
-- [Starting](#Starting)
-  - [1. Determine creatures]([1-Determine-creatures])
-    - [Location](#Location)
-    - [Blocks](#Blocks)
-  - [2. Spawn](#2-Spawn)
-    - [Limit](#Limit)
-  - [3. Drop](#3-Drop)
-  - [4. Damage](#4-Damage)
-- [Examples](#Examples)
+- [Starting](#Starting)  
+  - [1. Determine creatures]([1-Determine-creatures])  
+    - [Location](#Location)  
+    - [Blocks](#Blocks)  
+  - [2. Spawn](#2-Spawn)  
+    - [Limit](#Limit)  
+  - [3. Drop](#3-Drop)  
+  - [4. Damage](#4-Damage)  
+- [Examples](#Examples)  
 ***
-# Starting
-## 1. Determine creatures
+# Starting  
+## 1. Determine creatures  
 **Entites** (entities.yml) 
 > 1. Wolf 
 > 2. Priority: 3 (Check before priority "2") 
@@ -40,7 +40,7 @@ Wolf:
 ```
 **【Necessary】**  
 * **Wolf** - The name of this entity group.  
-* **Types** - The target's entity types. 
+* **Types** - The target's entity types.  
 
 | Types | Description |  
 | --- | --- |  
@@ -49,11 +49,11 @@ Wolf:
 | [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
 
 **【Optional】**  
-* **Enable** - Default is "true".
+* **Enable** - Default is "true".  
 * **Priority** - The priority for checking the same creature. The highest group will be selected first. Default is "0".  
 
 | Priority (recommend) | Description |  
-| --- | --- |  
+| :---: | --- |  
 | 0 | 【Lowest】 All creatures. |  
 | 1 | 【Low】 Animals/monsters... |  
 | 2 | 【High】 Groups. |  
