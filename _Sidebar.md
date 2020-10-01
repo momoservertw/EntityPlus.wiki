@@ -11,8 +11,8 @@
 
 ## **Configuration**
 * **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
-* **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/entites.yml)**
-* **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/groups.yml)**
+* **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
+* **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
 
 ## **Feature**
 * **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
