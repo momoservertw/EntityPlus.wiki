@@ -2,53 +2,9 @@ Customize groups in "group.yml" to make configuration more streamlined.
 You need to enable the option "Custom-Groups" in config.yml.
 ***
 **Index:**  
-- [Location](#World-list-Example)
-- [Blocks](#Area-Example)
 - [Materials](#Materials)
 - [Entities](#Entities)
 - [MythicMobs](#MythicMobs)
-***
-## Location
-To specify some locations. Support radius and comparison operators.  
-More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)
-```
-Location:
-  NormalWorlds:
-    Worlds:
-      - world
-  NetherWorlds:
-    Worlds:
-      - world_nether
-  EndWorlds:
-    Worlds:
-      - world_the_end
-  NormalBorder:
-    Worlds:
-      - world
-    Area:
-      S: 10000
-```
-***
-## Blocks
-Checking the blocks near the location.  
-More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
-```
-Blocks:
-  # When creatures spawn in wither_rose.
-  WitherRose:
-    Types:
-      - WITHER_ROSE:
-    Search:
-      V: 0
-  Monument:
-    Types:
-      - PRISMARINE
-      - DARK_PRISMARINE
-      - PRISMARINE_BRICKS
-    Search:
-      S: 5
-      Y: 5
-```
 ***
 ## Materials
 More information: [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
