@@ -1,19 +1,19 @@
-Control entities spawn conditions, rewards and damage. 
-You need set the configuration in entities.yml.
+Control entities spawn conditions, rewards and damage.  
 ***
 **Index:**  
-- [Controlling entities](#Controlling-entities)
+- [Starting](#Starting)
   - [1. Determine creatures]([1-Determine-creatures])
     - [Location](#Location)
     - [Blocks](#Blocks)
-  - [2. Spawn](2-Spawn)
+  - [2. Spawn](#2-Spawn)
     - [Limit](#Limit)
   - [3. Drop](#3-Drop)
   - [4. Damage](#4-Damage)
 - [Examples](#Examples)
 ***
-# Control entities
+# Starting
 ## 1. Determine creatures
+
 ```
 Wolf:
   Enable: false
@@ -73,7 +73,7 @@ Wolf:
   Location: 
     - NormalWorlds
 ```
-**Location** (group.yml) 
+**Location** (config.yml) 
 ```
 Location:
   NormalWorlds:
@@ -97,7 +97,7 @@ Wolf:
   Blocks:
     - NearbyStone
 ```
-**Blocks** (group.yml)
+**Blocks** (config.yml)
 ```
 Blocks:
   NearbyStone:
@@ -107,7 +107,7 @@ Blocks:
       S: 3
 ```
 ***
-## Spawn
+## 2. Spawn
 ```
 Wolf:
   Types: WOLF
@@ -141,7 +141,7 @@ Wolf:
     Amount: 0
 ```
 ***
-### Drop
+## 3. Drop
 Change the reward for killing creatures. 
 More information: [Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)  
 
@@ -171,7 +171,7 @@ lucky2:
   MythicMobs-Items: 1.5
 ```
 ***
-## Damage
+## 4. Damage
 Control creatures damage.  
 More information: [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)  
 
