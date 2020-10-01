@@ -16,9 +16,9 @@
 
 ## **Feature**
 * **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
-  * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-  * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
-  * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
+  * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Entities#Spawn)**
+  * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Entities#Drop)**
+  * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Entities#Damage)**
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Purge)**
 * **[Damage Skip Duration](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
