@@ -60,7 +60,6 @@ General:
 ***
 # Entities
 Controlling entities spawn conditions, rewards, and damage.  
-More information: [Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)  
 
 ## Spawn
 Controlling entities spawn conditions.  
