@@ -4,7 +4,11 @@ Skip the damage duration and then damage the creature immediately to save CPU pe
 ```
 Damage-Skip-Duration:
   Enable: false
-  No-Player-Range: 10
+  Settings:
+    No-Player-Range: 10
+    Features:
+      Bypass:
+        Residnece-Flag: true
   Types:
     Fire:
       Enable: true
@@ -22,7 +26,7 @@ Damage-Skip-Duration:
   MythicMobs-List: []
   MythicMobs-Ignore-List: []
 ```
-* **No-Player-Range** - If the creature is close to the player, it will not kill creature or skip the duration of damage.
+* **No-Player-Range** - It will not affected to the creatures near the player.  
 * **Types**
   * **Fire**
     * **Ignore-Sunburn** - The creature like zombie and skeleton will not be burning if it stay bellow the sun.
