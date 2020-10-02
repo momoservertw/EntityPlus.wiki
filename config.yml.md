@@ -74,7 +74,7 @@ Controlling entities damage.
 More information: [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)  
 ***
 # Damage Skip Duration
-Skipping the damage duration and then damage the creature immediately.  
+Skipping the damage duration and damaging the creature immediately.  
 More information: [Entities](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration)  
 ***
 # Purge
