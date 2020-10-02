@@ -13,14 +13,15 @@ Controlling entities spawn conditions, rewards, and damage.
 ***
 # Starting  
 ## 1. Determine creatures  
-**Entites** (entities.yml) 
 > 1. Wolf 
 > 2. Priority: 3 (Check before priority "2") 
 > 3. Spawn by natural.  
 > 4. In air.  
 > 5. In desert.  
 > 6. At night.  
-> 7. Worlds: world, world_nether, world_the_end
+> 7. Worlds: world, world_nether, world_the_end  
+
+**entities.yml** ➜ Entities
 ```
 Wolf:
   Enable: false
@@ -67,12 +68,12 @@ Wolf:
 * **Liquid** - The spawn location is in the liquid(water/lava) or not.  
 * **Day** - The world time is day or night.  
 * **Location** - The enable worlds.  
-***
+
 ### Location
 Specifying the spawn locations.  
 More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)  
 
-**Entites** (entities.yml) 
+**entities.yml** ➜ Entities
 ```
 Wolf:
   Types: WOLF
@@ -80,24 +81,23 @@ Wolf:
   Location: 
     - NormalWorlds
 ```
-**Location** (config.yml) 
+**config.yml** ➜ General - Location
 ```
-Location:
-  NormalWorlds:
-    Worlds:
-      - world
-      - world2
-    Area:
-      X: 1000
-      Y: ">= 80"
-      Z: "-1000 ~ 1000"
+NormalWorlds:
+  Worlds:
+    - world
+    - world2
+  Area:
+    X: 1000
+    Y: ">= 80"
+    Z: "-1000 ~ 1000"
 ```
-***
+
 ### Blocks
 Checking the nearby blocks.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 
-**Entites** (entities.yml) 
+**entities.yml** ➜ Entities
 > If there is a stone nearby the location, it will cancel the spawn event. 
 ```
 Wolf:
@@ -106,39 +106,37 @@ Wolf:
   Blocks:
     - NearbyStone
 ```
-**Blocks** (config.yml)
+**config.yml** ➜ General - Blocks
 > Checking if there is a stone in "3" blocks.
 ```
-Blocks:
-  NearbyStone:
-    Types:
-      - STONE
-    Search:
-      S: 3
+NearbyStone:
+  Types:
+    - STONE
+  Search:
+    S: 3
 ```
 ***
 ## 2. Spawn  
-**Entites** (entities.yml)  
+**entities.yml** ➜ Entities
 > Changing the spawn chance to "0.2".  
 ```
 Wolf:
   Types: WOLF
-  Spawn:
-    Chance: 0.2
+  Chance: 0.2
 ```
 * **Chance** - The chance of the creature will spawn. Default is "1".
 ### Limit
 Checking creatures amount nearby.  
 More information: [Limit](https://github.com/momoservertw/EntityPlus/wiki/Limit)  
 
-**Entites** (entities.yml) 
+**entities.yml** ➜ Entities
 > Using the spawn limit role "Wolf".
 ```
 Wolf:
   Types: WOLF
   Limit: Wolf
 ```
-**Limit** (config.yml) 
+**config.yml** ➜ Entities - Spawn - Limit - Groups  
 > Canceling the spawn event if the amount over "5" in the searching range.
 > Canceling the spawn event if all nearby players are in AFK mode.
 ```
@@ -153,14 +151,14 @@ Wolf:
   AFK:
     Enable: true
     Chance: 0
-    Amount: 0
+   Amount: 0
 ```
 ***
 ## 3. Drop  
 Changing the reward for killing creatures.  
 More information: [Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)  
 
-**Entites** (entities.yml)
+**entities.yml** ➜ Entities  
 ```
 Wolf:
   Types: WOLF
@@ -168,7 +166,7 @@ Wolf:
     - lucky1
     - lucky2
 ```
-**Drop** (config.yml)
+**config.yml** ➜ Entities - Drop - Groups 
 ```
 lucky1:
   Enable: true
@@ -190,7 +188,7 @@ lucky2:
 Controling creatures damage.  
 More information: [Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)  
 
-**Entites** (entities.yml)
+**entities.yml** ➜ Entities
 ```
 Wolf:
   Types: WOLF
@@ -199,7 +197,7 @@ Wolf:
     - Fast-Kill-HatFloor
     - Fast-Kill-WitherRose
 ```
-**Damage** (config.yml)
+**config.yml** ➜ Entities - Damage - Groups
 ```
 Fast-Kill:
   Enable: true
@@ -239,6 +237,8 @@ Fast-Kill-WitherRose:
 ### 1. WaterMobs
 Reducing the spawn rate of water mobs like fishes.
 Does not affect players pour out the fish bucket.  
+
+**entities.yml** ➜ Entities
 ```
 WaterMobs:
   Priority: 2
@@ -250,6 +250,8 @@ WaterMobs:
 ### 2. Iron_Golem
 Reducing the spawn rate of Iron_Golem when zombie invasion village.  
 Does not affect players creating iron puppets.  
+
+**entities.yml** ➜ Entities
 ```
 Iron_Golem:
   Priority: 3
@@ -260,7 +262,9 @@ Iron_Golem:
 ```
 ### 3. Pig_Zombie
 Reducing the spawn rate of Pig_Zombie when they through the nether portal.  
-Does not affect the spawn rate of natural pig zombies. 
+Does not affect the spawn rate of natural pig zombies.  
+
+**entities.yml** ➜ Entities
 ```
 Pig_Zombie:
   Priority: 3
@@ -271,7 +275,9 @@ Pig_Zombie:
 ```
 ### 4. Wither_Skeleton
 It will only has 10% chance if a wither_skeleton spawn in wither_rose  
-More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks), [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks), [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)  
+
+**entities.yml** ➜ Entities
 ```
 Wither_Skeleton:
   Types:
@@ -282,5 +288,13 @@ Wither_Skeleton:
   Blocks:
     - WitherRose
 ```
-* **WitherRose** - The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)
+**config.yml** ➜ General - Blocks
+```
+Blocks:
+  InWitherRose:
+    Types:
+      - WITHER_ROSE
+    Search:
+      Y: 1
+```  
 ***
