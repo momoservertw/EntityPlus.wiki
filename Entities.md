@@ -1,5 +1,4 @@
 Controlling entities spawn conditions, rewards, and damage.  
-You need to add entities settings in entities.yml.  
 ***
 **Index:**  
 - [Starting](#Starting)  
