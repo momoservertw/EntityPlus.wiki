@@ -127,7 +127,7 @@ Wolf:
 * **Chance** - The chance of the creature will spawn. Default is "1".
 ### Limit
 Checking creatures amount nearby.  
-More information: [Limit](https://github.com/momoservertw/EntityPlus/wiki/Limit)  
+More information: [Limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn#Limit)  
 
 **entities.yml** ➜ Entities
 > Using the spawn limit role "Wolf".
