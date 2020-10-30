@@ -16,13 +16,7 @@ General:
         S: 5
         Y: 3
       Ignore:
-        Cold:
-          Types:
-            - ICE
-          Search:
-            S: 5
-            Y: 3
-        Snow: []
+        - Snow
     Snow:
       Types:
         - SNOW
