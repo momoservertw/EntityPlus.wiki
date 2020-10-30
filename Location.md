@@ -3,8 +3,8 @@ To specify specific areas or worlds.
 **Index:**  
 - [World list Examples](#World-list-Examples)
 - [Area Examples](#Area-Examples)
-- [Coordinate Examples](#Coordinate-Examples)
-- [Range Examples](#Range-Examples)
+- [Coordinate Format](#Coordinate-Format)
+- [Radius Format](#Radius-Format)
 ***
 ## World list Examples
 ```
@@ -74,7 +74,7 @@ Location:
 Adding "!" in front of any coordinate will check the opposite coordinate range.  
 You need to bracket up the coordinate if you use it.  
 ***
-## **Radius Examples**
+## **Radius Format**
 | Radius Type | Description |  Example |  
 | :---: | --- | --- |  
 | S | Radius form the center. Type: squared | S: 100 |  
