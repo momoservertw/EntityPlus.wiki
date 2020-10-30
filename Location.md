@@ -1,12 +1,12 @@
 To specify specific areas or worlds.  
 ***
 **Index:**  
-- [World list Example](#World-list-Example)
-- [Area Example](#Area-Example)
-- [Coordinate Format](#Coordinate-Format)
-- [Range Format](#Range-Format)
+- [World list Examples](#World-list-Examples)
+- [Area Examples](#Area-Examples)
+- [Coordinate Examples](#Coordinate-Examples)
+- [Range Examples](#Range-Examples)
 ***
-## World list Example
+## World list Examples
 ```
 Location:
   - world
@@ -17,9 +17,9 @@ Location:
 | --- | --- |  
 | WORLD_NAME | The world name. |  
 | global | All worlds. |
-| Custom-Groups | The groups from groups.yml. More information: [Custom-Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) |  
+| Custom-Groups | The groups from "config.yml -> General -> Location". |  
 ***
-## Area Example
+## Area Examples
 ```
 Location:
 　Normal:
@@ -49,16 +49,21 @@ Location:
 * **world_the_end** - Outside 【the radius (round) of "1000" blocks】.  
 * **world_custom** - In the world "world_custom".  
 ***
-## **Coordinate Format**
+## **Coordinate Examples**
+| Coordinate Type | Description |  Example |  
+| :---: | --- | --- |  
+| X | The coordinate of "X". | X: "-100 ~ 100" |
+| Y | The coordinate of "Y". | Y: "< 80" |  
+| Z | The coordinate of "Z". | Z: 100 |  
+| !X | The out side of "X". | "!X": "-100 ~ 100" |  
+
 ### X: 1000
 > X ➯ "-1000" to "1000".  
-
-It will be succeed if all coordinate matched.  
 
 ### Y: ">= 80"
 > Y ➯ greater than or equal to "80".  
 
-Support operator: >, <, =, >=, <=, ==  
+```Support operator: >, <, =, >=, <=, ==```  
 
 ### Z: "-1000 ~ 1000"
 > Z ➯ "-1000" to "1000".  
@@ -67,26 +72,31 @@ Support operator: >, <, =, >=, <=, ==
 > "!Y" ➯ Under "80".  
 
 Adding "!" in front of any coordinate will check the opposite coordinate range.  
-For example, if "Y: >=80" is "≥80", "!Y: >= 80" will be "< 80".  
-And you need to bracket up the coordinate if you use it.  
+You need to bracket up the coordinate if you use it.  
 ***
-## **Radius**
+## **Radius Examples**
+| Radius Type | Description |  Example |  
+| :---: | --- | --- |  
+| S | Radius form the center. Type: squared | S: 100 |  
+| R | Radius form the center. Type: round | R: 100 |  
+| !S | The out side of "S". | "!S": 100 |  
+
 ### R: 1000
-> Radius: 1000  Center: "0, 0"  Shape: round  
-
-### S: 1000
-> Radius: 1000  Center: "0, 0"  Shape: squared
-
-### "!R": 1000
-> outside of 1000  Center: "0, 0"  Shape: round    
-
-Adding "!" in front of any radius will check the opposite coordinate range.  
-For example, if R is "1000", "!R" will be the outside of "1000".  
-And you need to bracket up the coordinate if you use it.  
+> Radius: 1000, Center: "0, 0", Shape: round  
 
 ### **R: "1000 100 100"**
-> Radius: 1000  Center: "100, 100"
+> Radius: 1000, Center: "100, 100"
 
 ### **R: "1000 100 80 100"**
-> Radius: 1000  Center: "100, 80, 100"
+> Radius: 1000, Center: "100, 80, 100"
+
+### S: 1000
+> Radius: 1000, Center: "0, 0", Shape: squared
+
+### "!R": 1000
+> outside of 1000, Center: "0, 0", Shape: round    
+
+Adding "!" in front of any radius will check the opposite coordinate range.  
+You need to bracket up the coordinate if you use it.  
+
 ***
