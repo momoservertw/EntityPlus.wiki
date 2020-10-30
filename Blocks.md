@@ -66,7 +66,7 @@ WitherRose:
   Types:
     - WITHER_ROSE
   Search:
-    Y: 1
+    V: 1
 ```
 ### 3. Monument
 Nearby a Monument.
@@ -79,5 +79,15 @@ Monument:
   Search:
     S: 5
     Y: 5
+```
+### 4. Horse House
+Nearby a hay block.
+```
+Monument:
+  Types:
+    - HAY_BLOCK
+  Search:
+    S: 3
+    Y: 2
 ```
 ***
