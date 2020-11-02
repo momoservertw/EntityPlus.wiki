@@ -1,16 +1,56 @@
-Control entity spawn chance and conditions.
+To control entities' damage.
 ***
 **Index:**  
-- [Basic example](#Basic-example)
-- [Simple example](#Simple-example)
-- [Advanced example](#Advanced-example)
-- [Other examples](#Other-examples)
-  - [Fast-Kill](#1-Fast-Kill) 
-  - [Fast-Kill-HatFloor](#2-Fast-Kill-HatFloor)
-  - [Fast-Kill-WitherRose](#3-Fast-Kill-WitherRose)
-  - [End-Portal-Duplicate](#4-End-Portal-Duplicate)
-  - [Cerberus](#5-Cerberus)
+- [Settings](Settings)
+- [Damage Skip Duration](#Damage-Skip-Duration)
+- [Future](#Future)
+  - [Basic example](#Basic-example)
+  - [Simple example](#Simple-example)
+  - [Advanced example](#Advanced-example)
+  - [Other examples](#Other-examples)
+    - [Fast-Kill](#1-Fast-Kill) 
+    - [Fast-Kill-HatFloor](#2-Fast-Kill-HatFloor)
+    - [Fast-Kill-WitherRose](#3-Fast-Kill-WitherRose)
+    - [End-Portal-Duplicate](#4-End-Portal-Duplicate)
+    - [Cerberus](#5-Cerberus)
 ***
+Skip the damage duration and then damage the creature immediately to save CPU performance.
+> If you have Residence, you can add custom flag "fastdamagebypass" to bypass this feature in certain residences.
+***
+```
+Damage:
+  Settings:
+    No-Player-Range: 10
+    Features:
+      Bypass:
+        Residence-Flag: true
+  Skip-Duration:
+    Enable: false
+    Groups:
+      Fire:
+        Enable: true
+        Ignore-Sunburn: true
+      Wither:
+        Enable: true
+      Poison:
+        Enable: true
+    Types:
+      - NormalMobs
+```
+* **No-Player-Range** - It will not affected to the creatures near the player.  
+* **Types**
+  * **Fire**
+    * **Ignore-Sunburn** - The creature like zombie and skeleton will not be burning if it stay bellow the sun.
+* **Types** - The target's entity types.  
+
+| Types | Description |  
+| --- | --- |  
+| [ENTITY_TYPE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) | The entity type of a creature. |  
+| [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) | The type of MothicMobs. |  
+| [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml. |  
+***
+***
+## Future
 ## Basic example
 Set all damage to 0 for creatures.
 ```
