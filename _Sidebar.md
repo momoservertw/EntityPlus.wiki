@@ -32,3 +32,4 @@
 * **[Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
 * **[Custom Commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-Commands)**
 * **[PlaceHolders](https://github.com/momoservertw/EntityPlus/wiki/PlaceHolders)**
+* **[Residence Flags](https://github.com/momoservertw/EntityPlus/wiki/Residence-Flags)**
