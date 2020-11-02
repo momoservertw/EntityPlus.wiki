@@ -29,6 +29,7 @@ Settings:
     AFK: true
 ```
 * **AFK** - Change the limit amount and spawn chance when the nearby players are all AFK. Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
+> Bypass permission: entityplus.bypass.spawnlimit.afk
 ***
 ### Groups
 ```
