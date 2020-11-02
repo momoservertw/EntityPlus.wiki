@@ -7,7 +7,6 @@
 * **[Commands](https://github.com/momoservertw/EntityPlus/wiki/Commands)**
 * **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
 * **[How To Start](https://github.com/momoservertw/EntityPlus/wiki/How-To-Start)**
-* **[Custom Creatures](https://github.com/momoservertw/EntityPlus/wiki/Custom-Creatures)**
 
 ## **Configuration**
 * **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
