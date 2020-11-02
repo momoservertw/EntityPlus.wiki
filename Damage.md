@@ -59,17 +59,26 @@ Skip-Duration:
 ## Basic example
 Set all damage to 0 for creatures.
 ```
-No-Damage:
+Kill-By-Wither:
+  Reasons:
+    - WITHER
   Action:
-    Damage: 0
+    Kill: true
+  Types:
+    - ZOMBIE
 ```
 * **No-Damage** - The group name.
-* **Action**
-  * **Health** - Sets the health of creature to "1".
-  * **Kill** - Kills the creature and drop items.
-  * **Remove** - Removes the creature.
-  * **Damage** - Changes the damage to "1".
-  * **Damage-Rate** - Changes the damage to "0.1".
+* **Action** -
+
+| Action | Description | Example |
+| :---: | --- | --- |
+| Kill | To kill the creature immediately. | Kill: true |
+| Remove | To remove the creature. | Remove: true |
+| Damage | To change the damage. | Damage: 5 |
+| Damage-Rate | To change the damage ratio. | Damage-Rate: 0.1 |
+| Health | To set the health of creature. | Health: 1 |
+| Skip-Duration | To skip the damage duration. Only for the damage reason: FIRE, WITHER, POTION | Skip-Duration: true |
+
 ***
 ## Simple example
 Kill a zombie if it hurt by wither.
@@ -79,7 +88,7 @@ Kill-By-Wither:
     - WITHER
   Action:
     Kill: true
-  List:
+  Types:
     - ZOMBIE
 ```
 * **Reason** - The type of damage [reason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html#BLOCK_EXPLOSION).
