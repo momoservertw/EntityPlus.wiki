@@ -14,30 +14,35 @@ To control entities' damage.
     - [End-Portal-Duplicate](#4-End-Portal-Duplicate)
     - [Cerberus](#5-Cerberus)
 ***
-Skip the damage duration and then damage the creature immediately to save CPU performance.
-> If you have Residence, you can add custom flag "fastdamagebypass" to bypass this feature in certain residences.
-***
+## Settings
 ```
-Damage:
-  Settings:
-    No-Player-Range: 10
-    Features:
-      Bypass:
-        Residence-Flag: true
-  Skip-Duration:
-    Enable: false
-    Groups:
-      Fire:
-        Enable: true
-        Ignore-Sunburn: true
-      Wither:
-        Enable: true
-      Poison:
-        Enable: true
-    Types:
-      - NormalMobs
+Settings:
+  No-Player-Range: 10
+  Features:
+    Bypass:
+      Residence-Flag: true
 ```
 * **No-Player-Range** - It will not affected to the creatures near the player.  
+* **Features**
+  * **Bypass**
+    * **Residence-Flag** - Custom Residence flag "damagebypass" to bypass the features.
+***
+## Skip-Duration
+Skip the damage duration and then damage the creature immediately to save CPU performance.
+```
+Skip-Duration:
+  Enable: false
+  Groups:
+    Fire:
+      Enable: true
+      Ignore-Sunburn: true
+    Wither:
+      Enable: true
+    Poison:
+      Enable: true
+  Types:
+    - NormalMobs
+```
 * **Types**
   * **Fire**
     * **Ignore-Sunburn** - The creature like zombie and skeleton will not be burning if it stay bellow the sun.
