@@ -21,7 +21,6 @@ This feature needs [Residence](https://www.spigotmc.org/resources/residence-1-7-
 Custom Flags | Description
 --- | ---
 spawntypebypass| Bypass changing the chance of entities [spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn) spawn.
-spawnlimitbypass | Bypass the spawn amount limit when spawning a entity.  
-spawnerbypass | Bypass changing or removing the spawner type.  
+spawnerbypass | Bypass changing or removing the [spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner) type.  
 fastdamagebypass | Bypass the ["Damage-Skip-Duration"](https://github.com/momoservertw/EntityPlus/wiki/Damage-Skip-Duration) feature if a creature is on fire or poison.  
 ***
