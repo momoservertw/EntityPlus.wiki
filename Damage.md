@@ -1,4 +1,4 @@
-To control entities' damage.
+To control entities' damage or kill the dying creatures immediately to save resource.
 ***
 **Index:**  
 - [Settings](Settings)
@@ -8,7 +8,7 @@ To control entities' damage.
   - [2. Fast-Kill-WitherRose](#2-Fast-Kill-WitherRose)
   - [3. Cerberus](#3-Cerberus)
 ***
-## Settings
+# Settings
 ```
 Settings:
   Features:
@@ -19,18 +19,18 @@ Settings:
   * **Bypass**
     * **Residence-Flag** - Custom Residence flag "damagebypass" to bypass the features.
 ***
-# Starting  
-> 1. ZOMBIE
-> 2. Priority: 3 (Check before priority "2") 
-> 3. Damage by fire.  
-> 4. In air.  
-> 5. In desert.  
-> 6. At night.  
-> 7. Worlds: world, world_nether, world_the_end 
+# Starting
+> 1. Zombie
+> 2. Priority: 3 (Check before priority "2")
+> 3. Damage by fire.
+> 4. In air.
+> 5. In desert.
+> 6. At night.
+> 7. Worlds: world, world_nether, world_the_end
 > 8. Action: kill
 > 9. Ignore: Sunburn, Player-Nearby: 10 (blocks)
 ```
-Fast_Kill:
+Kill_Fire_Zombie:
   Enable: false
   Types:
     - ZOMBIE
@@ -52,6 +52,7 @@ Fast_Kill:
     Sunburn: true
 ```
 **【Necessary】**  
+* **Kill_Fire_Zombie** - The name of this damage group.
 * **Types** - The target's entity types.  
 
 | Types | Description |  
@@ -69,8 +70,7 @@ Fast_Kill:
 | Damage | To change the damage. | Damage: 5 |
 | Damage-Rate | To change the damage ratio. | Damage-Rate: 0.1 |
 | Health | To set the health of creature. | Health: 1 |
-| Skip-Duration | To skip the damage duration to save CPU performance. Only for the damage reason: FIRE, WITHER, POTION | Skip-Duration: true |
-| Ignore-Sunburn | The creature like zombie will not be burning if it stay bellow the sun. |
+| Skip-Duration | To skip the damage duration to save CPU performance. Only for some damage reasons: FIRE, WITHER, POTION | Skip-Duration: true |
 
 **【Optional】**
 * **Enable** - Default is "true".  
@@ -98,7 +98,7 @@ Fast_Kill:
 | Player-Nearby-Range | If the creature is close to the player, it will not kill creature or skip the duration of damage. | Player-Nearby-Range: 10 |
 | Sunburn | The creature like zombie will not be burning if it stay bellow the sun. |
 ***
-## Other examples
+# Examples
 ### 1. Fast Kill
 Kill dying creatures directly and save CPU performance.
 ```
