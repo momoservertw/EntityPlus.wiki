@@ -27,8 +27,9 @@ Settings:
 > 5. In desert.
 > 6. At night.
 > 7. Worlds: world, world_nether, world_the_end
-> 8. Action: kill
-> 9. Ignore: Sunburn, Player-Nearby: 10 (blocks)
+> 8. Damage: >1
+> 9. Action: kill
+> 10. Ignore: Sunburn, Player-Nearby: 10 (blocks)
 ```
 Kill_Fire_Zombie:
   Enable: false
@@ -45,6 +46,7 @@ Kill_Fire_Zombie:
     - world
     - world_nether
     - world_the_end
+  Damage: "> 1"
   Action:
     Kill: true
   Ignore:
@@ -91,6 +93,13 @@ Kill_Fire_Zombie:
 * **Liquid** - The spawn location is in the liquid(water/lava) or not.  
 * **Day** - The world time is day or night.  
 * **Location** - The enable worlds.  
+* **Damage** - Checking the damage.
+
+| Damage | Description | Example |
+| :---: | --- | --- |
+| >, <, =, >=, <= | Compare the damage value | Damage: ">= 5" |
+| NUMBER ~ NUMBER | In the range. | Damage: "1 ~ 3" |
+
 * **Ignore** - To ignore executing the action in these conditions.
 
 | Ignore | Description | Example |
@@ -99,21 +108,39 @@ Kill_Fire_Zombie:
 | Sunburn | The creature like zombie will not be burning if it stay bellow the sun. |
 ***
 # Examples
-### 1. Fast Kill
+### 1. Skip-Duration
+Skip the damage duration and save the CPU resource.
+```
+Skip-Duration:
+  Enable: false
+  Priority: 2
+  Types:
+    - NormalMobs
+  Reasons:
+    - Fire
+    - Wither
+    - Poison
+  Action:
+    Skip-Duration: true
+  Ignore:
+    Player-Nearby-Range: 10
+    Sunburn: true
+```
+### 2. Fast Kill
 Kill dying creatures directly and save CPU performance.
 ```
 Fast-Kill:
-  Enable: true
-  Action:
-    Kill: true
+  Enable: false
   Reasons:
     - CRAMMING
     - DRYOUT
+  Action:
+    Kill: true
   Ignore:
     Player-Nearby-Range: 10
 ```
 ***
-### 2. Fast Kill WitherRose
+### 3. Fast Kill WitherRose
 ```
 Fast-Kill-WitherRose:
   Enable: false
@@ -127,8 +154,8 @@ Fast-Kill-WitherRose:
     Player-Nearby-Range: 10
 ```
 ***
-### 3. Cerberus
-Wolf will not get hurt by fire and lava.
+### 4. Cerberus
+Wolf in "underworld" will not get hurt by fire and lava.
 ```
 Cerberus:
   Enable: false
