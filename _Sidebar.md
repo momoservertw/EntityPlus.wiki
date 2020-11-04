@@ -12,9 +12,9 @@
 * **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
   * **[General](https://github.com/momoservertw/EntityPlus/wiki/config.yml#General)**
   * **[Entities](https://github.com/momoservertw/EntityPlus/wiki/config.yml#Entities)**
-    * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/config.yml#Spawn)**
-    * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/config.yml#Drop)**
-    * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/config.yml#Damage)**
+    * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
+    * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
+    * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
 * **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
 
