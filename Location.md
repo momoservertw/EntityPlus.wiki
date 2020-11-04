@@ -17,7 +17,7 @@ Location:
 | --- | --- |  
 | WORLD_NAME | The world name. |  
 | global | All worlds. |
-| Custom-Groups | The groups from "config.yml -> General -> Location". |  
+| Group | The group form "config.yml -> General -> Location". |  
 ***
 ## Area Examples
 ```
