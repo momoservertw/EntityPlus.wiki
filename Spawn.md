@@ -1,4 +1,4 @@
-Controlling entities spawn conditions, rewards, and damage.  
+Controlling entities spawn conditions.
 ***
 **Index:**  
 - [Settings](#Settings)
