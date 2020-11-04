@@ -12,7 +12,7 @@ entityplus.command.reload | Allows use command - [/entityplus reload](https://gi
 entityplus.command.version | Allows use command - [/entityplus version](https://github.com/momoservertw/EntityPlus/wiki/Commands#entityplus-version)  
 entityplus.bypass.* | Bypass all limits.  
 entityplus.bypass.spawnlimit.afk | Bypass the spawn amount [limit](https://github.com/momoservertw/EntityPlus/wiki/Spawn#Limit) when player is AFK.  
-entityplus.drop.GROUP | Giving player more [rewards](https://github.com/momoservertw/EntityPlus/wiki/Drop).  
+entityplus.drop.GROUP | Change the [rewards](https://github.com/momoservertw/EntityPlus/wiki/Drop) for killing creatures.  
 ***
 ## Residence Flags
 This feature needs [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-15.11480/).  
