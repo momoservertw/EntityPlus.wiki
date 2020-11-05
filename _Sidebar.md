@@ -10,7 +10,7 @@
 
 ## **Configuration**
 * **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
-* **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
+* **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
 
 ## **Feature**
