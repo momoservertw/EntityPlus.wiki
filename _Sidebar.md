@@ -14,9 +14,9 @@
 * **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
 
 ## **Feature**
-* **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Entities#2-Spawn)**
-* **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Entities#3-Drop)**
-* **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Entities#4-Damage)**
+* **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
+* **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
+* **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 ## **Other**
 * **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
