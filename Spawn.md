@@ -7,9 +7,6 @@ Controlling entities spawn conditions.
     - [Location](#Location)  
     - [Blocks](#Blocks)  
   - [2. Spawn](#2-Spawn)  
-  - [3. Limit](#3-Limit)
-    - [Settings](#Settings)
-    - [Groups](#Groups)
 - [Examples](#Examples)  
 ***
 # Settings
