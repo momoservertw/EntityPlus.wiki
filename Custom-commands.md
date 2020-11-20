@@ -11,6 +11,7 @@ When the command has a target.
 | Type | Depiction | Example |
 | --- | --- | --- |  
 | player | Executes the player command. | player: msg %player% Player command |  
+| chat | Executes the player | chat: hi |
 | op | Executes the player command as operator. It will bypass that command permission. | op: give %player% stick |  
 | message | Sends message to player. | message: Message |  
 | message-suggestion | Sends a interactive message to player. | message-player: 【message-player】;Click for suggestion;msg %player% message-player |  
