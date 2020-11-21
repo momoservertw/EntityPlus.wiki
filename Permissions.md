@@ -1,4 +1,3 @@
-***
 **Index:**  
 - [Permissions](#Permissions)
 - [Residence Flags](#Residence-Flags)
