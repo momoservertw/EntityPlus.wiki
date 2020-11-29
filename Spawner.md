@@ -56,7 +56,7 @@ Groups:
 ```
 * **Normal** - The custom group name.
 * **Remove** - It will remove the illegal spawners. Default is false.
-* **Location** - Location of the world. More information: "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
+* **Location** - The location of worlds. More information: "[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)".
 * **Blocks** - Blocks near the location. More information: "[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)".  
 * **Allow-List** - The spawner type will not be changed.  
 * **Change-List** - The changing spawner type and chance.  
