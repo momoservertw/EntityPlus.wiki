@@ -48,8 +48,9 @@ To give more reward form some creatures. Also can give more rewards to VIP playe
 - Execute commands
 ***
 # Related Websites
-**MCBBS: https://www.mcbbs.net/thread-1139920-1-1.html**  
-**Source Code: https://github.com/momoservertw/LotteryPlus**  
+**Spigot: https://www.spigotmc.org/resources/entityplus.70592/**
+**MCBBS: https://www.mcbbs.net/thread-1139929-1-1.html**  
+**Source Code: https://github.com/momoservertw/EntityPlus**  
 **Donation Link: https://paypal.me/momocraft**  
 ***
 # License
