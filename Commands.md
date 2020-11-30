@@ -5,12 +5,14 @@
 - [/entityplus version](#entityplus-version)
 ***
 ＊<>: necessary, [ ]: optional  
-### `/entityplus | /etp`
+### /entityplus | /etp
 Displays main command menu.
-### `/entityplus help`
+### /entityplus help
 To show command menu.
-### `/entityplus reload`
+### /entityplus reload
+`Permission: entityplus .command.reload`  
 Reloads all EntityPlus configuration files and caches any new data.  
-### `/entityplus version`
+### /entityplus version
+`Permission: entityplus .command.version`  
 Check the plugin version and updates.
 ***
