@@ -20,29 +20,31 @@ Location:
 | Group | The group form "config.yml -> General -> Location". |  
 ***
 ## Area Examples
+The settings form "config.yml -> General -> Location".
 ```
-Location:
-　Normal:
-    Worlds:
-      - world
-    Area:
-      X: 1000
-      Z: 1000
-      Y: ">= 80"
-　Nether:
-    Worlds:
-      - world_nether
-    Area:
-      S: 1000
-      Y: ">= 80"
-　End:
-    Worlds:
-      - world_the_end
-    Area:
-      "!R": 1000
-  Other:
-    Worlds:
-      - world_custom
+General:
+  Location:
+  　NormalWorlds:
+      Worlds:
+        - world
+      Area:
+        X: 1000
+        Z: 1000
+        Y: ">= 80"
+　  NetherWorld:
+      Worlds:
+        - world_nether
+      Area:
+        S: 1000
+        Y: ">= 80"
+　  EndWorld:
+      Worlds:
+        - world_the_end
+      Area:
+        "!R": 1000
+    OtherWorld:
+      Worlds:
+        - world_custom
 ```
 * **world** - X: ±1000, Z: ±1000, Y: ≥80  
 * **world_nether** - the radius (squared) of "1000" blocks and Y: ≥80 (As same as "world")  
