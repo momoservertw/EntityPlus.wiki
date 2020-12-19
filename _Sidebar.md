@@ -8,19 +8,14 @@
 * **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
 * **[How To Start](https://github.com/momoservertw/EntityPlus/wiki/How-To-Start)**
 
-## **Configuration**
-* **[config.yml](https://github.com/momoservertw/EntityPlus/wiki/config.yml)**
-* **[entities.yml](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-* **[groups.yml](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
-
 ## **Feature**
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
 * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
 * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 ## **Other**
-* **[Location](https://github.com/momoservertw/EntityPlus/wiki/Location)**
-* **[Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)**
-* **[Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups)**
-* **[Custom Commands](https://github.com/momoservertw/EntityPlus/wiki/Custom-Commands)**
-* **[PlaceHolders](https://github.com/momoservertw/EntityPlus/wiki/PlaceHolders)**
+* **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
+* **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
+* **[Location](https://github.com/momoservertw/CorePlus/wiki/Location)**
+* **[Blocks](https://github.com/momoservertw/CorePlus/wiki/Blocks)**
+* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups)**
