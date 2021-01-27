@@ -6,18 +6,16 @@ Controlling entities spawn conditions.
   - [1. Determine creatures]([1-Determine-creatures])  
     - [Location](#Location)  
     - [Blocks](#Blocks)  
-  - [2. Spawn](#2-Spawn)  
+  - [2. Spawn Chance](#2-Spawn Chance)  
 - [Examples](#Examples)  
 ***
 # Settings
 ```
 Settings:
   Feature:
-    MythicMobs: true
     Bypass:
       Residnece-Flag: true
 ```
-* **MythicMobs** - Control [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) spawn and conditions.  
 * **Bypass**
   * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
 ***
@@ -84,50 +82,12 @@ Wolf:
 Specifying the spawn locations.  
 More information: [Location](https://github.com/momoservertw/EntityPlus/wiki/Location)  
 
-**entities.yml** ➜ Entities
-```
-Wolf:
-  Types: WOLF
-  Chance: 0
-  Location: 
-    - NormalWorlds
-```
-**config.yml** ➜ General - Location
-```
-NormalWorlds:
-  Worlds:
-    - world
-    - world2
-  Area:
-    X: 1000
-    Y: ">= 80"
-    Z: "-1000 ~ 1000"
-```
-
 ### Blocks
 Checking the nearby blocks.  
 More information: [Blocks](https://github.com/momoservertw/EntityPlus/wiki/Blocks)  
 
-**entities.yml** ➜ Entities
-> If there is a stone nearby the location, it will cancel the spawn event. 
-```
-Wolf:
-  Types: WOLF
-  Chance: 0
-  Blocks:
-    - NearbyStone
-```
-**config.yml** ➜ General - Blocks
-> Checking if there is a stone in "3" blocks.
-```
-NearbyStone:
-  Types:
-    - STONE
-  Search:
-    S: 3
-```
 ***
-## 2. Spawn  
+## 2. Spawn Chance  
 **entities.yml** ➜ Entities
 > Changing the spawn chance to "0.2".  
 ```
