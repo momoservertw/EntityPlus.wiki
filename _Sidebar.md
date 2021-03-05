@@ -9,9 +9,10 @@
 * **[How To Start](https://github.com/momoservertw/EntityPlus/wiki/How-To-Start)**
 
 ## **Feature**
-* **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
-* **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
-* **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
+* **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
+  * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Spawn)**
+  * **[Drop](https://github.com/momoservertw/EntityPlus/wiki/Drop)**
+  * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Damage)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 ## **Other**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
