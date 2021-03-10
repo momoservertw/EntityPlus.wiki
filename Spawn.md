@@ -1,21 +1,4 @@
-Controlling entities spawn conditions.
-***
-**Index:**  
-- [Settings](#Settings)
-- [Format](#Format)
-- [1. Conditions](#2-Conditions)
-- [2. Chance](#2-Spawn Chance)  
-- [Examples](#Examples)  
-***
-# Settings
-```
-Settings:
-  Bypass:
-    Residnece-Flag: true
-```
-* **Bypass**
-  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the control of spawn.  
-***
+
 
 ## Examples
 ### 1. WaterMobs
