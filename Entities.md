@@ -1,4 +1,4 @@
-Controlling entities spawn conditions.
+Controlling entities spawn conditions, limit the amount, drop more rewards, change damage.
 ***
 **Index:**  
 - [Basic](#Basic)
