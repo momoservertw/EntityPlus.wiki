@@ -9,6 +9,7 @@ Controlling entities spawn conditions, limit the amount, drop more rewards, chan
 - [Damage](#Damage)
 ***
 # Basic
+> entities.yml
 ```
 Example:
   Enable: false
@@ -18,7 +19,6 @@ Example:
     - WOLF
 ``` 
 **【Necessary】**  
-* **Inherit** - Inherits all settings from another group, options can be overrode or disabled by setting "none".
 * **Types** - The target's entity types.  
 
 | Types | Description
@@ -28,8 +28,9 @@ Example:
 | [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml.
 
 **【Optional】**  
-* **Enable** - Default is "true".  
-* **Priority** - The priority for checking the same creature. The highest group will be selected first. Default is "0".  
+* **Enable** - Default is "true".
+* **Inherit** - Inherits all settings from another group, options can be overrode or disabled by setting "none".
+* **Priority** - The priority for checking the same creature. The highest group will be selected first. Default is "0".
 
 | Priority (recommend) | Description
 | :---: | ---
@@ -40,48 +41,48 @@ Example:
 ***
 # Spawn
 ## Settings
+> config.yml
 ```
 Settings:
   Bypass:
-    Residnece-Flag: true
+    Residnece-Flag: false
 ```
 * **Bypass**
   * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the control of spawn.
 
-## Simple example
+## Format
+> entities.yml
 ```
 Example:
-  Inherit: Global
-  Priority: 3
-  Types:
-    - WOLF
-  Spawn:
-    Chance: 0.1
-    Reasons:
-      - NATURAL
-```
-* **Chance** - The chance of the creature will spawn. Default is "1".
-* **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
-`Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
-`The "CUSTOM" reason does not work on spawning MythicMobs.`  
-* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
-
-## Advance example
-```
-Example:
-  Enable: false
   Inherit: Global
   Priority: 3
   Types:
     - WOLF
   Spawn:
     Max-Distance: 96
-    Chance:
-      Outside: 1
-      Cave: 0.3
-      Player-Gliding: 0.3
-      Player-Flying: 0.3
-      Player-AFK: 0.2
+    Chance: 0.1
+    Reasons:
+      - NATURAL
+    Ignore-Reasons: []
+    Conditions:
+      - "%server_name%=lobby"
+      - "%entity_location%NormalWorlds%"
+```
+* **Chance** - The chance of the creature will spawn. Default is "1".
+> Advance
+```
+Chance:
+  Outside: 1
+  Cave: 0.3
+  Player-Gliding: 0.3
+  Player-Flying: 0.3
+  Player-AFK: 0.2
+```
+* **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
+`Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
+`The "CUSTOM" reason does not work on spawning MythicMobs.`  
+* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
+
     Reasons: []
     Ignore-Reasons:
       - SPAWNER_EGG
@@ -95,47 +96,24 @@ Example:
   * **Cave** - In the cave. It will searching if there has "CAVE_AIR" in 3 radius. 
   * **Player-Gliding** - When all nearby players are gliding with elytra.
   * **Player-Flying** - When all nearby players are flying.
-  * **Player-AFK** - When all nearby players are in AFK mode.
+  * **Player-AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
 * **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
 ***
-## Limit
-Checking creatures amount nearby.  
-#### Settings
+# Limit
+Limits the creatures spawn amount.
+## Settings
+> config.yml
 ```
 Settings:
-  Features:
-    AFK: true
+  Residence-Flag: false
 ```
-* **AFK** - Change the limit amount and spawn chance when the nearby players are all AFK. Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/)
-> Bypass permission: entityplus.bypass.spawnlimit.afk
+* **Bypass**
+  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the control of spawn.
 
-**entities.yml** ➜ Entities
-> Using the spawn limit role "Wolf".
+## Format
 ```
 Wolf:
-  Types: WOLF
-  Limit: Wolf
-```
-**config.yml** ➜ Entities - Spawn - Limit - Groups  
-> 1. Spawn chance: 0 (cancel)
-> 2. Max amount: 5
-> 3. Searching range: X-8, Z-8, Y-5
-> 4. AFK Players spawn chance: 0
-> 5. AFK max amount: 0 (no mobs can spawn)
-```
-Wolf:
-  Enable: true
-  Chance: 0
-  Amount: 5
-  Search:
-    X: 8
-    Z: 8
-    Y: 5
-  AFK:
-    Enable: true
-    Chance: 0
-    Amount: 0
-```
+
 **【Necessary】**
 * **Amount** - The limit creature amount nearby the spawn location.  
 * **Search** - The Searching range form the spawn location.  
