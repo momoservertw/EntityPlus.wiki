@@ -65,11 +65,9 @@ Controlling entities spawn conditions.
 > config.yml
 ```
 Settings:
-  Bypass:
-    Residnece-Flag: false
+  Residnece-Flag: false
 ```
-* **Bypass**
-  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass spawn control.
+* **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass spawn control.
 
 ## Format
 > entities.yml
@@ -126,8 +124,7 @@ Limits the creatures spawn amount.
 Settings:
   Residence-Flag: false
 ```
-* **Bypass**
-  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the spawn limit control.
+* **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the spawn limit control.
 
 ## Format
 > entities.yml
@@ -151,9 +148,57 @@ Purges the creatures exceed the limit.
 ```
 Settings:
   Residence-Flag: false
+  Message:
+    Enable: true
+    Console: true
+    OP: true
+    Broadcast: false
+Check:
+  Player-Teleport: false
+  Schedule:
+    Enable: true
+    Interval: 180
+    # Only purges when player is AFK. Need: CMI
+    Only-AFK: false
+Death:
+  Drop: false
+  Particle:
+    Enable: true
+    Type: SPELL_MOB
+Ignore:
+  Live-Time-Under: 30
+  Named: true
+  Named-MythicMobs: false
+  Tamed: true
+  With-Saddle: true
+  Pickup: true
+  Baby: true
 ```
-* **Bypass**
-  * **Residnece-Flag** - Custom flag "**spawnpurgebypass**" to make the area bypass the spawn limit control.
+* **Residnece-Flag** - Custom flag "**spawnpurgebypass**" to make the area bypass the spawn limit control.
+* **Message**
+  * **Enable** - Sending message when purged creatures.
+  * **Console** - Sending purged message in console.
+  * **OP** - Sending purged message to server operator.
+  * **Broadcast** - Broadcast purged message to players.
+**Check**
+  **Player-Teleport** - Checking the region when player teleport.
+  **Schedule** - 
+    * **Enable** - Checking all chunk every .
+    * **Interval** - The checking interval.
+  * **AFK** - Checking the region where player enter the AFK mode. Need: [CMI](https://github.com/momoservertw/CorePlus/wiki/Dependence)
+* **Death**
+  * **Drop** - Drops the rewards when purge a creatures.
+  * **Particle**
+    * **Enable** - Showing the particle when purge a creatures.
+    * Type** - The particle type. More information: [Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml)
+**Ignore**
+  **Live-Time-Under** - Ignores new creatures.
+  **Named** - Ignores the creature with custom name.
+  **Named-MythicMobs** - Ignores the MythicMobs with custom name will not be purged.
+  **Tamed** - Ignores the tamed creature.
+  **With-Saddle** - Ignores the creature with saddle on it.
+  **Pickup** - Ignores the creatures witch pickup an item or put on equipment.
+  **Baby** - Ignores the creatures witch is baby like baby cow.
 
 ## Format
 > entities.yml
