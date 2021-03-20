@@ -3,8 +3,7 @@
 ## **Setup**
 * **[Installation](https://github.com/momoservertw/CorePlus/wiki/Installation)**
 * **[Dependence​](https://github.com/momoservertw/CorePlus/wiki/Dependence)**
-* **[Commands](https://github.com/momoservertw/CorePlus/wiki/Commands)**
-* **[Permissions](https://github.com/momoservertw/CorePlus/wiki/Permissions)**
+* **[Commands & Permission](https://github.com/momoservertw/EntityPlus/wiki/Commands-&-Permissions)**
 * **[Configuration](https://github.com/momoservertw/EntityPlus/wiki/Configuration)**
 
 ## **Feature**
