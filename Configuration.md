@@ -3,7 +3,7 @@
 * **[Entites](https://github.com/momoservertw/EntityPlus/wiki/Entites)**
 * **[Spawner](https://github.com/momoservertw/EntityPlus/wiki/Spawner)**
 ***
-Basic
+# Basic
 ```
 Config-Version: 1
 Debugging: false
