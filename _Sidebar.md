@@ -1,12 +1,11 @@
 ## **Contents**
 * **[Home](https://github.com/momoservertw/EntityPlus/wiki)**
 ## **Setup**
-* **[Installation](https://github.com/momoservertw/EntityPlus/wiki/Installation)**
-* **[Dependence​](https://github.com/momoservertw/EntityPlus/wiki/Dependence)**
+* **[Installation](https://github.com/momoservertw/CorePlus/wiki/Installation)**
+* **[Dependence​](https://github.com/momoservertw/CorePlus/wiki/Dependence)**
+* **[Commands](https://github.com/momoservertw/CorePlus/wiki/Commands)**
+* **[Permissions](https://github.com/momoservertw/CorePlus/wiki/Permissions)**
 * **[Configuration](https://github.com/momoservertw/EntityPlus/wiki/Configuration)**
-* **[Commands](https://github.com/momoservertw/EntityPlus/wiki/Commands)**
-* **[Permissions](https://github.com/momoservertw/EntityPlus/wiki/Permissions)**
-* **[How To Start](https://github.com/momoservertw/EntityPlus/wiki/How-To-Start)**
 
 ## **Feature**
 * **[Entities](https://github.com/momoservertw/EntityPlus/wiki/Entities)**
@@ -19,6 +18,12 @@
 ## **Other**
 * **[Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)**
 * **[PlaceHolders](https://github.com/momoservertw/CorePlus/wiki/PlaceHolders)**
-* **[Location](https://github.com/momoservertw/CorePlus/wiki/Location)**
-* **[Blocks](https://github.com/momoservertw/CorePlus/wiki/Blocks)**
-* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/Custom-Groups)**
+* **[Conditions](https://github.com/momoservertw/CorePlus/wiki/condition.yml)**
+  * **[Location](https://github.com/momoservertw/CorePlus/wiki/location.yml)**
+  * **[Blocks](https://github.com/momoservertw/CorePlus/wiki/blocks.yml)**
+* **[Custom Groups](https://github.com/momoservertw/CorePlus/wiki/groups.yml)**
+* **[Logs](https://github.com/momoservertw/CorePlus/wiki/logs.yml)**
+* **[Particles](https://github.com/momoservertw/CorePlus/wiki/particles.yml)**
+* **[Sound](https://github.com/momoservertw/CorePlus/wiki/sounds.yml)**
+* **[Action Bars](https://github.com/momoservertw/CorePlus/wiki/action_bars.yml)**
+* **[Title Messages](https://github.com/momoservertw/CorePlus/wiki/title_messages.yml)**
