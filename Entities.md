@@ -1,14 +1,15 @@
-Controlling entities spawn conditions, limit the amount, drop more rewards, change damage.
+Controlling entities spawn, rewards, and damage.
+You need to setup the entities in entities.yml.
 ***
 **Index:**  
-- [Basic](#Basic)
+- [Setup entity](#Setup entity)
 - [Spawn](#Spawn)
 - [Limit](#Limit)
 - [Purge](#Purge)
 - [Drop](#Drop)
 - [Damage](#Damage)
 ***
-# Basic
+# Setup entity
 > entities.yml
 ```
 Example:
@@ -37,7 +38,7 @@ Example:
 | 0 | 【Lowest】 All creatures.
 | 1 | 【Low】 Animals/monsters...
 | 2 | 【High】 Groups.
-| 3 | 【Highest】 A creature.
+| 3 | 【Highest】 One type of creature.
 ***
 # Spawn
 ## Settings
@@ -48,13 +49,12 @@ Settings:
     Residnece-Flag: false
 ```
 * **Bypass**
-  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the control of spawn.
+  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass spawn control.
 
 ## Format
 > entities.yml
 ```
 Example:
-  Inherit: Global
   Priority: 3
   Types:
     - WOLF
@@ -67,6 +67,7 @@ Example:
     Conditions:
       - "%server_name%=lobby"
       - "%entity_location%NormalWorlds%"
+    Commands: []
 ```
 * **Chance** - The chance of the creature will spawn. Default is "1".
 > Advance
@@ -82,14 +83,6 @@ Chance:
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `The "CUSTOM" reason does not work on spawning MythicMobs.`  
 * **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
-
-    Reasons: []
-    Ignore-Reasons:
-      - SPAWNER_EGG
-    Conditions:
-      - "%server_name%=lobby"
-      - "%entity_location%NormalWorlds%"
-```
 * **Max-Distance** - The max spawn distance.
 * **Chance**
   * **Outside** - Under the sky.
@@ -98,6 +91,7 @@ Chance:
   * **Player-Flying** - When all nearby players are flying.
   * **Player-AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
 * **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
+* **Commands** - Execute commands when spawn creatures.
 ***
 # Limit
 Limits the creatures spawn amount.
@@ -108,22 +102,69 @@ Settings:
   Residence-Flag: false
 ```
 * **Bypass**
-  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the control of spawn.
+  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the spawn limit control.
 
 ## Format
 ```
-Wolf:
+Example:
+  Priority: 3
+  Types:
+    - WOLF
+  Limit: "chunk, 0, 15"
+```
+`Format: Unit, Radius, Amount`
+* **Unit**
+  * **chunk** - Checking all entities in the chunk. 
+  * **block** - Checking all entities in the radius of the new entity.
+* **Radius** - The value of radius.
+* **Amount** - The max amount of this entity type.
+***
+# Limit
+Limits the creatures spawn amount.
+## Settings
+> config.yml
+```
+Settings:
+  Residence-Flag: false
+```
+* **Bypass**
+  * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the spawn limit control.
 
-**【Necessary】**
-* **Amount** - The limit creature amount nearby the spawn location.  
-* **Search** - The Searching range form the spawn location.  
+## Format
+```
+Example:
+  Priority: 3
+  Types:
+    - WOLF
+  Limit: "chunk, 0, 15"
+```
+`Format: Unit, Radius, Amount`
+* **Unit**
+  * **chunk** - Checking all entities in the chunk. 
+  * **block** - Checking all entities in the radius of the new entity.
+* **Radius** - The value of radius.
+* **Amount** - The max amount of this entity type.
+***
+# Purge
+Purges the creatures exceed the limit.
+## Settings
+> config.yml
+```
+Settings:
+  Residence-Flag: false
+```
+* **Bypass**
+  * **Residnece-Flag** - Custom flag "**spawnpurgebypass**" to make the area bypass the spawn limit control.
 
-**【Optional】**
-* **Enable** - Default is "true".  
-* **Chance** - The chance of spawn creatures if the creature amount over the "Amount". Set "0" to cancel the spawn event. Default is "0".  
-* **AFK**  
-  * **Enable** -  Set the low creature spawn chance if all nearby players are AFK. Need: [CMI](https://www.spigotmc.org/resources/cmi-270-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/).  
-`Bypass permission: entityplus.bypass.spawnlimit.afk`  
+## Format
+```
+Example:
+  Priority: 3
+  Types:
+    - WOLF
+  Purge: 16
+```
+* **Purge** - The max amount of this entity type.
 ***
 ## Examples
 ### 1. WaterMobs
@@ -187,5 +228,4 @@ Blocks:
     Search:
       Y: 1
 ```
-***
 ***
