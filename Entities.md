@@ -110,8 +110,8 @@ Chance:
   * **Player-AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
 * **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
 
-| Type | Description | Example |
-| --- | --- | --- |
+| Type | Description | Example
+| --- | --- | ---
 | entity | The spawn entity. | - "%entity_cave%=true"
 
 * **Commands** - Execute commands when spawn creatures. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
@@ -234,8 +234,8 @@ Settings:
 * **Multiple-Groups** - If players has multiple groups, they will get all extra rewards.
 "none", "plus" or "multiply"
 
-| Type | Description |
-| --- | --- |
+| Type | Description
+| --- | ---
 | none | Only the highest group will be choose.
 | plus | Adding extra rewards.
 | multiply | Multiply all rewards.
@@ -317,15 +317,14 @@ Groups:
 **【Necessary】**
 * **Action** - Executing the action after damaged.
 
-| Action | Description | Example |
-| :---: | --- | --- |
-| Kill | To kill the creature immediately. | Kill: true |
-| Remove | To remove the creature. | Remove: true |
-| Damage | To change the damage. | Damage: 5 |
-| Damage-Rate | To change the damage ratio. | Damage-Rate: 0.1 |
-| Health | To set the health of creature. | Health: 1 |
-| Skip-Duration | To skip the damage duration to save CPU performance. Only for some damage reasons: FIRE, WITHER, POTION | Skip-Duration: true |
-| Commands | Execute commands when the entity is damaged. More information: [Custom Command](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands) | - "console: say hi"
+| Action | Description | Example
+| :---: | --- | ---
+| Kill | To kill the creature immediately. | Kill: true
+| Remove | To remove the creature. | Remove: true
+| Damage | To change the damage. | Damage: 5
+| Damage-Rate | To change the damage ratio. | Damage-Rate: 0.1
+| Health | To set the health of creature. | Health: 1
+| Skip-Duration | To skip the damage duration to save CPU performance. Only for some damage reasons: FIRE, WITHER, POTION | Skip-Duration: true
 
 **【Optional】**
 * **Enable** - Default is "true".  
@@ -335,23 +334,24 @@ Groups:
 * **Ignore-Reasons** - The ignore damage reasons of the creature. It will check before the option "Reasons".  
 * **Damage** - Checking the damage.
 
-| Damage | Description | Example |
-| :---: | --- | --- |
-| >, <, =, >=, <= | Compare the damage value | Damage: ">= 5" |
-| NUMBER ~ NUMBER | In the range. | Damage: "1 ~ 3" |
+| Damage | Description | Example
+| :---: | --- | ---
+| >, <, =, >=, <= | Compare the damage value | Damage: ">= 5"
+| NUMBER ~ NUMBER | In the range. | Damage: "1 ~ 3"
 
 * **Ignore** - To ignore executing the action in these conditions.
 
-| Ignore | Description | Example |
-| :---: | --- | --- |
-| Player-Nearby-Range | If the creature is close to the player, it will not kill creature or skip the duration of damage. | Player-Nearby-Range: 10 |
-| Sunburn | The creature like zombie will not be burning if it stay bellow the sun. |
-| Condtions | The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
+| Ignore | Description | Example
+| :---: | --- | ---
+| Player-Nearby-Range | If the creature is close to the player, it will not kill creature or skip the duration of damage. | Player-Nearby-Range: 10
+| Sunburn | The creature like zombie will not be burning if it stay bellow the sun.
 
 * **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
-| Type | Description | Example |
-| --- | --- | --- |
+| Type | Description | Example
+| --- | --- | --- 
 | entity | The spawn entity. | - "%entity_cave%=true"
+
+* **Commands** - Execute commands when the entity got damaged. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 > entities.yml  
 ```
 Example:
