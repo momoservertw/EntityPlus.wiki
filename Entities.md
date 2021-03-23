@@ -312,7 +312,7 @@ Groups:
       Conditions: []
     Action:
       Skip-Duration: true
-      Commands: []
+    Commands: []
 ```
 **【Necessary】**
 * **Action** - Executing the action after damaged.
