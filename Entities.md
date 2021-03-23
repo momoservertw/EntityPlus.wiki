@@ -321,6 +321,7 @@ Groups:
 | :---: | --- | ---
 | Kill | To kill the creature immediately. | Kill: true
 | Remove | To remove the creature. | Remove: true
+| Cancel | To cancel the damage event. | Cancel: true
 | Damage | To change the damage. | Damage: 5
 | Damage-Rate | To change the damage ratio. | Damage-Rate: 0.1
 | Health | To set the health of creature. | Health: 1
