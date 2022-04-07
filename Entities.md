@@ -66,8 +66,10 @@ Controlling entities spawn conditions.
 ```
 Settings:
   Residnece-Flag: false
+  Max-Distance: 125
 ```
 * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass spawn control.
+* **Max-Distance** - Prevent entities from spawning outside the radius.
 
 ## Format
 > entities.yml
