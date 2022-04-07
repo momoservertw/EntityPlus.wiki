@@ -31,7 +31,6 @@ Example:
     - Fast-Kill
     - Fast-Kill-WitherRose
 ``` 
-**【Necessary】**  
 * **Types** - The target's entity types.  
 
 | Types | Description
