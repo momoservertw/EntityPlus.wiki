@@ -16,11 +16,11 @@ Example:
   Inherit: Global
   Priority: 2
   Types:
-    - WO
-  Reasons:
-    - NATURAL
-  Ignore-Reasons: []
+    - WOLF
   Spawn:
+    Reasons:
+      - NATURAL
+    Ignore-Reasons: []
     Chance 0.3
   Limit: 5
   Purge: true
@@ -52,11 +52,6 @@ Example:
 | 2 | Groups.
 | 3 | A type of creature.
 
-* **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
-`Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
-`The "CUSTOM" reason does not work on spawning MythicMobs.`  
-* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
-
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Entities#Spawn)** - Controlling entities spawn conditions.
 * **[Limit](https://github.com/momoservertw/EntityPlus/wiki/Entities#Limit)** - Limits the creatures spawn amount.
 * **[Purge](https://github.com/momoservertw/EntityPlus/wiki/Entities#Purge)** - Purges the creatures exceed the limit.
@@ -83,6 +78,9 @@ Example:
   Types:
     - WOLF
   Spawn:
+    Reasons:
+      - NATURAL
+    Ignore-Reasons: []
     Max-Distance: 96
     Chance: 0.1
     Conditions:
@@ -90,6 +88,10 @@ Example:
       - "%entity_location%NormalWorlds%"
     Commands: []
 ```
+* **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
+`Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
+`The "CUSTOM" reason does not work on spawning MythicMobs.`  
+* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
 * **Chance** - The chance of the creature will spawn. Default is "1".
 > Advance  
 ```
@@ -108,11 +110,6 @@ Chance:
   * **Player-Flying** - When all nearby players are flying.
   * **Player-AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
 * **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
-
-| Type | Description | Example
-| --- | --- | ---
-| entity | The spawn entity. | - "%entity_cave%=true"
-
 * **Commands** - Execute commands when spawn creatures. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 ***
 # Limit
