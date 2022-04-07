@@ -17,20 +17,6 @@ Example:
   Priority: 2
   Types:
     - WOLF
-  Spawn:
-    Reasons:
-      - NATURAL
-    Ignore-Reasons: []
-    Chance 0.3
-  Limit: 5
-  Purge: true
-  Drop:
-    - lucky1
-    - lucky2
-  Damage:
-    - Skip-Duration
-    - Fast-Kill
-    - Fast-Kill-WitherRose
 ``` 
 * **Types** - The entity types of this group.  
 
@@ -60,21 +46,18 @@ Example:
 ***
 # Spawn
 Controlling entities spawn conditions.
-## Settings
 > config.yml
 ```
 Settings:
   Residnece-Flag: false
   Max-Distance: 125
 ```
-* **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass spawn control.
+* **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass all spawn limit.
 * **Max-Distance** - Prevent entities from spawning outside the radius.
 
-## Format
 > entities.yml
 ```
 Example:
-  Priority: 3
   Types:
     - WOLF
   Spawn:
@@ -96,20 +79,19 @@ Example:
 > Advance  
 ```
 Chance:
-  Outside: 1
-  Cave: 0.3
-  Player-Gliding: 0.3
-  Player-Flying: 0.3
-  Player-AFK: 0.2
+  Gliding: 0
+  Flying: 0
+  AFK: 0.2
+  "%server_online%>20": 0.5 
+  Default: 1
 ```
 * **Max-Distance** - The max spawn distance.
 * **Chance**
-  * **Outside** - Under the sky.
-  * **Cave** - In the cave. It will searching if there has "CAVE_AIR" in 3 radius. 
-  * **Player-Gliding** - When all nearby players are gliding with elytra.
-  * **Player-Flying** - When all nearby players are flying.
-  * **Player-AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
-* **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
+  * **Gliding** - When all nearby players are gliding with elytra.
+  * **Flying** - When all nearby players are flying.
+  * **AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
+  * **Conditions** - More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
+  * **Default** - The default spawn change if all above conditions not match.
 * **Commands** - Execute commands when spawn creatures. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 ***
 # Limit
