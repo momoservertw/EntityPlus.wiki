@@ -1,28 +1,29 @@
 Controlling entities spawn, rewards, and damage.
 ***
 **Index:**  
-- [Setup entity](#Setup-entity)
+- [Entities](#Entities)
   - [Spawn](#Spawn)
   - [Limit](#Limit)
   - [Purge](#Purge)
   - [Drop](#Drop)
   - [Damage](#Damage)
 ***
-# Setup entity
-> entities.yml
+# Entities
+> Setup entities in "entities.yml".
 ```
 Example:
   Enable: false
   Inherit: Global
   Priority: 2
   Types:
-    - WOLF
+    - WO
+  Reasons:
+    - NATURAL
+  Ignore-Reasons: []
   Spawn:
     Chance 0.3
-    Reasons:
-      - NATURAL
-  Limit: "chunk, 0, 5"
-  Purge: "3"
+  Limit: 5
+  Purge: true
   Drop:
     - lucky1
     - lucky2
@@ -31,25 +32,30 @@ Example:
     - Fast-Kill
     - Fast-Kill-WitherRose
 ``` 
-* **Types** - The target's entity types.  
+* **Types** - The entity types of this group.  
 
 | Types | Description
 | --- | ---
 | [ENTITY_TYPE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) | The entity type of a creature.
-| [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) | The type of MothicMobs.
-| [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from groups.yml.
+| [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) | The name of MothicMobs.
+| [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from CorePlus' "groups.yml".
 
 **【Optional】**  
 * **Enable** - Default is "true".
-* **Inherit** - Inherits all settings from another group, options can be overrode or disabled by setting "none".
-* **Priority** - The priority for checking the same creature. The highest group will be selected first. Default is "0".
+* **Inherit** - Inherits all settings from another entity group.
+* **Priority** - The highest group will be checked first. Default is "-1".
 
-| Priority (recommend) | Description
+| Priority (referrence) | Description
 | :---: | ---
-| 0 | 【Lowest】 All creatures.
-| 1 | 【Low】 Animals/monsters...
-| 2 | 【High】 Groups.
-| 3 | 【Highest】 One type of creature.
+| 0 | All creatures.
+| 1 | Animals and monsters.
+| 2 | Groups.
+| 3 | A type of creature.
+
+* **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
+`Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
+`The "CUSTOM" reason does not work on spawning MythicMobs.`  
+* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
 
 * **[Spawn](https://github.com/momoservertw/EntityPlus/wiki/Entities#Spawn)** - Controlling entities spawn conditions.
 * **[Limit](https://github.com/momoservertw/EntityPlus/wiki/Entities#Limit)** - Limits the creatures spawn amount.
@@ -79,9 +85,6 @@ Example:
   Spawn:
     Max-Distance: 96
     Chance: 0.1
-    Reasons:
-      - NATURAL
-    Ignore-Reasons: []
     Conditions:
       - "%server_name%=lobby"
       - "%entity_location%NormalWorlds%"
@@ -97,10 +100,6 @@ Chance:
   Player-Flying: 0.3
   Player-AFK: 0.2
 ```
-* **Reasons** - The [spawn reasons](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) of creatures.  
-`Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
-`The "CUSTOM" reason does not work on spawning MythicMobs.`  
-* **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
 * **Max-Distance** - The max spawn distance.
 * **Chance**
   * **Outside** - Under the sky.
