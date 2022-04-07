@@ -53,7 +53,7 @@ Settings:
   Max-Distance: 125
 ```
 * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass all spawn limit.
-* **Max-Distance** - Prevent entities from spawning outside the radius.
+* **Max-Distance** - Prevent entities from spawning too far from players.
 
 > entities.yml
 ```
@@ -75,6 +75,7 @@ Example:
 `Common reasons: NATURAL, SPAWNER, SPAWNER_EGG`  
 `The "CUSTOM" reason does not work on spawning MythicMobs.`  
 * **Ignore-Reasons** - The ignore spawn reasons of the creature. It will check before the option "Reasons".
+* **Max-Distance** - Prevent entities from spawning too far from players. It will override the option of "Max-Distance" from config.yml.
 * **Chance** - The chance of the creature will spawn. Default is "1".
 > Advance  
 ```
@@ -85,7 +86,6 @@ Chance:
   "%server_online%>20": 0.5 
   Default: 1
 ```
-* **Max-Distance** - The max spawn distance.
 * **Chance**
   * **Gliding** - When all nearby players are gliding with elytra.
   * **Flying** - When all nearby players are flying.
@@ -110,14 +110,9 @@ Settings:
 Example:
   Types:
     - WOLF
-  Limit: "chunk, 0, 15"
+  Limit: 10
 ```
-`Format: Unit, Radius, Amount`
-* **Unit**
-  * **chunk** - Checking all entities in the chunk. 
-  * **block** - Checking all entities in the radius of the new entity.
-* **Radius** - The value of radius.
-* **Amount** - The max amount of this entity type.
+* **Limit** - The max amount of this group in the chunk. 
 ***
 # Purge
 Purges the creatures exceed the limit.
@@ -184,9 +179,10 @@ Ignore:
 Example:
   Types:
     - WOLF
-  Purge: 16
+  Limit: 10
+  Purge: true
 ```
-* **Purge** - The max amount of this entity type.
+* **Purge** - Purge the entities which overif the chunk .
 ***
 # Drop
 Changing the rewards for killing creatures.
