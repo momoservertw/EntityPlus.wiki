@@ -87,11 +87,11 @@ Chance:
   Default: 1
 ```
 * **Chance**
+  * **Default** - The default spawn chance.
   * **Gliding** - When all nearby players are gliding with elytra.
   * **Flying** - When all nearby players are flying.
-  * **AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.afkchance`
+  * **AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.chance.afk`
   * **Conditions** - More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
-  * **Default** - The default spawn change if all above conditions not match.
 * **Commands** - Execute commands when spawn creatures. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 ***
 # Limit
