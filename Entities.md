@@ -17,6 +17,7 @@ Example:
   Priority: 2
   Types:
     - WOLF
+  Ignore-Types: []
 ``` 
 * **Types** - The entity types of this group.  
 
@@ -24,7 +25,8 @@ Example:
 | --- | ---
 | [ENTITY_TYPE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) | The entity type of a creature.
 | [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/) | The name of MothicMobs.
-| [Custom Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from CorePlus' "groups.yml".
+| [Groups](https://github.com/momoservertw/EntityPlus/wiki/Custom-Groups) | The groups from CorePlus' "groups.yml".
+* **Ignore-Types** - The entity types will be removed from "Types". 
 
 **【Optional】**  
 * **Enable** - Default is "true".
