@@ -242,10 +242,10 @@ Groups:
 * **Money** - Gives more money to the killer. Need: [MythicMobs](https://www.spigotmc.org/resources/%E2%9A%94-mythicmobs-free-version-%E2%96%BAthe-1-custom-mob-creator%E2%97%84.5702/)
 * **Conditions** - The condition basic on placeholders including "location", "time", "biome", "light", "liquid", etc. More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
 
-| Type | Description | Example |
-| --- | --- | --- |
-| player | The player who will get rewards. | - "%player_world%=world"
-| entity | The spawn entity. | - "%entity_cave%=true"
+| Type | Description | Example 
+| --- | --- | --- 
+| player | The player who will get rewards. | - "%player_world%=world"  
+| entity | The spawn entity. | - "%entity_cave%=true"  
 
 * **Commands** - Execute commands when giving rewards. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 > entities.yml  
