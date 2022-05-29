@@ -1,5 +1,5 @@
 ##  Minecraft server plugin
-***Control creatures spawn and spawner. And add more features for MythicMobs and CMI.***
+***Control creatures and spawners. And add more features for MythicMobs and CMI.***
 
 ![](https://i.imgur.com/0aHKvBT.png)
 
@@ -16,12 +16,11 @@ Improve MythicMobs "RandomSpawn" and avoid the bug of spawn mobs without limit.
 - Chance
 - Reasons
 - Biomes
-- Liquid
-- Day
 - Location - Specifying the spawn locations.
 - Blocks - Checking the nearby blocks.
-- Priority - Checking difference group for one entity.
-**2. Damage - Controling entities' damage or kill the dying creatures immediately to save resource.**  
+- PlaceHolders
+
+**2. Damage - Controlling entities damage or kill the dying creatures immediately to save resources.**  
 To omit the time of continuous damage and immediately give damage to kill creatures faster. Or directly kill the creatures that are waiting to die, such as the creatures on the Wither Rose.  
   
 **Actions**  
@@ -33,7 +32,7 @@ To omit the time of continuous damage and immediately give damage to kill creatu
 - Skip-Duration
 
 **3. Drop - Change the reward(magnification) for killing creatures.**  
-To give more reward form some creatures. Also can give more rewards to VIP players by permissions.  
+To give more reward form some creatures. Also can give more rewards to VIP players by permission.  
 
 **Rewards**  
 - Exp
