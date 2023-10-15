@@ -8,7 +8,9 @@ Controlling entities spawn, rewards, and damage.
   - [Drop](#Drop)
   - [Damage](#Damage)
 ***
-# Entities
+# Mobs
+To identify the attributes of mobs, which are used for controlling spawning, drop rewards, damage, and other functions.
+
 > Setup entities in "entities.yml".
 ```
 Example:
@@ -30,7 +32,7 @@ Example:
 
 **【Optional】**  
 * **Enable** - Default is "true".
-* **Inherit** - Inherits all settings from another entity group.
+* **Inherit** - Inherits all default settings from another entity group.
 * **Priority** - The highest group will be checked first. Default is "-1".
 
 | Priority (referrence) | Description
@@ -47,7 +49,7 @@ Example:
 * **[Damage](https://github.com/momoservertw/EntityPlus/wiki/Entities#Damage)** - Skipping the damage duration and damaging the creature immediately.
 ***
 # Spawn
-Controlling entities spawn conditions.
+Controlling entities spawn conditions.gc v
 > config.yml
 ```
 Settings:
