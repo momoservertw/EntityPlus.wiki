@@ -92,7 +92,7 @@ Chance:
   * **Default** - The default spawn chance.
   * **Gliding** - When all nearby players are gliding with elytra.
   * **Flying** - When all nearby players are flying.
-  * **AFK** - When all nearby players are in AFK mode. Bypass permission: `entityplus.bypass.spawn.chance.afk`
+  * **AFK** - When all nearby players are in AFK mode. Only supports [CMI](https://www.spigotmc.org/resources/cmi-298-commands-insane-kits-portals-essentials-economy-mysql-sqlite-much-more.3742/).Bypass permission: `entityplus.bypass.spawn.chance.afk`
   * **Conditions** - More information: [condition](https://github.com/momoservertw/CorePlus/wiki/condition.yml)
 * **Commands** - Execute commands when spawn creatures. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
 ***
@@ -104,7 +104,7 @@ Limits the creatures spawn amount.
 Settings:
   Residence-Flag: false
 ```
-* **Residnece-Flag** - Custom flag "**spawnbypass**" to make the area bypass the spawn limit control.
+* **Residnece-Flag** - Custom flag "**entitylimitbypass**" to make the area bypass the spawn limit control.
 
 ## Format
 > entities.yml
@@ -123,58 +123,52 @@ Purges the creatures exceed the limit.
 ```
 Settings:
   Residence-Flag: false
-  Message:
+Death:
+  Prevent-Drop: false
+  Particle:
     Enable: true
-    Console: true
-    OP: true
-    Broadcast: false
+    Type: "FLAME"
+Ignore:
+  Live-Time-Under: 600
+  Named: true
+  Named-MythicMobs: false
+  Pickup: true
+  Tamed: true
+  With-Saddle: true
+  Animal-Baby: true
 Check:
-  Player-Teleport: false
+  Chunk-Load: false
   Schedule:
     Enable: true
     Interval: 180
-    # Only purges when player is AFK. Need: CMI
-    Only-AFK: false
-Death:
-  Drop: false
-  Particle:
-    Enable: true
-    Type: SPELL_MOB
-Ignore:
-  Live-Time-Under: 30
-  Named: true
-  Named-MythicMobs: false
-  Tamed: true
-  With-Saddle: true
-  Pickup: true
-  Baby: true
+    Speed: 50
+    Message:
+      Console: false
+      Broadcast: false
 ```
-* **Residnece-Flag** - Custom flag "**spawnpurgebypass**" to make the area bypass the spawn limit control.
-* **Message**
-  * **Enable** - Sending message when purged creatures.
-  * **Console** - Sending purged message in console.
-  * **OP** - Sending purged message to server operator.
-  * **Broadcast** - Broadcast purged message to players.
-**Check**
-  **Player-Teleport** - Checking the region when player teleport.
-  **Schedule** - 
-    * **Enable** - Checking all chunk every .
-    * **Interval** - The checking interval.
-  * **AFK** - Checking the region where player enter the AFK mode. Need: [CMI](https://github.com/momoservertw/CorePlus/wiki/Dependence)
+* **Settings**
+  * **Residnece-Flag** - Custom flag "**entitypurgebypass**" to make the area bypass the spawn limit control.
 * **Death**
-  * **Drop** - Drops the rewards when purge a creatures.
+  * **Prevent-Drop** - Drops the rewards when purge a creatures.
   * **Particle**
     * **Enable** - Showing the particle when purge a creatures.
-    * Type** - The particle type. More information: [Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml)
+    * **Type** - The particle type. More information: [Particle](https://github.com/momoservertw/CorePlus/wiki/particles.yml)
 **Ignore**
   **Live-Time-Under** - Ignores new creatures.
   **Named** - Ignores the creature with custom name.
   **Named-MythicMobs** - Ignores the MythicMobs with custom name will not be purged.
+  **Pickup** - Ignores the creatures witch pickup an item or put on equipment.
   **Tamed** - Ignores the tamed creature.
   **With-Saddle** - Ignores the creature with saddle on it.
-  **Pickup** - Ignores the creatures witch pickup an item or put on equipment.
-  **Baby** - Ignores the creatures witch is baby like baby cow.
-
+  **Animal-Baby** - Ignores the creatures witch is baby like baby cow.
+**Check**
+  **Chunk-Load** - Checking the chunk when a player teleports or reads new chunks.
+  **Schedule** - 
+    * **Enable** - Checking all chunks periodically.
+    * **Interval** - The checking interval.
+    * **Speed** - The speed of checking chunks per second.
+    * **Message** - Sending message after check the chunks.
+  
 ## Format
 > entities.yml
 ```
