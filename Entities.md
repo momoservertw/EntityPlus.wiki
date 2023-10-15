@@ -52,7 +52,7 @@ Controlling entities spawn conditions.
 ```
 Settings:
   Residnece-Flag: false
-  Max-Distance: 125
+  Max-Distance: 128
 ```
 * **Residnece-Flag** - Custom flag "**spawnbypass**" to make the residence bypass all spawn limit.
 * **Max-Distance** - Prevent entities from spawning too far from players.
@@ -106,7 +106,6 @@ Settings:
 ```
 * **Residnece-Flag** - Custom flag "**entitylimitbypass**" to make the area bypass the spawn limit control.
 
-## Format
 > entities.yml
 ```
 Example:
@@ -117,7 +116,7 @@ Example:
 * **Limit** - The max amount of this group in the chunk. 
 ***
 # Purge
-Purges the creatures exceed the limit.
+Purging the creatures that exceed the limit.
 ## Settings
 > config.yml
 ```
@@ -169,7 +168,6 @@ Check:
     * **Speed** - The speed of checking chunks per second.
     * **Message** - Sending message after check the chunks.
   
-## Format
 > entities.yml
 ```
 Example:
@@ -178,7 +176,7 @@ Example:
   Limit: 10
   Purge: true
 ```
-* **Purge** - Purge the entities which overif the chunk .
+* **Purge** - Purging the creatures that exceed the limit.
 ***
 # Drop
 Changing the rewards for killing creatures.
@@ -210,7 +208,6 @@ Settings:
 | plus | Adding extra rewards.
 | multiply | Multiply all rewards.
 
-## Format
 > config.yml
 > Permission: entityplus.drop.multiplier.GROUP
 ```
@@ -242,6 +239,7 @@ Groups:
 | entity | The spawn entity. | - "%entity_cave%=true"  
 
 * **Commands** - Execute commands when giving rewards. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
+  
 > entities.yml  
 ```
 Example:
@@ -262,8 +260,7 @@ Settings:
 ```
 * **Bypass**
   * **Residnece-Flag** - Custom flag "**spawnpurgebypass**" to make the area bypass the spawn limit control.
-
-## Format
+  
 > config.yml
 ```
 Groups:
@@ -323,6 +320,7 @@ Groups:
 | entity | The spawn entity. | - "%entity_cave%=true"
 
 * **Commands** - Execute commands when the entity got damaged. More information: [Custom Commands](https://github.com/momoservertw/CorePlus/wiki/Custom-Commands)
+  
 > entities.yml  
 ```
 Example:
